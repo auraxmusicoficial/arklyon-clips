@@ -577,13 +577,14 @@
    "tiktok": "6b0008b8d5f8acdd0d85152f",
    "instagram": "6b08285eb21b5d99c5cc42b5"
   },
-  "ajustado": "nao_encontrado",
+  "ajustado": false,
   "formato_yt": "completo",
   "comentario": "Did GTA 6 already eat one of your guns? 👇",
   "fb_textos": [],
   "playlist": "shorts",
   "urgente": false,
-  "obs": "YouTube fora: Buffer limita 2 Shorts/dia no YouTube"
+  "obs": "YouTube fora: Buffer limita 2 Shorts/dia no YouTube",
+  "video_id": "7lC5LCczouo"
  },
  {
   "tipo": "short",
@@ -1079,7 +1080,8 @@
   ],
   "thumb": "https://raw.githubusercontent.com/auraxmusicoficial/arklyon-clips/5e1579d3270f57a5e2da6150c262141e95723b44/publicar/2026-11-22/thumb_s2.jpg",
   "buffer": {
-   "tiktok": "6b02b0ae846b0ee907727658"
+   "tiktok": "6b02b0ae846b0ee907727658",
+   "instagram": "6b0ad04cb8ec87c6cec6beff"
   },
   "ajustado": "nao_encontrado",
   "formato_yt": "completo",
