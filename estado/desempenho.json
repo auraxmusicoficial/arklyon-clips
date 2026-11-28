@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T03:31:11.960026+00:00",
+ "atualizado": "2026-11-28T23:43:16.030462+00:00",
  "historico": [
   {
    "data": "2026-11-17",
@@ -126,6 +126,12 @@
    "inscritos": 11,
    "views": 5483,
    "videos": 49
+  },
+  {
+   "data": "2026-11-28",
+   "inscritos": 11,
+   "views": 5866,
+   "videos": 52
   }
  ],
  "videos": [
@@ -137,10 +143,10 @@
    "views": 760,
    "likes": 34,
    "coments": 1,
-   "views_dia": 91.9,
+   "views_dia": 83.4,
    "engaj": 4.6,
    "hora_brt": "18",
-   "dias": 8.3
+   "dias": 9.1
   },
   {
    "id": "5kCCspaOdnE",
@@ -153,7 +159,7 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "12",
-   "dias": 8.5
+   "dias": 9.4
   },
   {
    "id": "kNzOszVFf70",
@@ -163,10 +169,10 @@
    "views": 1152,
    "likes": 22,
    "coments": 1,
-   "views_dia": 134.6,
+   "views_dia": 122.6,
    "engaj": 2.0,
    "hora_brt": "11",
-   "dias": 8.6
+   "dias": 9.4
   },
   {
    "id": "MI3JQ2je-FQ",
@@ -176,10 +182,10 @@
    "views": 773,
    "likes": 23,
    "coments": 4,
-   "views_dia": 89.4,
+   "views_dia": 81.5,
    "engaj": 3.5,
    "hora_brt": "09",
-   "dias": 8.6
+   "dias": 9.5
   },
   {
    "id": "-_O8FyG6qYg",
@@ -189,10 +195,10 @@
    "views": 177,
    "likes": 4,
    "coments": 6,
-   "views_dia": 19.4,
+   "views_dia": 17.7,
    "engaj": 5.6,
    "hora_brt": "21",
-   "dias": 9.1
+   "dias": 10.0
   },
   {
    "id": "y99xw4Mmuvg",
@@ -202,10 +208,10 @@
    "views": 149,
    "likes": 3,
    "coments": 2,
-   "views_dia": 15.9,
+   "views_dia": 14.6,
    "engaj": 3.4,
    "hora_brt": "16",
-   "dias": 9.4
+   "dias": 10.2
   },
   {
    "id": "ex3cGJ8APxQ",
@@ -215,10 +221,10 @@
    "views": 112,
    "likes": 2,
    "coments": 3,
-   "views_dia": 11.9,
+   "views_dia": 10.9,
    "engaj": 4.5,
    "hora_brt": "14",
-   "dias": 9.4
+   "dias": 10.2
   },
   {
    "id": "49tnnie3Jjo",
@@ -228,10 +234,10 @@
    "views": 1400,
    "likes": 31,
    "coments": 6,
-   "views_dia": 147.8,
+   "views_dia": 135.7,
    "engaj": 2.6,
    "hora_brt": "13",
-   "dias": 9.5
+   "dias": 10.3
   },
   {
    "id": "P5dyUUPJh04",
@@ -241,10 +247,10 @@
    "views": 13,
    "likes": 8,
    "coments": 9,
-   "views_dia": 1.4,
+   "views_dia": 1.3,
    "engaj": 130.8,
    "hora_brt": "12",
-   "dias": 9.5
+   "dias": 10.4
   },
   {
    "id": "psqeW0oueVU",
@@ -254,10 +260,10 @@
    "views": 38,
    "likes": 2,
    "coments": 4,
-   "views_dia": 3.7,
+   "views_dia": 3.5,
    "engaj": 15.8,
    "hora_brt": "21",
-   "dias": 10.1
+   "dias": 11.0
   },
   {
    "id": "pCJSmriKY50",
@@ -267,10 +273,10 @@
    "views": 5,
    "likes": 5,
    "coments": 4,
-   "views_dia": 0.5,
+   "views_dia": 0.4,
    "engaj": 180.0,
    "hora_brt": "12",
-   "dias": 10.5
+   "dias": 11.4
   },
   {
    "id": "GfJxx6e3jUY",
@@ -283,7 +289,7 @@
    "views_dia": 0.3,
    "engaj": 33.3,
    "hora_brt": "09",
-   "dias": 10.6
+   "dias": 11.5
   },
   {
    "id": "Zrug6PtEZzo",
@@ -296,7 +302,7 @@
    "views_dia": 0.4,
    "engaj": 140.0,
    "hora_brt": "21",
-   "dias": 11.1
+   "dias": 12.0
   },
   {
    "id": "5v79bZYpaZY",
@@ -309,7 +315,7 @@
    "views_dia": 0.2,
    "engaj": 50.0,
    "hora_brt": "19",
-   "dias": 11.2
+   "dias": 12.1
   },
   {
    "id": "BZIopAaJ-4k",
@@ -322,7 +328,7 @@
    "views_dia": 0.2,
    "engaj": 100.0,
    "hora_brt": "19",
-   "dias": 12.2
+   "dias": 13.0
   },
   {
    "id": "6bSau3WJl-Y",
@@ -335,7 +341,7 @@
    "views_dia": 0.2,
    "engaj": 150.0,
    "hora_brt": "14",
-   "dias": 12.4
+   "dias": 13.3
   },
   {
    "id": "h-zUFcFzLfs",
@@ -345,10 +351,10 @@
    "views": 2,
    "likes": 1,
    "coments": 0,
-   "views_dia": 0.2,
+   "views_dia": 0.1,
    "engaj": 50.0,
    "hora_brt": "11",
-   "dias": 12.5
+   "dias": 13.4
   },
   {
    "id": "6L_wWzXfH54",
@@ -361,7 +367,7 @@
    "views_dia": 0.2,
    "engaj": 33.3,
    "hora_brt": "11",
-   "dias": 12.5
+   "dias": 13.4
   },
   {
    "id": "Vm5YUmBRys0",
@@ -374,7 +380,7 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "18",
-   "dias": 7.2
+   "dias": 8.1
   },
   {
    "id": "BOQeEsESTug",
@@ -387,7 +393,7 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "16",
-   "dias": 7.4
+   "dias": 8.2
   },
   {
    "id": "xJacJXth4ac",
@@ -400,7 +406,7 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "12",
-   "dias": 7.5
+   "dias": 8.4
   },
   {
    "id": "JMY5qf_Pubg",
@@ -413,7 +419,7 @@
    "views_dia": 0.1,
    "engaj": 200.0,
    "hora_brt": "09",
-   "dias": 7.6
+   "dias": 8.5
   },
   {
    "id": "SS0zYQhOJ_w",
@@ -426,7 +432,7 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "08",
-   "dias": 5.7
+   "dias": 6.5
   },
   {
    "id": "xNhkjNYSKL0",
@@ -436,10 +442,10 @@
    "views": 85,
    "likes": 1,
    "coments": 1,
-   "views_dia": 13.6,
+   "views_dia": 12.0,
    "engaj": 2.4,
    "hora_brt": "18",
-   "dias": 6.3
+   "dias": 7.1
   },
   {
    "id": "I4Ne3Avq8FY",
@@ -449,10 +455,10 @@
    "views": 20,
    "likes": 1,
    "coments": 1,
-   "views_dia": 3.1,
+   "views_dia": 2.8,
    "engaj": 10.0,
    "hora_brt": "16",
-   "dias": 6.4
+   "dias": 7.2
   },
   {
    "id": "bKvMl3uqXt0",
@@ -462,23 +468,23 @@
    "views": 4,
    "likes": 1,
    "coments": 1,
-   "views_dia": 0.6,
+   "views_dia": 0.5,
    "engaj": 50.0,
    "hora_brt": "12",
-   "dias": 6.5
+   "dias": 7.4
   },
   {
    "id": "jBavJjK9HI8",
    "titulo": "FREE MONEY Is Hiding in GTA 6 Car Trunks 💰",
    "tipo": "short",
    "dur": 71,
-   "views": 450,
+   "views": 464,
    "likes": 1,
    "coments": 1,
-   "views_dia": 67.7,
+   "views_dia": 62.0,
    "engaj": 0.4,
    "hora_brt": "09",
-   "dias": 6.6
+   "dias": 7.5
   },
   {
    "id": "8ENKRnmz-9o",
@@ -488,10 +494,10 @@
    "views": 13,
    "likes": 1,
    "coments": 1,
-   "views_dia": 2.1,
+   "views_dia": 1.9,
    "engaj": 15.4,
    "hora_brt": "22",
-   "dias": 6.1
+   "dias": 6.9
   },
   {
    "id": "Kw5tDGk_Xv4",
@@ -504,7 +510,7 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "16",
-   "dias": 5.4
+   "dias": 6.2
   },
   {
    "id": "uAr8e1CuA6k",
@@ -517,7 +523,7 @@
    "views_dia": 0.2,
    "engaj": 200.0,
    "hora_brt": "12",
-   "dias": 5.5
+   "dias": 6.4
   },
   {
    "id": "NZstdWK7tMk",
@@ -530,7 +536,7 @@
    "views_dia": 0.2,
    "engaj": 100.0,
    "hora_brt": "09",
-   "dias": 5.6
+   "dias": 6.5
   },
   {
    "id": "5xh1bWqi2nw",
@@ -543,7 +549,7 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "16",
-   "dias": 4.4
+   "dias": 5.2
   },
   {
    "id": "uvfhpIXMkX4",
@@ -553,10 +559,10 @@
    "views": 76,
    "likes": 1,
    "coments": 1,
-   "views_dia": 17.0,
+   "views_dia": 14.3,
    "engaj": 2.6,
    "hora_brt": "13",
-   "dias": 4.5
+   "dias": 5.3
   },
   {
    "id": "Xz2vUTiSlk4",
@@ -566,10 +572,10 @@
    "views": 62,
    "likes": 1,
    "coments": 1,
-   "views_dia": 13.3,
+   "views_dia": 11.3,
    "engaj": 3.2,
    "hora_brt": "09",
-   "dias": 4.6
+   "dias": 5.5
   },
   {
    "id": "7g3X5Y8aYp8",
@@ -582,20 +588,20 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "21",
-   "dias": 4.1
+   "dias": 5.0
   },
   {
    "id": "xkyk5UYDW3M",
    "titulo": "These GTA 6 Safe Codes Never Change 💰",
    "tipo": "short",
    "dur": 73,
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "coments": 1,
-   "views_dia": 1.5,
-   "engaj": 20.0,
+   "views_dia": 1.4,
+   "engaj": 16.7,
    "hora_brt": "16",
-   "dias": 3.4
+   "dias": 4.2
   },
   {
    "id": "vKYDSJ4UI7o",
@@ -608,37 +614,37 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "13",
-   "dias": 3.5
+   "dias": 4.3
   },
   {
    "id": "eckKOgpnLrg",
    "titulo": "GTA 6 Cheats: All 18 Working Codes & How To Unlock Them (PS5 & Xbox)",
    "tipo": "longo",
    "dur": 930,
-   "views": 12,
+   "views": 14,
    "likes": 0,
    "coments": 1,
-   "views_dia": 3.4,
-   "engaj": 8.3,
+   "views_dia": 3.2,
+   "engaj": 7.1,
    "hora_brt": "12",
-   "dias": 3.5
+   "dias": 4.4
   },
   {
    "id": "Oj8OEjBUX84",
    "titulo": "TOP 5 CHEATS to Unlock First in GTA 6 (Ranked) 🔥",
    "tipo": "short",
    "dur": 80,
-   "views": 82,
+   "views": 83,
    "likes": 1,
    "coments": 1,
-   "views_dia": 26.1,
+   "views_dia": 20.8,
    "engaj": 2.4,
    "hora_brt": "21",
-   "dias": 3.1
+   "dias": 4.0
   },
   {
    "id": "yLr3-Puka6s",
-   "titulo": "GTA 6 Has a Secret Portal Back to Vice City 🌴",
+   "titulo": "GTA 6: LOCATE THE HIDDEN VICE CITY PORTAL – Step‑by‑Step Guide 🌴",
    "tipo": "short",
    "dur": 52,
    "views": 0,
@@ -647,20 +653,20 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "16",
-   "dias": 2.4
+   "dias": 3.2
   },
   {
    "id": "asJ_iRztkus",
    "titulo": "FIGHT SATAN in GTA 6 for a Secret Shotgun 😈",
    "tipo": "short",
    "dur": 50,
-   "views": 4,
+   "views": 8,
    "likes": 0,
    "coments": 1,
-   "views_dia": 1.6,
-   "engaj": 25.0,
+   "views_dia": 2.4,
+   "engaj": 12.5,
    "hora_brt": "13",
-   "dias": 2.5
+   "dias": 3.3
   },
   {
    "id": "4in4d3QzqT0",
@@ -670,10 +676,10 @@
    "views": 17,
    "likes": 0,
    "coments": 1,
-   "views_dia": 7.9,
+   "views_dia": 5.7,
    "engaj": 5.9,
    "hora_brt": "21",
-   "dias": 2.1
+   "dias": 3.0
   },
   {
    "id": "SuaKea1iKJw",
@@ -683,10 +689,10 @@
    "views": 16,
    "likes": 0,
    "coments": 1,
-   "views_dia": 11.8,
+   "views_dia": 7.3,
    "engaj": 6.2,
    "hora_brt": "16",
-   "dias": 1.4
+   "dias": 2.2
   },
   {
    "id": "OeScNTe9pfo",
@@ -699,72 +705,111 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "13",
-   "dias": 1.5
+   "dias": 2.3
   },
   {
    "id": "m_u7JSFtkCE",
    "titulo": "How To Make Money Fast In GTA 6 (8 Best Methods Ranked)",
    "tipo": "longo",
    "dur": 531,
-   "views": 3,
+   "views": 2,
    "likes": 0,
    "coments": 1,
-   "views_dia": 2.0,
-   "engaj": 33.3,
+   "views_dia": 0.8,
+   "engaj": 50.0,
    "hora_brt": "12",
-   "dias": 1.5
+   "dias": 2.4
   },
   {
    "id": "E5XQYsVYV2k",
    "titulo": "TOP 5 FASTEST Ways to Make Money in GTA 6 (Ranked) 💰",
    "tipo": "short",
    "dur": 50,
-   "views": 103,
+   "views": 126,
    "likes": 2,
    "coments": 1,
-   "views_dia": 89.8,
-   "engaj": 2.9,
+   "views_dia": 63.4,
+   "engaj": 2.4,
    "hora_brt": "21",
-   "dias": 1.1
+   "dias": 2.0
   },
   {
    "id": "_-xILEeeWP0",
    "titulo": "How To Lower Your Criminal Profile in GTA 6 ⚠️",
    "tipo": "short",
    "dur": 46,
-   "views": 43,
+   "views": 83,
    "likes": 0,
    "coments": 1,
-   "views_dia": 121.3,
-   "engaj": 2.3,
+   "views_dia": 69.4,
+   "engaj": 1.2,
    "hora_brt": "16",
-   "dias": 0.4
+   "dias": 1.2
   },
   {
    "id": "2Po_vJBzf88",
    "titulo": "STEAL ANY KEYLESS CAR in GTA 6 (Key Cloner Guide) 🚨",
    "tipo": "short",
    "dur": 50,
-   "views": 117,
+   "views": 267,
    "likes": 1,
    "coments": 1,
-   "views_dia": 243.8,
-   "engaj": 1.7,
+   "views_dia": 202.0,
+   "engaj": 0.7,
    "hora_brt": "13",
-   "dias": 0.5
+   "dias": 1.3
   },
   {
    "id": "CxgY_7dX86Q",
    "titulo": "5 THINGS You Can MISS FOREVER in GTA 6 (Ranked) ⚠️",
    "tipo": "short",
    "dur": 52,
-   "views": 3,
+   "views": 22,
    "likes": 0,
    "coments": 1,
-   "views_dia": 20.5,
-   "engaj": 33.3,
+   "views_dia": 22.3,
+   "engaj": 4.5,
    "hora_brt": "21",
-   "dias": 0.1
+   "dias": 1.0
+  },
+  {
+   "id": "ELVdwcVqxOM",
+   "titulo": "How to Permanently Register Any Car in GTA 6 (Step-by-Step) 🚗",
+   "tipo": "short",
+   "dur": 49,
+   "views": 40,
+   "likes": 0,
+   "coments": 1,
+   "views_dia": 203.7,
+   "engaj": 2.5,
+   "hora_brt": "16",
+   "dias": 0.2
+  },
+  {
+   "id": "BBlLPopa0ic",
+   "titulo": "TOP 5 Military Vehicles You Can Steal in GTA 6 (Ranked) ✈️",
+   "tipo": "short",
+   "dur": 52,
+   "views": 14,
+   "likes": 0,
+   "coments": 1,
+   "views_dia": 48.8,
+   "engaj": 7.1,
+   "hora_brt": "13",
+   "dias": 0.3
+  },
+  {
+   "id": "7lC5LCczouo",
+   "titulo": "Never Lose Your Guns in GTA 6 — Do This ⚠️",
+   "tipo": "short",
+   "dur": 63,
+   "views": 2,
+   "likes": 0,
+   "coments": 1,
+   "views_dia": 4.5,
+   "engaj": 50.0,
+   "hora_brt": "10",
+   "dias": 0.4
   }
  ]
 }

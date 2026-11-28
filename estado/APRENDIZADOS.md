@@ -1,61 +1,49 @@
-# Aprendizados automáticos do canal — 28/11/2026 00:31
+# Aprendizados automáticos do canal — 28/11/2026 20:43
 
 _Gerado pelo robô a partir do desempenho real dos vídeos. A produção DEVE aplicar isto no longo e nos Shorts do dia._
 
 ## O que está funcionando  
-**Assuntos que geram mais visualizações/dia**  
-- *Guia prático* (ex.: “Key Cloner”, “Lower Your Criminal Profile”).  
-- *Novidades que impactam o gameplay* (ex.: “6 Wanted Stars Are Back”, “Cops Are Smarter”).  
-- *Primeiros passos/primeira coisa a fazer* (“Do This FIRST in GTA 6”).  
-
-**Palavras‑chave que aparecem nos tops**  
-- **“How/Do/How To”**, **“First”, “Back”, “Made”, “Fast”, “Secret”, “Guide”**.  
-- Verbos de ação fortes: **STEAL, LOWER, MAKE, KNOW, UNLOCK**.  
-
-**Emojis** – sempre 1‑2, de preferência 🚨, ⚠️, 💰, 🔥, 🎮. Eles aparecem em 100 % dos Shorts com > 100 views/dia.  
-
-**Duração** – 45 – 70 s. O melhor (117 views) tem 50 s; a maioria dos top 5 está entre 46 s e 71 s.  
-
-**Horário de publicação** – Entre 09 h e 13 h BRT. Os três Shorts com maior “views / dia” foram postados às 09 h, 11 h e 13 h.  
-
----
+| Padrão | Detalhes |
+|---|---|
+| **Assunto** | Dicas práticas que resolvem um problema imediato (ex.: “Como registrar carro permanentemente”, “Keyless Car hack”, “Primeiro passo obrigatório”). |
+| **Palavras‑chave** | “How to / Guide / Step‑by‑Step”, “First / Before it’s too late”, “Secret / Hack / Trick”, “$‑money”. |
+| **Emoji** | Sempre 1 🚗, 🚨, ⚠️, 💰, 🔥 no final do título – chama atenção e ocupa espaço visual. |
+| **Duração** | Shorts entre **45 – 70 s** geram a maior média de visualizações diárias (≈ 150 v/dia). |
+| **Horário de publicação** | Entre **09h – 13h BRT** – picos de visualizações nos vídeos postados nesse intervalo. |
+| **Engajamento** | Shorts com 2‑5 % de “engagement” ainda superam os de 7 % quando a visualização diária é alta; foco em CTR, não só likes. |
+| **Formato** | Listas “Top 5/6”, “Step‑by‑Step”, “First thing you must do”. Estrutura clara, fácil de consumir. |
 
 ## O que evitar  
-- Títulos genéricos ou “click‑bait” sem palavra‑chave (ex.: “TOP 5 CHEATS” – baixa visualização).  
-- Durações > 80 s (queda de “views / dia”).  
-- Publicação depois de 16 h BRT tende a gerar menos tráfego (ex.: shorts às 18 h, 21 h).  
-- Falta de emoji ou uso de emojis irrelevantes (ex.: nenhum emoji nas 0‑view).  
-- Conteúdo que parece “pré‑lançamento” ou “teoria” (ex.: “Release Is 2 Days Away” – 0 views).  
-
----
+| Padrão ruim | Por quê |
+|---|---|
+| **Longos > 8 min** | Média de 3 v/dia – quase nenhum retorno. |
+| **Títulos genéricos** | “Reviews Are In”, “Everything You Need to Know” → baixa curiosidade, CTR baixo. |
+| **Emoji fora de contexto** | Vídeos sem emoji ou com emojis múltiplos (ex.: 3 🚀) têm menos cliques. |
+| **Postagem após 18h** | Shorts publicados depois das 18h apresentam queda de 30‑40 % nas visualizações diárias. |
+| **Falta de promessa clara** | “STOP Clicking!” ou “SHOCKING” sem indicar o benefício concreto têm < 1 % de engajamento. |
 
 ## Fórmulas de título para amanhã  
 
 ### Shorts (INGLÊS)  
-1. **“HOW TO [X] IN GTA 6 – QUICK GUIDE 🚀”**  
-2. **“THIS ONE TRICK WILL SAVE YOU $[X] IN GTA 6 💰”**  
-3. **“WHY THE NEW [X] IS BREAKING GTA 6 (What You Need to Know) ⚠️”**  
-4. **“STEAL THIS [X] BEFORE EVERYONE DOES – 30‑SEC METHOD 🚨”**  
-5. **“TOP 3 QUICK WAYS TO BOOST YOUR REPUTATION IN GTA 6 🎮”**  
-6. **“WHAT THE COPS ARE DOING DIFFERENT IN GTA 6 – NEW WANTED SYSTEM 🔥”**  
+1. **“How to Unlock the Hidden $[X] Car Loot in GTA 6 – Quick Guide 🚗”**  
+2. **“Steal Any Keyless Car in GTA 6 – The Exact Key Cloner Method 🚨”**  
+3. **“First 5 Minutes in GTA 6: Must‑Do Tips Before the Police Catch You ⚠️”**  
+4. **“Top 3 Fastest Money‑Making Missions in GTA 6 – Ranked 💰”**  
+5. **“Why 6 Wanted Stars Are Back – New Cop AI Explained 🚔”**  
+6. **“Secret Easter Egg #$[X] You Missed on Day 1 in GTA 6 🔥”**  
 
 ### Vídeos longos (INGLÊS)  
-1. **“THE ULTIMATE GTA 6 MONEY‑MAKING GUIDE – 8 METHODS RANKED (Day 1)”**  
-2. **“GTA 6 FULL WALKTHROUGH: EVERYTHING YOU NEED TO KNOW BEFORE PLAYING (Updated [X])”**  
-
-*(Substitua **[X]** pelo número, valor ou evento do dia – ex.: “$500k”, “10 minutes”, “Patch 1.02”).*  
-
----
+1. **“Complete GTA 6 Money‑Making Guide 2024 – 8 Proven Methods (Step‑by‑Step)”**  
+2. **“GTA 6 Full Cheats List 2024 – All 18 Working Codes + How to Use Them Safely”**  
 
 ## Ajustes no vídeo longo  
-1. **Título** – Use a mesma estrutura de “TOP X / GUIDE / RANKED” + emoji. Ex.: “GTA 6 MONEY‑MAKING GUIDE – 8 METHODS RANKED 💰”.  
-2. **Thumbnail** – Imagem de alta‑contraste, número grande (8), ícone de dinheiro e emoji 💸. Texto curto: “FAST $”.  
-3. **Gancho (primeiros 30 s)** – Comece com uma frase de impacto: “In the first 10 minutes you can earn $[X] – here’s how.”, mostre rapidamente o resultado (cenas de dinheiro aparecendo), depois apresente a lista.  
-
----
+1. **Título** – Adote a mesma fórmula “Complete … Guide – X Proven Methods”. Use número (8) e promessa clara.  
+2. **Thumbnail** – Imagem de tela com **emoji** (💰 + 🚗) e texto em bold “8 Ways to Earn $10K Fast”. Cores contrastantes (amarelo‑preto).  
+3. **Gancho (0‑30 s)** – Inicie com “If you want to make $10 k in the first hour, watch this”. Mostre rapidamente 2‑3 resultados reais (captura de tela do dinheiro).  
+4. **Inserir “short‑style” breaks** – Cada 2‑3 min, coloque um “Quick Tip” de 15 s no estilo Shorts (ex.: “Keyless Car Hack – 5 s”).  
 
 ## O que testar a seguir  
-1. **Horário + Duração** – Publique 3 Shorts às 09 h, 11 h e 13 h com duração entre 48 s e 62 s e compare “views / dia”.  
-2. **Thumbnail + Emoji** – Crie duas versões de thumbnail para o próximo vídeo longo (uma com emoji, outra sem) e meça CTR nas primeiras 24 h.  
+1. **Teste A/B de horário** – Publique 3 Shorts às **09h**, 12h e 15h BRT simultaneamente (mesmo assunto) e compare visualizações/dia.  
+2. **Teste de thumbnail** – Para um vídeo longo, crie duas capas: uma com emoji + texto curto, outra apenas texto. Meça CTR nas 48 h iniciais.  
 
-Esses testes vão confirmar se os padrões identificados mantêm a performance ou se há ajustes finos necessários. Boa produção!
+Essas ações devem elevar o CPM e a taxa de crescimento de inscritos, mantendo o foco no que a audiência já demonstra amar: dicas rápidas, resultados imediatos e visual atraente. Boa sorte!
