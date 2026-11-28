@@ -50,11 +50,12 @@ def ler(p, padrao=None):
 
 
 # ---------------------------------------------------------------- IAs grátis
-def gemini(partes, json_saida=False, max_saida=16000, temp=0.8):
+def gemini(partes, json_saida=False, max_saida=16000, temp=0.8, pensar=None):
     k = os.environ["GEMINI_KEY"]
     corpo = {"contents": [{"role": "user", "parts": partes}],
              "generationConfig": {"maxOutputTokens": max_saida, "temperature": temp, "mediaResolution": "MEDIA_RESOLUTION_LOW",
-                                  **({"responseMimeType": "application/json"} if json_saida else {})}}
+                                  **({"responseMimeType": "application/json"} if json_saida else {}),
+                                  **({"thinkingConfig": {"thinkingLevel": pensar}} if pensar else {})}}
     ultimo = None
     for m in MODELOS_GEMINI:
         for tent in range(3):
@@ -403,6 +404,8 @@ def validar(saida, n, d, pesquisas=()):
             br = [[round(d * k / 7, 1), round(d * k / 7 + 10, 1)] for k in range(1, 6)]
         s["broll"] = br
         s["quote"] = None
+        s.pop("comparar", None)   # sem 2º vídeo-fonte no robô
+        s["broll"] = s["broll"][:8]
         fora = sorted(x for x in numeros(s["narracao"]) if x not in tudo)
         if fora:
             prob.append(f"{s['id']}: these numbers are NOT in the research notes, remove them or replace with verified ones: {fora}")
@@ -464,7 +467,7 @@ def corrigir(saida, prob, pesquisas=()):
                       if npal < 235 else "Remove the weakest sentences; keep the rest word for word.")
                    + " Return only the narration text.\n\n" + s["narracao"])
             try:
-                novo = gemini([{"text": ped}], max_saida=3000, temp=0.5).strip().strip('"')
+                novo = gemini([{"text": ped}], max_saida=8000, temp=0.5, pensar="low").strip().strip('"')
                 if 195 <= len(palavras(novo)) <= 275:
                     s["narracao"] = novo
             except Exception as e:
@@ -479,7 +482,7 @@ def corrigir(saida, prob, pesquisas=()):
                   f"PROBLEMS: {json.dumps(meus)}\nRESEARCH NOTES:\n{nota[:4000]}\nJSON:\n{json.dumps(s, ensure_ascii=False)}")
         for tent in range(2):
             try:
-                novo = json_de(gemini([{"text": pedido}], json_saida=True, max_saida=8000, temp=0.4))
+                novo = json_de(gemini([{"text": pedido}], json_saida=True, max_saida=20000, temp=0.4, pensar="low"))
                 if isinstance(novo, dict) and novo.get("narracao"):
                     shorts[i] = novo; break
             except Exception as e:
@@ -487,6 +490,34 @@ def corrigir(saida, prob, pesquisas=()):
     if any(x.startswith(("only", "carrossel")) for x in prob):
         log("AVISO: faltou Short/post — seguindo com o que tem")
     return saida
+
+
+def reduzir_fonte(job, r):
+    """O vídeo-fonte é 4K e longo: decodificar vários trechos 4K ao mesmo tempo derruba a máquina do GitHub.
+    Recorta só os trechos usados (b-roll e capa) em 1080p num vídeo curto e remapeia os tempos do roteiro."""
+    v = job / "video.mp4"; partes = []; novo_t = 0.0; mapa = {}
+    pedidos = []
+    for s in r["shorts"]:
+        for a, b in s["broll"]:
+            pedidos.append((a, b))
+        t = float(s["thumb"]["t"]); pedidos.append((t, t + 1.5))
+    for i, (a, b) in enumerate(pedidos):
+        if (a, b) in mapa:
+            continue
+        c = job / f"corte{i:03d}.mp4"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{a:.2f}", "-i", str(v), "-t", f"{b - a:.2f}", "-an",
+                        "-vf", "scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,fps=30,setsar=1",
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", str(c)], check=True)
+        from comum import dur
+        dd = dur(c)
+        mapa[(a, b)] = (novo_t, dd); partes.append(c); novo_t += dd
+    lista = job / "cortes.txt"
+    lista.write_text("".join(f"file '{c}'\n" for c in partes))
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lista), "-c", "copy", str(job / "video_cortes.mp4")], check=True)
+    for s in r["shorts"]:
+        s["broll"] = [[round(mapa[(a, b)][0], 2), round(mapa[(a, b)][0] + mapa[(a, b)][1] - 0.05, 2)] for a, b in s["broll"]]
+        t = float(s["thumb"]["t"]); s["thumb"]["t"] = round(mapa[(t, t + 1.5)][0] + 0.3, 2)
+    log(f"fonte reduzida: {len(partes)} trechos, {novo_t:.0f} s em 1080p")
 
 
 # ---------------------------------------------------------------- 6. release + git
@@ -590,9 +621,16 @@ def main():
     json.dump({"palavras": []}, open(job / "transc.json", "w"))   # sem citações do áudio original (quote: null)
 
     M = RAIZ / "motor"
-    for passo_cmd in (["narrar.py", str(job)], ["shorts.py", str(job)], ["carrossel.py", str(job)]):
-        log("rodando", passo_cmd[0])
-        subprocess.run(["python3", str(M / passo_cmd[0])] + passo_cmd[1:], check=True, cwd=RAIZ)
+    roda = lambda nome: (log("rodando", nome), subprocess.run(["python3", str(M / nome), str(job)], check=True, cwd=RAIZ))
+    roda("narrar.py")
+    reduzir_fonte(job, r)
+    json.dump(r, open(job / "roteiro.json", "w"), ensure_ascii=False, indent=1)
+    (job / "video.mp4").rename(job / "video_4k.mp4"); (job / "video_cortes.mp4").rename(job / "video.mp4")
+    try:
+        roda("shorts.py")
+    finally:
+        (job / "video.mp4").rename(job / "video_cortes.mp4"); (job / "video_4k.mp4").rename(job / "video.mp4")
+    roda("carrossel.py")
 
     saida_dir = job / "saida"
     from comum import dur
