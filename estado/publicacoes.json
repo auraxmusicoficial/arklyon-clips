@@ -557,7 +557,7 @@
   "quando": "2026-11-20T20:00:00-03:00",
   "upload": "2026-11-20T17:00:00-03:00",
   "yt_title": "Never Lose Your Guns in GTA 6 — Do This ⚠️",
-  "descricao": "In GTA 6 your car is your armory — store weapons in it or lose them. #GTA6 #GTAVI #Shorts #GTA6Tips",
+  "descricao": "In GTA 6 your car is your armory — store weapons in it or lose them. #GTA6 #GTAVI #Shorts #GTA6Tips\n\n🎬 Full guide 👉 https://youtu.be/m_u7JSFtkCE",
   "tags": [
    "gta 6",
    "gta vi",
@@ -577,14 +577,26 @@
    "tiktok": "6b0008b8d5f8acdd0d85152f",
    "instagram": "6b08285eb21b5d99c5cc42b5"
   },
-  "ajustado": false,
+  "ajustado": true,
   "formato_yt": "completo",
-  "comentario": "Did GTA 6 already eat one of your guns? 👇",
+  "comentario": "Did GTA 6 already eat one of your guns? 👇 Full guide here 👉 https://youtu.be/m_u7JSFtkCE",
   "fb_textos": [],
   "playlist": "shorts",
   "urgente": false,
   "obs": "YouTube fora: Buffer limita 2 Shorts/dia no YouTube",
-  "video_id": "7lC5LCczouo"
+  "video_id": "7lC5LCczouo",
+  "traducoes": {
+   "es": {
+    "title": "¡No pierdas tus armas en GTA 6 — Haz esto ⚠️",
+    "description": "En GTA 6 tu coche es tu arsenal — guarda armas en él o piérdelas. #GTA6 #GTAVI #Shorts #GTA6Tips\n\n🎬 Guía completa 👉 https://youtu.be/m_u7JSFtkCE"
+   },
+   "pt": {
+    "title": "Não perca suas armas no GTA 6 — Faça isso ⚠️",
+    "description": "No GTA 6 seu carro é seu arsenal — guarde armas nele ou as perca. #GTA6 #GTAVI #Shorts #GTA6Tips\n\n🎬 Guia completa 👉 https://youtu.be/m_u7JSFtkCE"
+   }
+  },
+  "na_playlist": true,
+  "comentou": true
  },
  {
   "tipo": "short",
