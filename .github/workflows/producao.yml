@@ -44,10 +44,10 @@ jobs:
           git pull -q --rebase || true
           if [ "${{ github.event.inputs.modo }}" = "teste" ]; then python3 motor/produzir.py --teste; else python3 motor/produzir.py; fi
       - name: Guardar o trabalho de teste
-        if: always() && github.event.inputs.modo == 'teste'
+        if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: teste-producao
+          name: trabalho-producao
           path: |
             /tmp/job/*/roteiro.json
             /tmp/job/*/carrossel.json

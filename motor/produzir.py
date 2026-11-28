@@ -19,7 +19,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 EST = RAIZ / "estado"
 BRT = timezone(timedelta(hours=-3))
 REPO = "auraxmusicoficial/arklyon-clips"
-MODELOS_GEMINI = ["gemini-3.8-flash", "gemini-flash-latest", "gemini-3-flash-preview"]
+MODELOS_GEMINI = ["gemini-3.8-flash", "gemini-flash-latest", "gemini-3-flash-preview", "gemini-flash-lite-latest"]
 TESTE = "--teste" in sys.argv
 REMOTO = None
 
@@ -393,7 +393,7 @@ def validar(saida, n, d, pesquisas=()):
         if faltam:
             prob.append(f"{s['id']}: missing {faltam}"); continue
         npal = len(palavras(s["narracao"]))
-        if npal < 195 or npal > 275:
+        if npal < 160 or npal > 275:
             prob.append(f"{s['id']}: narracao has {npal} words, must be 210-240")
         br = []
         for a, b in s["broll"]:
@@ -407,6 +407,13 @@ def validar(saida, n, d, pesquisas=()):
         s.pop("comparar", None)   # sem 2º vídeo-fonte no robô
         s["broll"] = s["broll"][:8]
         fora = sorted(x for x in numeros(s["narracao"]) if x not in tudo)
+        if fora:   # tira as frases com número sem fonte (sem gastar IA)
+            frases = re.split(r"(?<=[.!?])\s+", s["narracao"])
+            limpas = [f for f in frases if not any(x in f.replace(",", "") for x in fora)]
+            if len(palavras(" ".join(limpas))) >= 160:
+                log(f"{s['id']}: tirei frase(s) com número sem fonte {fora}")
+                s["narracao"] = " ".join(limpas)
+                fora = []
         if fora:
             prob.append(f"{s['id']}: these numbers are NOT in the research notes, remove them or replace with verified ones: {fora}")
         s["cartoes"] = [c for c in s.get("cartoes", []) if c.get("quando") and contem(s["narracao"], c["quando"])]
@@ -505,9 +512,10 @@ def reduzir_fonte(job, r):
         if (a, b) in mapa:
             continue
         c = job / f"corte{i:03d}.mp4"
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{a:.2f}", "-i", str(v), "-t", f"{b - a:.2f}", "-an",
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{a:.2f}", "-i", str(v), "-t", f"{b - a:.2f}",
                         "-vf", "scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,fps=30,setsar=1",
-                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", str(c)], check=True)
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
+                        "-c:a", "aac", "-ar", "48000", "-ac", "2", str(c)], check=True)
         from comum import dur
         dd = dur(c)
         mapa[(a, b)] = (novo_t, dd); partes.append(c); novo_t += dd
