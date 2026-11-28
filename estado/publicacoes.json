@@ -2511,7 +2511,7 @@
   "quando": "2026-11-28T13:00:00-03:00",
   "upload": "2026-11-28T10:00:00-03:00",
   "yt_title": "TOP 5 Military Vehicles You Can Steal in GTA 6 (Ranked) ✈️",
-  "descricao": "Ranking the deadliest military vehicles you can break into at Mile Zero Air Station! Which one is your favorite? #GTA6 #GTAVI #Shorts #Gaming",
+  "descricao": "Ranking the deadliest military vehicles you can break into at Mile Zero Air Station! Which one is your favorite? #GTA6 #GTAVI #Shorts #Gaming\n\n🎬 Full guide 👉 https://youtu.be/m_u7JSFtkCE",
   "tags": [
    "gta 6",
    "gta vi",
@@ -2530,19 +2530,32 @@
    "tiktok": "6b0afa284922b25e3fc66e16",
    "instagram": "6b0afa29c2294c5dfcda14e2"
   },
-  "ajustado": false,
+  "ajustado": true,
   "formato_yt": "rapido",
-  "comentario": "Which military vehicle are you stealing first? 🪖",
+  "comentario": "Which military vehicle are you stealing first? 🪖 Full guide here 👉 https://youtu.be/m_u7JSFtkCE",
   "fb_textos": [],
   "playlist": "shorts",
-  "urgente": false
+  "urgente": false,
+  "traducoes": {
+   "es": {
+    "title": "TOP 5 Vehículos Militares que Puedes Robar en GTA 6 (Clasificados) ✈️",
+    "description": "Clasificando los vehículos militares más letales que puedes infiltrarte en la Mile Zero Air Station. ¿Cuál es tu favorito? #GTA6 #GTAVI #Shorts #Gaming\n\n🎬 Guía completa 👉 https://youtu.be/m_u7JSFtkCE"
+   },
+   "pt": {
+    "title": "TOP 5 Veículos Militares que Você Pode Roubar no GTA 6 (Classificado) ✈️",
+    "description": "Classificando os veículos militares mais mortais que você pode invadir na Mile Zero Air Station! Qual é o seu favorito? #GTA6 #GTAVI #Shorts #Gaming\n\n🎬 Guia completa 👉 https://youtu.be/m_u7JSFtkCE"
+   }
+  },
+  "video_id": "BBlLPopa0ic",
+  "na_playlist": true,
+  "comentou": true
  },
  {
   "tipo": "short",
   "quando": "2026-11-28T16:00:00-03:00",
   "upload": "2026-11-28T13:00:00-03:00",
   "yt_title": "How to Permanently Register Any Car in GTA 6 (Step-by-Step) 🚗",
-  "descricao": "Stop letting your tuned rides despawn! Here is the exact guide to registering any stolen car in GTA 6. #GTA6 #GTAVI #Tutorial #GamingTips",
+  "descricao": "Stop letting your tuned rides despawn! Here is the exact guide to registering any stolen car in GTA 6. #GTA6 #GTAVI #Tutorial #GamingTips\n\n🎬 Full guide 👉 https://youtu.be/m_u7JSFtkCE",
   "tags": [
    "gta 6",
    "gta vi",
@@ -2561,16 +2574,28 @@
    "tiktok": "6b0afa2a87a1e2d7ec7429b2",
    "instagram": "6b0afa2b87a1e2d7ec7429fc"
   },
-  "ajustado": false,
+  "ajustado": true,
   "formato_yt": "rapido",
-  "comentario": "What is the first car you are going to register? 🏎️",
+  "comentario": "What is the first car you are going to register? 🏎️ Full guide here 👉 https://youtu.be/m_u7JSFtkCE",
   "fb_textos": [],
   "playlist": "shorts",
   "urgente": false,
   "quando_redes": {
    "tiktok": "18:00",
    "instagram": "16:00"
-  }
+  },
+  "traducoes": {
+   "es": {
+    "title": "Cómo Registrar Permanentemente Cualquier Coche en GTA 6 (Paso a Paso) 🚗",
+    "description": "¡No dejes que tus vehículos tunados desaparezcan! Aquí tienes la guía exacta para registrar cualquier coche robado en GTA 6. #GTA6 #GTAVI #Tutorial #GamingTips\n\n🎬 Guía completa 👉 https://youtu.be/m_u7JSFtkCE"
+   },
+   "pt": {
+    "title": "Como Registrar Permanentemente Qualquer Carro no GTA 6 (Passo a Passo) 🚗",
+    "description": "Pare de deixar seus carros tunados sumirem! Aqui está o guia exato para registrar qualquer carro roubado no GTA 6. #GTA6 #GTAVI #Tutorial #GamingTips\n\n🎬 Guia completa 👉 https://youtu.be/m_u7JSFtkCE"
+   }
+  },
+  "video_id": "ELVdwcVqxOM",
+  "na_playlist": true
  },
  {
   "tipo": "carrossel",
