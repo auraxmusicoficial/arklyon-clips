@@ -2717,7 +2717,9 @@
    }
   },
   "video_id": "FXAv8vRRF6Q",
-  "na_playlist": true
+  "na_playlist": true,
+  "publico_ok": true,
+  "comentou": true
  },
  {
   "tipo": "short",
