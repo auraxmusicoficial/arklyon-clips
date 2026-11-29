@@ -2676,7 +2676,7 @@
   "quando": "2026-11-29T16:00:00-03:00",
   "upload": "2026-11-29T13:00:00-03:00",
   "yt_title": "How to Open Bank Vaults SILENTLY in GTA 6 💰🚨",
-  "descricao": "Stop blowing up vault doors in GTA 6! Here is the silent pro method for maximum cash. Have you hit a bank yet? #GTA6 #GTAVI #Shorts #Heist",
+  "descricao": "Stop blowing up vault doors in GTA 6! Here is the silent pro method for maximum cash. Have you hit a bank yet? #GTA6 #GTAVI #Shorts #Heist\n\n🎬 Full guide 👉 https://youtu.be/m_u7JSFtkCE",
   "tags": [
    "gta 6",
    "gta vi",
@@ -2695,9 +2695,9 @@
    "tiktok": "6b0c1118b0c89c1e60259ca8",
    "instagram": "6b0c1119b0c89c1e60259d00"
   },
-  "ajustado": false,
+  "ajustado": true,
   "formato_yt": "rapido",
-  "comentario": "Did you manage to escape the bank heist without blowing the door?",
+  "comentario": "Did you manage to escape the bank heist without blowing the door? Full guide here 👉 https://youtu.be/m_u7JSFtkCE",
   "fb_textos": [],
   "playlist": "shorts",
   "urgente": false,
@@ -2705,7 +2705,19 @@
    "tiktok": "20:00",
    "instagram": "13:00"
   },
-  "yt_direto": "FXAv8vRRF6Q"
+  "yt_direto": "FXAv8vRRF6Q",
+  "traducoes": {
+   "es": {
+    "title": "Cómo abrir cajas fuertes EN SILENCIO en GTA 6 💰🚨",
+    "description": "Deja de volar las puertas de las cajas fuertes en GTA 6! Aquí tienes el método silencioso de pro para conseguir la mayor cantidad de dinero. ¿Ya has asaltado un banco? #GTA6 #GTAVI #Shorts #Heist 🎬 Guía completa 👉 https://youtu.be/m_u7JSFtkCE"
+   },
+   "pt": {
+    "title": "Como abrir cofres bancários SILENCIOSAMENTE no GTA 6 💰🚨",
+    "description": "Pare de explodir as portas dos cofres no GTA 6! Aqui está o método silencioso de profissional para ganhar o máximo de dinheiro. Já invadiu um banco? #GTA6 #GTAVI #Shorts #Heist 🎬 Guia completa 👉 https://youtu.be/m_u7JSFtkCE"
+   }
+  },
+  "video_id": "FXAv8vRRF6Q",
+  "na_playlist": true
  },
  {
   "tipo": "short",
