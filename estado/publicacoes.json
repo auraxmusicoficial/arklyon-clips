@@ -2626,7 +2626,7 @@
   "quando": "2026-11-29T13:00:00-03:00",
   "upload": "2026-11-29T10:00:00-03:00",
   "yt_title": "SECRET CAR SECRETS In GTA 6 You Missed 🚨",
-  "descricao": "Did you notice these insane car handling and visual mechanics in GTA 6? What car are you building first? #GTA6 #GTAVI #Shorts #ViceCity",
+  "descricao": "Did you notice these insane car handling and visual mechanics in GTA 6? What car are you building first? #GTA6 #GTAVI #Shorts #ViceCity\n\n🎬 Full guide 👉 https://youtu.be/m_u7JSFtkCE",
   "tags": [
    "gta 6",
    "gta vi",
@@ -2645,9 +2645,9 @@
    "tiktok": "6b0c1116ddde5ee10f21347b",
    "instagram": "6b0c1117c0909a5106133e22"
   },
-  "ajustado": false,
+  "ajustado": true,
   "formato_yt": "rapido",
-  "comentario": "Which car are you modifying the minute you touch Vice City?",
+  "comentario": "Which car are you modifying the minute you touch Vice City? Full guide here 👉 https://youtu.be/m_u7JSFtkCE",
   "fb_textos": [],
   "playlist": "shorts",
   "urgente": false,
@@ -2655,7 +2655,19 @@
    "tiktok": "11:00",
    "instagram": "13:00"
   },
-  "yt_direto": "yDAsXN5RR10"
+  "yt_direto": "yDAsXN5RR10",
+  "traducoes": {
+   "es": {
+    "title": "SECRETOS DE COCHES EN GTA 6 Que Te Perdiste 🚨",
+    "description": "¿Notaste estas locas mecánicas de manejo y visuales en GTA 6? ¿Qué coche vas a construir primero? #GTA6 #GTAVI #Shorts #ViceCity 🎬 Guía completa 👉 https://youtu.be/m_u7JSFtkCE"
+   },
+   "pt": {
+    "title": "SEGREDOS DE CARROS NO GTA 6 Que Você Perdeu 🚨",
+    "description": "Você percebeu essas mecânicas insanas de direção e visual em GTA 6? Qual carro você vai montar primeiro? #GTA6 #GTAVI #Shorts #ViceCity 🎬 Guia completa 👉 https://youtu.be/m_u7JSFtkCE"
+   }
+  },
+  "video_id": "yDAsXN5RR10",
+  "na_playlist": true
  },
  {
   "tipo": "short",
