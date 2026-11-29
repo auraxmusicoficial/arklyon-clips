@@ -2667,7 +2667,9 @@
    }
   },
   "video_id": "yDAsXN5RR10",
-  "na_playlist": true
+  "na_playlist": true,
+  "publico_ok": true,
+  "comentou": true
  },
  {
   "tipo": "short",
@@ -2702,7 +2704,8 @@
   "quando_redes": {
    "tiktok": "20:00",
    "instagram": "13:00"
-  }
+  },
+  "yt_direto": "FXAv8vRRF6Q"
  },
  {
   "tipo": "short",
