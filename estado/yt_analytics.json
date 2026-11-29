@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-28",
+ "gerado": "2026-11-29",
  "fontes": [
   {
    "insightTrafficSourceType": "SHORTS",
@@ -251,6 +251,18 @@
    "views": 40,
    "averageViewPercentage": 10.65,
    "averageViewDuration": 69
+  },
+  {
+   "creatorContentType": "shorts",
+   "views": 5454,
+   "averageViewPercentage": 57.09000000000001,
+   "averageViewDuration": 35
+  },
+  {
+   "creatorContentType": "videoOnDemand",
+   "views": 37,
+   "averageViewPercentage": 12.02,
+   "averageViewDuration": 74
   }
  ],
  "dias": [
@@ -366,6 +378,12 @@
    "day": "2026-11-26",
    "views": 91,
    "averageViewPercentage": 19.23,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-24",
+   "views": 100,
+   "averageViewPercentage": 34.37,
    "subscribersGained": 0
   }
  ],
@@ -1068,6 +1086,27 @@
    "views": 0,
    "averageViewDuration": 22,
    "averageViewPercentage": 33.48,
+   "subscribersGained": 0
+  },
+  {
+   "video": "eckKOgpnLrg",
+   "views": 6,
+   "averageViewDuration": 103,
+   "averageViewPercentage": 11.14,
+   "subscribersGained": 0
+  },
+  {
+   "video": "7g3X5Y8aYp8",
+   "views": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "vKYDSJ4UI7o",
+   "views": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
    "subscribersGained": 0
   }
  ]

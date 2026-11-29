@@ -15,7 +15,7 @@
   "titulo_novo": "STOP: GTA 6's 'Crazy' Mode Is Actually a Trap 🚫",
   "views_dia_antes": 0.3,
   "mediana_tipo": 24.3,
-  "views_dia_agora": 0.2
+  "views_dia_agora": 0.1
  },
  "h-zUFcFzLfs": {
   "tipo": "short",
@@ -24,7 +24,7 @@
   "titulo_novo": "SHOCKING: GTA 6 Physics Break Reality 🤯",
   "views_dia_antes": 0.3,
   "mediana_tipo": 24.3,
-  "views_dia_agora": 0.2
+  "views_dia_agora": 0.1
  },
  "xJacJXth4ac": {
   "tipo": "longo",
@@ -131,6 +131,15 @@
   "titulo_antigo": "GTA 6 Has a Secret Portal Back to Vice City 🌴",
   "titulo_novo": "GTA 6: LOCATE THE HIDDEN VICE CITY PORTAL – Step‑by‑Step Guide 🌴",
   "views_dia_antes": 0.0,
-  "mediana_tipo": 3.1
+  "mediana_tipo": 3.1,
+  "views_dia_agora": 0.0
+ },
+ "OeScNTe9pfo": {
+  "tipo": "short",
+  "quando": "2026-11-29T00:29:42.754979-03:00",
+  "titulo_antigo": "ROB CRIMINALS, Not Stores, in GTA 6 💰",
+  "titulo_novo": "GTA 6: Why Stealing From Gangs Pays MORE Than Banks 💎",
+  "views_dia_antes": 0.0,
+  "mediana_tipo": 3.4
  }
 }

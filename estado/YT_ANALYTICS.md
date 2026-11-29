@@ -1,4 +1,4 @@
-# YouTube Analytics (últimos 28 dias, dados até ~2 dias atrás) — gerado 2026-11-28
+# YouTube Analytics (últimos 28 dias, dados até ~2 dias atrás) — gerado 2026-11-29
 
 Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo de 45% o YouTube para de mostrar). Longo bom: 35%+.
 
@@ -12,8 +12,8 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 - NO_LINK_OTHER: 2 views
 
 ## Por tipo
-- shorts: 5461 views, retenção 57%, 35s em média
-- videoOnDemand: 40 views, retenção 11%, 69s em média
+- shorts: 5454 views, retenção 57%, 35s em média
+- videoOnDemand: 37 views, retenção 12%, 74s em média
 
 ## Países
 - US: 1557
@@ -33,7 +33,7 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 - 2026-11-21: 184 views, retenção 53%, +0 inscritos
 - 2026-11-22: 259 views, retenção 68%, +0 inscritos
 - 2026-11-23: 169 views, retenção 49%, +0 inscritos
-- 2026-11-24: 100 views, retenção 21%, +0 inscritos
+- 2026-11-24: 100 views, retenção 34%, +0 inscritos
 - 2026-11-25: 97 views, retenção 33%, +0 inscritos
 - 2026-11-26: 91 views, retenção 19%, +0 inscritos
 
@@ -60,7 +60,7 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 | 2026-11-22 | 13 | 45% | 33s | 0 | STEAL ATMs in GTA 6? 168 of Them Can Be Towed 😳 |
 | 2026-11-18 | 13 | 5% | 27s | 1 | GTA 6 Reviews Are In: A Masterpiece With One Big Catch |
 | 2026-11-25 | 7 | 53% | 26s | 0 | FIGHT SATAN in GTA 6 for a Secret Shotgun 😈 |
-| 2026-11-24 | 6 | 8% | 73s | 0 | GTA 6 Cheats: All 18 Working Codes & How To Unlock Them (PS5 |
+| 2026-11-24 | 6 | 11% | 103s | 0 | GTA 6 Cheats: All 18 Working Codes & How To Unlock Them (PS5 |
 | 2026-11-17 | 5 | 7% | 22s | 0 | GTA 6 Extended Look: Everything It Reveals About the Story |
 | 2026-11-17 | 5 | 5% | 24s | 0 | GTA 6 Release Is 2 Days Away: Everything You Need to Know |
 | 2026-11-24 | 5 | 7% | 5s | 0 | These GTA 6 Safe Codes Never Change 💰 |
@@ -78,11 +78,11 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 | 2026-11-22 | 1 | 68% | 613s | 0 | GTA 6 Wanted System Explained: How To Escape Cops EVERY Time |
 | 2026-11-19 | 0 | 0% | 0s | 0 | GTA 6 BROKE ME: 3 Things You Must Know Before Playing 🎮 |
 | 2026-11-23 | 0 | 0% | 0s | 0 | STOP DOING THIS in GTA 6 (You're Wasting Time) 🛑 |
-| 2026-11-24 | 0 | 8% | 6s | 0 | GTA 6: Why Leaving Lucia Changes Everything 😳 |
+| 2026-11-24 | 0 | 0% | 0s | 0 | GTA 6: Why Leaving Lucia Changes Everything 😳 |
 | 2026-11-20 | 0 | 0% | 0s | 0 | STOP! GTA 6 Cops Track You Like This 👮 |
 | 2026-11-22 | 0 | 0% | 0s | 0 | GTA 6 Cops Are DIFFERENT (You Will Miss These) 🚔 |
 | 2026-11-26 | 0 | 0% | 0s | 0 | ROB CRIMINALS, Not Stores, in GTA 6 💰 |
 | 2026-11-22 | 0 | 0% | 0s | 0 | UNVEILED GTA 6: Hidden Story Secrets & Real Gameplay Preview |
 | 2026-11-20 | 0 | 0% | 0s | 0 | GTA 6: Unlock Hidden $500k Car Trunk Loot – No Cheats Needed |
-| 2026-11-24 | 0 | 33% | 22s | 0 | DON’T MISS GTA 6 Save Trick Before Using Cheats ⚠️ |
+| 2026-11-24 | 0 | 0% | 0s | 0 | DON’T MISS GTA 6 Save Trick Before Using Cheats ⚠️ |
 | 2026-11-20 | 0 | 0% | 0s | 0 | GTA 6 HIDDEN FEATURE Most Players Missed On Day 1 🤫 |
