@@ -298,7 +298,12 @@ NEWS LOG: {json.dumps(ctx['noticias'], ensure_ascii=False)[:2500]}
 OUR RECENT TITLES (do not repeat): {json.dumps(ctx['titulos'], ensure_ascii=False)}
 
 SCENES AVAILABLE IN TODAY'S FOOTAGE: {cenas_txt[:2500]}"""
-    return json_de(gemini([{"text": pedido}], json_saida=True, max_saida=4000))
+    for tent in range(3):   # às vezes o Gemini devolve JSON quebrado: tenta de novo
+        try:
+            return json_de(gemini([{"text": pedido}], json_saida=True, max_saida=6000, temp=0.6))
+        except (ValueError, json.JSONDecodeError) as e:
+            log("temas vieram quebrados, pedindo de novo:", e)
+    raise RuntimeError("o Gemini não devolveu os temas em formato válido")
 
 
 def fatos(tema, pergunta):

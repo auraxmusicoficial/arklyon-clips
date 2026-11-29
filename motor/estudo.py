@@ -205,7 +205,8 @@ def main():
                     break
     vistos_f.write_text(json.dumps(vistos[-400:]))
     if not (notas_nicho or notas_estudo):
-        raise RuntimeError("nenhum vídeo foi assistido hoje")
+        print("AVISO: cota do Gemini acabou — nenhum vídeo assistido hoje; o ESTUDO.md de ontem continua valendo.")
+        return
 
     # o Groq julga e transforma em ações para o nosso canal
     from ia import gerar
