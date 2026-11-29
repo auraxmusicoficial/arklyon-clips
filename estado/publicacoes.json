@@ -2620,5 +2620,132 @@
   ],
   "ajustado": true,
   "quando": "2026-11-28T19:00:00-03:00"
+ },
+ {
+  "tipo": "short",
+  "quando": "2026-11-29T13:00:00-03:00",
+  "upload": "2026-11-29T10:00:00-03:00",
+  "yt_title": "SECRET CAR SECRETS In GTA 6 You Missed 🚨",
+  "descricao": "Did you notice these insane car handling and visual mechanics in GTA 6? What car are you building first? #GTA6 #GTAVI #Shorts #ViceCity",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta 6 cars",
+   "gta 6 vehicle customization",
+   "gta 6 gameplay",
+   "gta 6 driving physics",
+   "vice city",
+   "rockstar games",
+   "gta 6 tips",
+   "gta 6 secrets"
+  ],
+  "thumb": "https://github.com/auraxmusicoficial/arklyon-clips/releases/download/pub-2026-11-29/thumb_s1.jpg",
+  "buffer": {
+   "youtube": "6b0c1115d3271b9fa217205e",
+   "tiktok": "6b0c1116ddde5ee10f21347b",
+   "instagram": "6b0c1117c0909a5106133e22"
+  },
+  "ajustado": false,
+  "formato_yt": "rapido",
+  "comentario": "Which car are you modifying the minute you touch Vice City?",
+  "fb_textos": [],
+  "playlist": "shorts",
+  "urgente": false,
+  "quando_redes": {
+   "tiktok": "11:00",
+   "instagram": "13:00"
+  }
+ },
+ {
+  "tipo": "short",
+  "quando": "2026-11-29T16:00:00-03:00",
+  "upload": "2026-11-29T13:00:00-03:00",
+  "yt_title": "How to Open Bank Vaults SILENTLY in GTA 6 💰🚨",
+  "descricao": "Stop blowing up vault doors in GTA 6! Here is the silent pro method for maximum cash. Have you hit a bank yet? #GTA6 #GTAVI #Shorts #Heist",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta 6 bank vault",
+   "how to rob banks gta 6",
+   "gta 6 snap gun",
+   "gta 6 silent heist",
+   "gta 6 money guide",
+   "gta 6 fleeca bank",
+   "gta 6 gameplay",
+   "vice city banks"
+  ],
+  "thumb": "https://github.com/auraxmusicoficial/arklyon-clips/releases/download/pub-2026-11-29/thumb_s2.jpg",
+  "buffer": {
+   "youtube": "6b0c11177efd61abd3322ec3",
+   "tiktok": "6b0c1118b0c89c1e60259ca8",
+   "instagram": "6b0c1119b0c89c1e60259d00"
+  },
+  "ajustado": false,
+  "formato_yt": "rapido",
+  "comentario": "Did you manage to escape the bank heist without blowing the door?",
+  "fb_textos": [],
+  "playlist": "shorts",
+  "urgente": false,
+  "quando_redes": {
+   "tiktok": "20:00",
+   "instagram": "13:00"
+  }
+ },
+ {
+  "tipo": "short",
+  "quando": "2026-11-29T21:00:00-03:00",
+  "upload": "2026-11-29T18:00:00-03:00",
+  "yt_title": "TOP 5 HIDDEN WEAPONS in GTA 6 Ranked 🎯🔥",
+  "descricao": "These 5 secret gold-tier weapons give you an unfair advantage from day one in GTA 6! Which weapon is your favorite? #GTA6 #GTAVI #Shorts #Ranking",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta 6 hidden weapons",
+   "gta 6 secret weapons",
+   "gta 6 best weapons",
+   "top 5 gta 6 weapons",
+   "gta 6 weapon locations",
+   "assassin nipper gta 6",
+   "vice city secrets",
+   "gta 6 ranking"
+  ],
+  "thumb": "https://github.com/auraxmusicoficial/arklyon-clips/releases/download/pub-2026-11-29/thumb_s3.jpg",
+  "buffer": {
+   "tiktok": "6b0c111c7efd61abd3322fc8",
+   "instagram": "6b0c111dddde5ee10f2136d9"
+  },
+  "ajustado": true,
+  "formato_yt": "rapido",
+  "comentario": "Which secret weapon are you picking up first?",
+  "fb_textos": [],
+  "playlist": "shorts",
+  "urgente": false,
+  "yt_direto": "VxCTxYJBkb8",
+  "video_id": "VxCTxYJBkb8",
+  "quando_redes": {
+   "tiktok": "22:00",
+   "instagram": "16:00"
+  }
+ },
+ {
+  "tipo": "carrossel",
+  "id": "c2",
+  "capa": [
+   "TAG YOUR",
+   "BOAT PILOT",
+   "RIGHT NOW"
+  ],
+  "yt_title": "TAG YOUR BOAT PILOT RIGHT NOW",
+  "buffer": {
+   "instagram": "6b0c111eb0c89c1e60259da5",
+   "tiktok": "6b0c111ed3271b9fa217225a"
+  },
+  "imagens": [
+   "car_c2_01.jpg",
+   "car_c2_02.jpg",
+   "car_c2_03.jpg"
+  ],
+  "ajustado": true,
+  "quando": "2026-11-29T19:00:00-03:00"
  }
 ]
