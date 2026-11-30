@@ -2825,14 +2825,15 @@
    }
   },
   "video_id": "UFLsxl_RgIE",
-  "na_playlist": true
+  "na_playlist": true,
+  "comentou": true
  },
  {
   "tipo": "short",
   "quando": "2026-11-30T16:00:00-03:00",
   "upload": "2026-11-30T13:00:00-03:00",
   "yt_title": "GTA 6 Real World Locations Ranked 📍",
-  "descricao": "Rockstar's attention to detail is insane. Which Leonida location is your favorite? #GTA6 #GTAVI #Miami #Gaming",
+  "descricao": "Rockstar's attention to detail is insane. Which Leonida location is your favorite? #GTA6 #GTAVI #Miami #Gaming\n\n🎬 Full guide 👉 https://youtu.be/m_u7JSFtkCE",
   "tags": [
    "gta 6",
    "gta vi",
@@ -2851,16 +2852,28 @@
    "tiktok": "6b0d6b0045f28e988da90ebe",
    "instagram": "6b0d6b01db2617be1ffdcabf"
   },
-  "ajustado": false,
+  "ajustado": true,
   "formato_yt": "rapido",
-  "comentario": "Which landmark are you visiting first in Vice City? 🏙️",
+  "comentario": "Which landmark are you visiting first in Vice City? 🏙️ Full guide here 👉 https://youtu.be/m_u7JSFtkCE",
   "fb_textos": [],
   "playlist": "shorts",
   "urgente": false,
   "quando_redes": {
    "tiktok": "20:00",
    "instagram": "13:00"
-  }
+  },
+  "traducoes": {
+   "es": {
+    "title": "Ubicaciones del Mundo Real en GTA 6 Clasificadas 📍",
+    "description": "La atención al detalle de Rockstar es una locura. ¿Cuál ubicación de Leonida es tu favorita? #GTA6 #GTAVI #Miami #Gaming\n\n🎬 Guía completa 👉 https://youtu.be/m_u7JSFtkCE"
+   },
+   "pt": {
+    "title": "Locais Reais de GTA 6 Classificados 📍",
+    "description": "A atenção aos detalhes da Rockstar é insana. Qual localização de Leonida é a sua favorita? #GTA6 #GTAVI #Miami #Gaming\n\n🎬 Guia completa 👉 https://youtu.be/m_u7JSFtkCE"
+   }
+  },
+  "video_id": "02zn2dWTSBo",
+  "na_playlist": true
  },
  {
   "tipo": "short",
