@@ -16,8 +16,8 @@
  },
  {
   "quando": "2026-11-18T14:30:00-03:00",
-  "noticia": "GTA 6 review embargo: Metascore 99 (100+ critic reviews), ties Zelda: Ocarina of Time as highest-rated game ever; beats GTA IV (98)",
-  "urgente": false,
+  "noticia": "Primeiras notas das análises (TechRadar 5/5, WCCF 9.6, etc.) e 30 FPS travado — já coberto pelo longo das 12h",
+  "urgente": true,
   "fontes": [
    "https://www.forbes.com/sites/paultassi/2026/11/18/the-gta-6-metacritic-review-score-is-in-and-ties-an-all-time-record/",
    "https://www.notebookcheck.net/GTA-6-reviews-award-99-Metacritic-score-topping-GTA-4-to-become-Rockstar-s-top-rated.1453363.0.html"
@@ -50,7 +50,7 @@
  },
  {
   "quando": "2026-11-18T18:30:00-03:00",
-  "noticia": "Atualização obrigatória no PS5 (1.002.x) para jogar; sem notas oficiais",
+  "noticia": "Indicações ao The Game Awards 2026 (inclui GOTY) — anunciadas em 17/11, não é nova; Sam Houser: 'we hope that you had fun' (declaração curta)",
   "fontes": [
    "https://www.gamesradar.com/news/live/gta-6-release-day-live-coverage/",
    "https://www.newsweek.com/playstation-users-report-access-issues-hours-before-gta-vi-launch-12736310"
@@ -234,6 +234,42 @@
   "porque": "Record-breaking sales figure shows unprecedented commercial success.",
   "visto": "2026-11-28T22:07-03:00",
   "urgente": true,
+  "produzido": false,
+  "via": "robo-groq"
+ },
+ {
+  "titulo": "‘GTA VI’ Soundtrack Tops Billboard 200",
+  "fonte": "Rolling Stone",
+  "url": "https://www.rollingstone.com/music/music-news/gta-vi-soundtrack-number-one-billboard-200-chart-1235663951/",
+  "quando": "2026-11-29",
+  "grande": true,
+  "porque": "First video‑game soundtrack to debut at No. 1",
+  "visto": "2026-11-29T22:15-03:00",
+  "urgente": true,
+  "produzido": false,
+  "via": "robo-groq"
+ },
+ {
+  "titulo": "GTA 6 Players Report Graphics Downgrade After First Patch",
+  "fonte": "Dexerto",
+  "url": "https://www.dexerto.com/gta/gta-6-players-say-simple-ps5-settings-trick-fixes-graphics-downgrade-after-first-patch-3431987/",
+  "quando": "2026-11-29 15:13",
+  "grande": true,
+  "porque": "Patch allegedly reduced visual fidelity, sparking widespread player backlash",
+  "visto": "2026-11-29T22:15-03:00",
+  "urgente": true,
+  "produzido": false,
+  "via": "robo-groq"
+ },
+ {
+  "titulo": "Mississippi Sheriff Warns Parents About GTA 6 Violence",
+  "fonte": "The Independent",
+  "url": "https://www.independent.co.uk/news/world/americas/mississippi-sheriff-gta-6-violence-b3093609.html",
+  "quando": "2026-11-29 23:27",
+  "grande": false,
+  "porque": "Local law‑enforcement criticism highlights social concerns surrounding the game",
+  "visto": "2026-11-29T22:15-03:00",
+  "urgente": false,
   "produzido": false,
   "via": "robo-groq"
  }

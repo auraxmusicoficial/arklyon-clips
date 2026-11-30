@@ -2755,7 +2755,9 @@
   "quando_redes": {
    "tiktok": "22:00",
    "instagram": "16:00"
-  }
+  },
+  "publico_ok": true,
+  "comentou": true
  },
  {
   "tipo": "carrossel",
