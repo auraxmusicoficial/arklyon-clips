@@ -16,8 +16,8 @@
  },
  {
   "quando": "2026-11-18T14:30:00-03:00",
-  "noticia": "GTA 6 review embargo: Metascore 99 (100+ critic reviews), ties Zelda: Ocarina of Time as highest-rated game ever; beats GTA IV (98)",
-  "urgente": false,
+  "noticia": "Primeiras notas das análises (TechRadar 5/5, WCCF 9.6, etc.) e 30 FPS travado — já coberto pelo longo das 12h",
+  "urgente": true,
   "fontes": [
    "https://www.forbes.com/sites/paultassi/2026/11/18/the-gta-6-metacritic-review-score-is-in-and-ties-an-all-time-record/",
    "https://www.notebookcheck.net/GTA-6-reviews-award-99-Metacritic-score-topping-GTA-4-to-become-Rockstar-s-top-rated.1453363.0.html"
@@ -50,7 +50,7 @@
  },
  {
   "quando": "2026-11-18T18:30:00-03:00",
-  "noticia": "Atualização obrigatória no PS5 (1.002.x) para jogar; sem notas oficiais",
+  "noticia": "Indicações ao The Game Awards 2026 (inclui GOTY) — anunciadas em 17/11, não é nova; Sam Houser: 'we hope that you had fun' (declaração curta)",
   "fontes": [
    "https://www.gamesradar.com/news/live/gta-6-release-day-live-coverage/",
    "https://www.newsweek.com/playstation-users-report-access-issues-hours-before-gta-vi-launch-12736310"
@@ -317,6 +317,54 @@
   "grande": true,
   "porque": "Provides full patch details, including critical bug fixes for players.",
   "visto": "2026-11-30T10:20-03:00",
+  "urgente": true,
+  "produzido": false,
+  "via": "robo-groq"
+ },
+ {
+  "titulo": "GTA VI just got a gigantic update with all kinds of fixes",
+  "fonte": "The Verge",
+  "url": "https://www.theverge.com/entertainment/1046322/gta-6-update-november-30",
+  "quando": "Nov 30, 2026, 1:40 PM UTC",
+  "grande": true,
+  "porque": "Massive post‑launch patch fixing major bugs and frame‑rate issues on Xbox.",
+  "visto": "2026-11-30T14:08-03:00",
+  "urgente": true,
+  "produzido": false,
+  "via": "robo-groq"
+ },
+ {
+  "titulo": "GTA 6 Update 1.003.000 Is Live Today – Patch Notes",
+  "fonte": "VICE",
+  "url": "https://www.vice.com/en/article/gta-6-update-1-003-000-patch-notes/",
+  "quando": "Nov 30, 2026, 5:51 AM UTC",
+  "grande": true,
+  "porque": "Official patch addressing weather glitches, progression blockers, and Xbox frame‑rate bug.",
+  "visto": "2026-11-30T14:08-03:00",
+  "urgente": true,
+  "produzido": false,
+  "via": "robo-groq"
+ },
+ {
+  "titulo": "Rockstar rolls out 117 fixes for GTA 6, ends up downgrading visuals on gaming consoles",
+  "fonte": "Digital Trends",
+  "url": "https://www.digitaltrends.com/gaming/rockstar-rolls-out-117-fixes-for-gta-6-ends-up-downgrading-visuals-on-gaming-consoles/",
+  "quando": "Nov 30, 2026, 6:27 AM UTC",
+  "grande": true,
+  "porque": "Patch includes 117 fixes but sparks controversy over perceived visual downgrade.",
+  "visto": "2026-11-30T14:08-03:00",
+  "urgente": true,
+  "produzido": false,
+  "via": "robo-groq"
+ },
+ {
+  "titulo": "GTA 6 PS5 Patch 1.003 Out Now, Get All the Details Here",
+  "fonte": "Push Square",
+  "url": "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here",
+  "quando": "Nov 30, 2026, 6 hours ago",
+  "grande": true,
+  "porque": "Official announcement of the 1.003 patch and rollout schedule for PS5 and Xbox.",
+  "visto": "2026-11-30T14:08-03:00",
   "urgente": true,
   "produzido": false,
   "via": "robo-groq"
