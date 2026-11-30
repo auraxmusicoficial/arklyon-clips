@@ -1,105 +1,115 @@
-# Estudo do dia — 28/11/2026
+# Estudo do dia — 30/11/2026
 
 Gerado pelo robô (Gemini assistiu 1 vídeos do nicho e 0 de estudo, ~0 min de vídeo; Groq julgou). A produção deve ler isto junto com APRENDIZADOS.md.
 
-**## O que está bombando no nicho hoje**  
-- **Assuntos**: guias práticos (ex.: “Key Cloner”, “Lower Your Criminal Profile”), novidades que mudam o gameplay (ex.: “6 Wanted Stars Are Back”, “Cops Are Smarter”), primeiros passos (“Do This FIRST in GTA 6”).  
-- **Formato**: Shorts verticais ≈ 45‑70 s, ritmo rápido, cortes a cada 1‑2 s, texto minimalista ou nenhum texto, narração curta (voz de IA ou voz humana).  
-- **Gancho**: nos primeiros 3‑5 s mostra o resultado final (ex.: dinheiro aparecendo, polícia reagindo) e uma frase de impacto (“In the first 10 minutes you can earn $500k – here’s how”).  
-- **Duração**: 45‑70 s; o melhor short tem 50 s.  
-- **Exemplo real**: “GTA 6 - Hulk Vs Spiderman Challenge” (4 s) – loop ultra‑curto, uso de palavras‑chave fortes e visual bizarro que prende a atenção imediatamente.  
+## O que está bombando no nicho hoje  
+**Assuntos** – Guias práticos que resolvem um problema imediato do jogador (ex.: “Como registrar permanentemente qualquer carro”, “Keyless Car Cloner”, “6 Wanted Stars estão de volta”).  
+**Formato** – Shorts verticais de **45 – 70 s** com cortes rápidos, demonstração ao vivo no jogo e texto/emoji na tela.  
+**Gancho** – Pergunta ou afirmação de urgência nos primeiros **3 s** (“Do THIS First When You Start GTA 6 – Avoid …”), seguida de um clip que já mostra o resultado (ex.: carro roubado sem perseguição).  
+**Duração** – Shorts nessa faixa mantêm alta retenção; vídeos longos só se adaptarem ao mesmo ritmo (gancho nos primeiros 30 s, cortes frequentes).  
+**Exemplo real** – “Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral” – uso de transição rítmica e música em alta para prender a atenção nos primeiros segundos.
 
-**## Aplicar AMANHÃ na produção**  
-1. **Título** – usar as fórmulas de short, ex.:  
-   - “HOW TO STEAL A CAR IN GTA 6 – QUICK GUIDE 🚨”  
-   - “WHY THE NEW WANTED SYSTEM IS BREAKING GTA 6 (What You Need to Know) ⚠️”  
-2. **Gancho (0‑5 s)** – mostrar o resultado (ex.: carro roubado, dinheiro contado) e dizer a frase de impacto “You can earn $X in 30 seconds”.  
-3. **Duração** – cortar entre **48 s e 62 s**; garantir que a edição não ultrapasse 70 s.  
-4. **Thumbnail** – alta‑contraste, número grande (ex.: “1‑MINUTE GUIDE”), ícone de dinheiro ou arma + **emoji** (💰, 🚨).  
-5. **Ritmo de cortes** – trocas a cada 1‑2 s, mantendo a ação visível; inserir micro‑loops de 2‑3 s para reforçar a retenção.  
-6. **Horário de publicação** – programar três shorts às **09 h, 11 h e 13 h BRT**.  
-7. **Emoji no título** – 1‑2 emojis relevantes (🚨, ⚠️, 💰, 🔥, 🎮).  
-8. **Call‑to‑action sutil** – no final 2‑3 s, texto “Subscribe for more GTA 6 tips” sem soar como click‑bait.  
+---
 
-**## Técnicas aprovadas do estudo**  
-- **Uso de palavras‑chave “How/Do/First/Guide/Secret”** no título (seguro, já testado).  
-- **Emoji obrigatório** (🚨, ⚠️, 💰, 🔥, 🎮) – aumenta visualizações nos shorts.  
-- **Loop curto com resultado imediato** (ex.: dinheiro surgindo) – mantém alta retenção, conforme o caso 4 s do “Hulk Vs Spiderman”.  
-- **Publicação entre 09 h‑13 h BRT** – horário comprovado como de maior tráfego.  
-- **Thumbnail com número grande + emoji** – eleva CTR nos vídeos longos.  
+## Aplicar AMANHÃ na produção  
+1. **Título** – Use as fórmulas de título já testadas, inserindo o valor do dia (ex.: `How to Steal Any Sports Car in GTA 6 – No Police Chase! 🚗`).  
+2. **Gancho (0‑3 s)** – Comece com pergunta/alerta de urgência + clip do resultado (ex.: “Quer fugir da polícia sem ser perseguido? Veja agora”).  
+3. **Duração** – Mantenha Shorts entre **45 – 70 s**; vídeos longos devem ter o mesmo ritmo nos primeiros 30 s.  
+4. **Thumb (capa)** – Imagem de alto contraste, foco no carro ou ação, texto máximo **3 palavras** + **1 emoji** (“STEAL CAR 🚗”).  
+5. **Ritmo de cortes** – Corte a cada 2‑3 s, sincronizando com batidas de música ou efeitos sonoros (hipótese para testar).  
+6. **Emoji no título** – Inclua **1‑2** emojis relevantes logo após o título (🚗, 🚨, 💰, ⚠️).  
+7. **Horário de publicação** – Agende para **13 h ou 16 h BRT** (picos de visualizações/dia).  
+8. **Call‑to‑action sutil** – Texto rápido no final (“Like if you’d steal this!”) sem soar como spam.
 
-**## NÃO USAR**  
-- **Compra de views/inscritos, sub4sub, contas falsas ou engajamento falso** – viola as políticas do YouTube e pode resultar em strike ou remoção do canal.  
-- **Click‑bait mentiroso** – títulos que não correspondem ao conteúdo geram alta taxa de rejeição e penalizam o algoritmo.  
-- **Reaproveitamento de vídeo de terceiros sem transformação** – infração de direitos autorais (Content ID).  
-- **Conteúdo repetitivo em loop sem valor informativo** – pode ser classificado como “spam” e reduzir a monetização.  
-- **Automação não oficial no TikTok** – fora das regras da plataforma, risco de banimento.  
+---
 
-**## 3 descobertas principais**  
-1. **Guia prático + emoji = mais views**.  
-2. **Duração 45‑70 s + publicação entre 09‑13 h = pico de tráfego diário**.  
-3. **Gancho visual nos primeiros 5 s (resultado imediato) eleva a retenção acima de 70 %**.
+## Técnicas aprovadas do estudo (seguras e como encaixar no nosso robô)  
+| Técnica | Como implementar no workflow automático |
+|---------|------------------------------------------|
+| **Verb‑action + número + benefício** | O gerador de títulos insere verbos (“How to”, “Do THIS”) + número (5, 6) + benefício (“Make $10k”, “Steal Any Car”). |
+| **Emoji imediato** | Script adiciona 1‑2 emojis ao final do título antes de enviar ao YouTube API. |
+| **Corte rápido sincronizado** | Bot de edição corta a gravação a cada 2‑3 s usando marcadores de áudio (beat‑detect). |
+| **Thumb de alta‑contraste** | Template predefinido que sobrepõe texto‑curto + emoji sobre imagem do gameplay; o bot gera a thumbnail automaticamente. |
+| **Publicação em horário de pico** | Scheduler fixa uploads para 13 h ou 16 h BRT. |
+| **Hook visual nos primeiros 3 s** | Script de edição garante que o clip de “resultado” seja inserido nas primeiras 3 s. |
+| **Engajamento >2 %** – legenda curta + CTA | Bot insere legenda com pergunta curta (“Which car would you steal?”) e CTA de like. |
+
+---
+
+## NÃO USAR (arriscado ou contra as regras)  
+- **Compra de views/inscritos, sub4sub, contas falsas** – viola política de YouTube e pode resultar em strike ou remoção do canal.  
+- **Clickbait mentiroso** – títulos que prometem “ganhar dinheiro real” ou “hack definitivo” são considerados enganosos; reduzem retenção e podem gerar reclamações.  
+- **Reaproveitamento de vídeo de terceiros sem transformação** – infringe direitos autorais (Content ID) e pode levar a strikes.  
+- **Conteúdo repetitivo em loop** – penaliza o algoritmo por baixa retenção e pode ser marcado como spam.  
+- **Automação não oficial no TikTok** – fora das diretrizes da plataforma; não usar para cross‑post.  
+
+---
+
+## 3 descobertas principais  
+1. **Guias práticos + emoji = maior CTR**.  
+2. **Shorts de 45‑70 s publicados às 13 h/16 h BRT geram mais visualizações diárias.**  
+3. **Engajamento >2 % nos Shorts acelera o crescimento do algoritmo.**
 
 ## Temas quentes (o que mais cresceu nas últimas 48 h em qualquer canal — sinal de DEMANDA)
 Use como ideia de ASSUNTO (com ângulo e análise nossos). Nunca use esses vídeos como fonte de imagem. Se for spoiler (finais, mortes, personagens surpresa), avise no título/capa sem revelar.
 
-- Gangnam style Trend | VICE CITY |  GTA 6 GAMEPLAY#shorts #viral — Tashu Tutorial  · 19.716.206 views · 435.924/h
-- GTA 6 Gameplay gone wrong😭😂#funny #comedy #gta6 #shorts #koushalmonga — Koushal Monga · 13.461.551 views · 352.467/h
-- MY FIRST MISSION WITH LUCIA | GTA 6 GAMEPLAY #5 — Techno Gamerz · 6.671.853 views · 259.406/h
-- GTA 6-Hulk Vs Spiderman Challenge😱14 #hulk #spiderman #gta — IM RAHIM 🔥 · 9.721.040 views · 247.707/h
-- Ps5 tod diya😭| Gta 6 gameplay | kanjoos dad | #chetanmonga #comedy #shorts — Cheri's World · 10.550.851 views · 239.771/h
-- Великая Твиттер-битва за GTA 6 (ft. Арсения Маркарян) — i11ushenka · 3.669.304 views · 192.540/h
-- CUANDO JUEGAS DEMASIADO GTA 6 💀🤣 — Alex Crashers · 4.983.248 views · 178.257/h
-- 谁先来就可以先选吗？ #gta  #gta6  #shorts — 猎魔的契约 · 3.445.592 views · 174.743/h
-- GTA 6 на ПК раньше срока: Почему Rockstar в панике сносит интернет — i11ushenka · 6.221.040 views · 158.899/h
-- Flower In A Hurricane – GTA 6 | lyrics | aesthetic | WhatsApp Status | English songs | slowed — LilyChirp · 6.307.766 views · 151.191/h
-- Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral — Mr Imran Magic · 6.019.241 views · 133.114/h
-- Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral — Mr Ansari Magic  · 5.923.013 views · 130.975/h
-- Пранк папа в гта 6 😱🤣Реакция 😆😆😆 Pranking Dad in GTA 6 😱🤣 His reaction 😆😆😆 — Dragon Нургелды 🐉 · 4.878.578 views · 128.938/h
-- I Survived GTA 6 Stars In Real Life! — Stokes Twins · 1.774.407 views · 102.694/h
-- When You Love GTA 6 More Than Your Own Mom 😂🎮 — SpinFactz · 3.726.787 views · 92.645/h
+- Gangnam style Trend | VICE CITY |GTA 6 GAMEPLAY#shorts #viral — Himanshu with AI · 33.645.016 views · 1.562.822/h
+- Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY#shorts #viral — Mr Imran Magic · 32.954.013 views · 1.530.942/h
+- #gta  #gta6  #shorts #kpop — Mu Mu Life Diary · 21.670.090 views · 848.780/h
+- GTA 6. 7. 8. 9. 10 💀🎮 #shorts #shortsfeed — Viishu Bhandari · 8.433.746 views · 223.741/h
+- Gangnam style Trend | VICE CITY |GTA 6 GAMEPLAY#shorts #viral — MISS MAGIC DEMO · 8.817.676 views · 196.221/h
+- SUPERCAR RACING IN VICE CITY! | GTA 6 GAMEPLAY #6 — Techno Gamerz · 7.275.069 views · 179.822/h
+- Jynxzi Breaks Down NickEh30's GTA 6 Playthrough! 💀😭 — iboclips · 4.612.899 views · 163.970/h
+- GTA 6 lover be like 😂🔥| indian family #shorts #indian #chaman #relatable #gta6 #ps5 #bachpan — We r Loser · 6.072.573 views · 156.960/h
+- Part 3 - PLAYING GTA 6 UNTIL I BEAT IT 😎 | GTA 6 MARATHON — GamerFleet · 1.721.877 views · 129.315/h
+- 跟我的节奏一起来啊#gta  #gta6  #shorts #kpop — Mu Mu Life Diary · 5.078.587 views · 128.488/h
+- He got GTA 6 running on PC in under a week with Claude code — CarterPCs · 2.640.854 views · 120.381/h
+- I Tried Every GTA 6 Cheat — LazarBeam · 3.388.133 views · 119.738/h
+- GTA 6 just started a witch hunt.. — Asmongold Clips · 3.123.501 views · 118.532/h
+- I followed GTA6's Most Random NPC — John Scott · 4.037.817 views · 113.130/h
+- Rarest GTA 6 death ever 😭 — John Casterline · 2.989.722 views · 111.713/h
 
 ## Brechas de tema (topo da busca do YouTube, últimos 30 dias)
 Nota alta = canais pequenos conseguem aparecer e ter views (brecha boa). Nota baixa = só gigantes (concorrido). Use os de nota alta como assunto.
 
 | Termo | Nota (0–10) | Média de views no topo | Canais gigantes no topo | Observação |
 |---|---|---|---|---|
-| best car customization tips GTA 6 | 6.9 | 239.033 | 0 | 3 canais pequenos com 20 mil+ views no topo |
-| GTA 6 story timeline explained step by step | 6.5 | 453.003 | 4 | 3 canais pequenos com 20 mil+ views no topo |
-| GTA 6 Easter eggs you missed tutorial | 4.0 | 453.937 | 6 | 2 canais pequenos com 20 mil+ views no topo |
-| quick money making strategies GTA 6 | 3.8 | 228.977 | 3 | 2 canais pequenos com 20 mil+ views no topo |
-| how to unlock hidden weapons GTA 6 | 2.1 | 264.193 | 4 | 1 canais pequenos com 20 mil+ views no topo |
-| GTA 6 secret underground locations guide | 0 | 167.912 | 5 | 0 canais pequenos com 20 mil+ views no topo |
+| gta 6 real world locations map guide | 10 | 1.034.486 | 2 | 5 canais pequenos com 20 mil+ views no topo |
+| gta 6 storyline spoilers before release | 8.0 | 512.545 | 1 | 3 canais pequenos com 20 mil+ views no topo |
+| how to unlock exclusive gta 6 vehicles | 7.0 | 420.931 | 3 | 3 canais pequenos com 20 mil+ views no topo |
+| gta 6 best multiplayer mission ideas | 6.0 | 769.689 | 5 | 3 canais pequenos com 20 mil+ views no topo |
+| gta 6 next-gen graphics comparison guide | 2.5 | 1.386.531 | 6 | 1 canais pequenos com 20 mil+ views no topo |
+| gta 6 vice city hidden easter eggs | 0 | 157.634 | 4 | 0 canais pequenos com 20 mil+ views no topo |
 
 ## Títulos validados do GTA 5 (fórmulas que já fizeram milhões)
 Adapte a FÓRMULA para GTA 6 só quando o conteúdo for verdade no jogo novo (ex.: "50 GTA 5 Easter Eggs You Didn't Know About" → "50 GTA 6 Easter Eggs You Didn't Know About"). Nunca copie o vídeo, só a estrutura do título.
 
-- GTA V Did SheHulk crush Spidey or not? #gta — Junvo3D · 120.237.006 views
-- gta 5 vs gta 6 😪 — TheAnimeMen · 72.662.096 views
-- If GTA 5 was in Real Life.. what next? #rockstargames #gta  #gta5 — Realiscend · 55.536.424 views
-- If My Brother Steals the President Cybertruck in GTA 5. I Give Him a Real Cybertruck 😱 — Scalpo · 46.584.202 views
-- GTA 4 Vs. GTA 5 Cops — ReidBoehm · 45.802.448 views
-- My Brother Has 5 Minutes to Steal a Rocket and Reach Space in GTA 5 to Win a Real Rocket 😱 — Scalpo · 41.509.511 views
-- Can I Copy My Brother's GTA 5 Outfit & Car Using Only Walkie-Talkies 😱😂 — Scalpo · 39.438.355 views
-- Kids vs Me in GTA 5 — 5 Star Police Challenge! 😱🚓 — Scalpo · 38.102.773 views
-- GTA 5 - Characters Evolution — Vinewood Gamerz · 35.681.479 views
-- Impossible GTA 5 Drawing Challenge With My Brother 🔥 — Scalpo · 32.820.206 views
-- Whatever I Shoot in GTA 5. My Brother Buys in Real Life 😭💸 — Scalpo · 32.083.268 views
-- Free Fire vs GTA V 💞 #power🔥#gta5 #gta #gaming 🎮 #freefire #freefiremax #challenge #shorts — Agra team 91 · 31.129.316 views
-- GTA V Brainrot vs Hulk Weird Cars Crossing Two Giant Slap Hands in Bollards #gta — Big Star Animation · 28.866.359 views
-- People playing GTA 5 for the FIRST time... 😍 | What was your longest session? #gta #gta5 — LewisBlogsGaming · 27.273.833 views
-- CJ’s Grave Found in GTA 5 This Changes Everything 🕊️😳 — TJ · 25.443.245 views
-- I Failed My Brother's GTA 5 Challenge… So I Went to Dubai to Buy Him a PS5 Pro 😱 — Scalpo · 24.425.661 views
-- Can My Brother Break the GTA 5 Car Jump World Record to Win a Giant Monster Truck in Real Life 😱 — Scalpo · 24.238.896 views
-- You Can Give Your Weapons To NPCs In GTA 5 - DarkViperAU — DarkViperAU · 24.183.153 views
-- GTA 5 Explosions Are A lot Louder Than You Think #gta5 #gtav #gtaonline - DarkViperAU — DarkViperAU · 23.994.383 views
-- Going to Indian Bike Driving 3D in GTA 5 😱 — Scalpo · 23.767.530 views
-- My Army vs My Brother's Army in GTA 5! Who Wins 😱 — Scalpo · 22.498.289 views
-- GTA 5  - How to Make $2.1 Billion — IGN · 22.327.825 views
-- If I Fail My Brother's GTA 5 Challenge. I Have to Go to Dubai and Buy Him a PS5 😱 — Scalpo · 22.296.170 views
-- 5 things everyone’s done in GTA 5😅 — Syrup · 22.115.064 views
-- Whatever Money My Brother Earns in GTA 5. I Give Him in Real Life 😱🔥 — Scalpo · 21.582.091 views
+- GTA V Did SheHulk crush Spidey or not? #gta — Junvo3D · 120.402.521 views
+- gta 5 vs gta 6 😪 — TheAnimeMen · 74.076.444 views
+- If GTA 5 was in Real Life.. what next? #rockstargames #gta  #gta5 — Realiscend · 56.353.192 views
+- GTA 4 Vs. GTA 5 Cops — ReidBoehm · 45.820.522 views
+- GTA 5 VS REAL LIFE 7 ! (fun. fail. stunt. ...) — Alexlxl68 · 45.528.320 views
+- Can I Copy My Brother's GTA 5 Outfit & Car Using Only Walkie-Talkies 😱😂 — Scalpo · 41.360.832 views
+- Kids vs Me in GTA 5 — 5 Star Police Challenge! 😱🚓 — Scalpo · 38.711.492 views
+- GTA 5 - Characters Evolution — Vinewood Gamerz · 36.064.350 views
+- Whatever I Shoot in GTA 5. My Brother Buys in Real Life 😭💸 — Scalpo · 33.069.409 views
+- Can My Brother Take Photos of Michael. Franklin & Trevor in GTA 5 to Win a Real Lightsaber 😱 — Scalpo · 28.807.849 views
+- “Ending That Everyone Loves..” | GTA 5 | Song - Love me not #shorts #gta #gta6 — ORIZOD · 27.599.933 views
+- People playing GTA 5 for the FIRST time... 😍 | What was your longest session? #gta #gta5 — LewisBlogsGaming · 27.354.957 views
+- WE BOUGHT THE MOST EXPENSIVE HOUSE | GTA 5 GAMEPLAY #172 — Techno Gamerz · 26.541.423 views
+- I Failed My Brother's GTA 5 Challenge… So I Went to Dubai to Buy Him a PS5 Pro 😱 — Scalpo · 26.420.354 views
+- CHAINSAW MAN DI GTA 5 #shorts — yudi · 26.207.657 views
+- LUAR ANGKASA GTA 5 #shorts — yudi · 25.753.366 views
+- CJ’s Grave Found in GTA 5 This Changes Everything 🕊️😳 — TJ · 25.562.948 views
+- Buying GTA 5 vs GTA 6 😂 #shorts #funny #gaming — Hew Moran · 25.016.419 views
+- Can My Brother Break the GTA 5 Car Jump World Record to Win a Giant Monster Truck in Real Life 😱 — Scalpo · 24.969.673 views
+- You Can Give Your Weapons To NPCs In GTA 5 - DarkViperAU — DarkViperAU · 24.200.620 views
+- GTA 5 Explosions Are A lot Louder Than You Think #gta5 #gtav #gtaonline - DarkViperAU — DarkViperAU · 24.124.336 views
+- Whatever My Brother Draws in GTA 5. He Gets the Same Thing in Real Life 😱 — Scalpo · 23.499.246 views
+- My Army vs My Brother's Army in GTA 5! Who Wins 😱 — Scalpo · 23.476.766 views
+- GTA 5  - How to Make $2.1 Billion — IGN · 22.347.648 views
+- Every GTA 5 Car My Brother Guesses by Sound. I Give Him in Real Life 😱 — Scalpo · 22.168.186 views
 
 ---
 ### Vídeos analisados
-- [GTA 6-Hulk Vs Spiderman Challenge😱14 #hulk #spiderman #gta](https://youtu.be/ki0mhH9fZNo) — IM RAHIM 🔥 · 247707/h
+- [Gangnam style Trend | VICE CITY |GTA 6 GAMEPLAY#shorts #viral](https://youtu.be/leBm8LwPBNY) — MISS MAGIC DEMO · 196221/h
