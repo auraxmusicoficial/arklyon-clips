@@ -275,12 +275,15 @@ def escolher_temas(n_shorts, ctx, cenas_txt):
     pedido = f"""You plan today's content for "HQ Vault Clips", a GTA 6 tips/secrets channel (game released 19 Nov 2026; audience US/UK).
 Pick {n_shorts} Short topics and 2 image-post topics. Rules:
 - Topics people actively SEARCH/want now (use HOT TOPICS, real searches, news, what worked for us). Prefer high-score gaps.
-- Every Short gives usable value: a tip, steps, a ranking, a comparison, a hidden detail. One Short must be a TOP 5 RANKING.
+- PRIORITY (our data, 30/11): practical "HOW TO ... in GTA 6" answers to what players type in search (get an item, unlock, make money,
+  find a location, avoid a mistake) get 3-10x more views than lists. At least {max(1, n_shorts - 1)} Shorts must be "How to" guides.
+- At most ONE "TOP 5 / Ranked" list, and NONE if one of our last 6 titles is already a ranking.
+- NEVER myths, rumors, "secret portals", supernatural or unconfirmed easter eggs — only things the research can confirm (2+ sources).
 - NOTHING repeated from our recent titles below (no same subject/angle).
 - Must be illustratable with generic GTA 6 gameplay (scene list below).
 - Image posts: 2 DIFFERENT formats among: lista (cheats/codes/locations/money methods), vs (GTA V vs GTA VI), tag (tag a friend), teaser (2 pages), unico (single image). Only topics with checkable facts.
 - Any unprocessed URGENT news (urgente true, produzido false) becomes Short #1.
-Return JSON only: {{"shorts": [{{"tema": "...", "angulo": "hook/angle", "tipo": "dica|ranking|segredo|noticia|comparacao", "pesquisa": "web search question in English to verify the facts"}}],
+Return JSON only: {{"shorts": [{{"tema": "...", "angulo": "hook/angle", "tipo": "howto|dica|ranking|noticia|comparacao", "titulo_busca": "the exact phrase people search, e.g. how to get the key cloner in gta 6", "pesquisa": "web search question in English to verify the facts"}}],
  "posts": [{{"tema": "...", "formato": "lista|vs|tag|teaser|unico", "pesquisa": "..."}}]}}
 
 HOT TOPICS / STUDY (our daily study):
@@ -330,11 +333,12 @@ def regras_texto():
 ESQUEMA = """OUTPUT: one JSON object {"roteiro": {...}, "carrossel": {"carrosseis": [...]}}.
 roteiro = {"video_id": "<source id>", "credito_fonte": "<credit>", "nomes_proprios": [...], "longo": null, "shorts": [ ... ]}
 Each Short object MUST have exactly these keys:
- id ("s1","s2",...), titulo_tela ("LINE 1\\\\NLINE 2", max 2 short lines), yt_title (with 1 emoji, true and catchy, <=70 chars),
+ id ("s1","s2",...), (for "How to" Shorts the yt_title starts with the searched phrase, e.g. "How to Get the Key Cloner in GTA 6 🔑", no ALL CAPS words), titulo_tela ("LINE 1\\\\NLINE 2", max 2 short lines), yt_title (with 1 emoji, true and catchy, <=70 chars),
  tt_title (no emoji), texto_youtube, texto_tiktok (hook + question + 4-6 hashtags), texto_instagram (no hashtags, CTA save/share),
  primeiro_comentario_instagram (8-15 hashtags), comentario_youtube (short question), tags (10-15),
  narracao (230-250 words — count them, short scripts get rejected, English, write 'GTA Six' instead of GTA 6, numbers in digits when they are the shocking data, hook in first 3 s,
-   curiosity loops, >=40% own analysis/opinion, ends with a follow CTA), trilha ("acao"|"noite"|"sol"),
+   curiosity loops, >=40% own analysis/opinion, and the LAST sentence is the spoken subscribe call:
+   "Subscribe and turn on notifications for more GTA Six secrets you can't miss!"), trilha ("acao"|"noite"|"sol"),
  broll: [[start,end], ...] 5-8 ranges in seconds from the SCENE LIST that match what is said (each 6-15 s, all different, inside the video),
  quote: null, cartoes: 3-5 objects {"quando": "first 2-4 words of the narration sentence where it appears, EXACTLY as written in narracao", "texto": "LINE1\\\\NLINE2" (<=22 chars per line)},
  destaques: 1-3 expressions copied exactly from narracao,
@@ -397,6 +401,8 @@ def validar(saida, n, d, pesquisas=()):
         faltam = [k for k in ("titulo_tela", "yt_title", "tt_title", "texto_youtube", "texto_tiktok", "texto_instagram", "narracao", "broll", "thumb", "tags") if not s.get(k)]
         if faltam:
             prob.append(f"{s['id']}: missing {faltam}"); continue
+        if "subscribe" not in " ".join(palavras(s["narracao"])[-25:]):   # pedido de inscrição falado no fim (30/11)
+            s["narracao"] = s["narracao"].rstrip() + " Subscribe and turn on notifications for more GTA Six secrets you can't miss!"
         npal = len(palavras(s["narracao"]))
         if npal < 160 or npal > 275:
             prob.append(f"{s['id']}: narracao has {npal} words, must be 210-240")

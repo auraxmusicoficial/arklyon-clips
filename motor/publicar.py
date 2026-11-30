@@ -65,10 +65,14 @@ def melhores_horas(rede, candidatos, n):
     return set(esc) if len(esc) == n else None
 
 
+YT_POR_DIA = 2   # 30/11: YouTube com 2 Shorts/dia (mais capricho, menos sinal fraco); Instagram e TikTok seguem com 3
+
+
 def vai_youtube(data, hh):
     if LANCAMENTO[0] <= data <= LANCAMENTO[1]:
         return hh in (melhores_horas("youtube", SLOTS_LANCAMENTO, len(YT_LANCAMENTO)) or YT_LANCAMENTO)
-    return True
+    slots = slots_shorts(data)
+    return hh in slots[-YT_POR_DIA:] if len(slots) > YT_POR_DIA else True   # 16h e 21h = tarde e noite nos EUA
 
 
 def vai_instagram(data, hh):
