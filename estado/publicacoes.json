@@ -2785,7 +2785,7 @@
   "quando": "2026-11-30T13:00:00-03:00",
   "upload": "2026-11-30T10:00:00-03:00",
   "yt_title": "GET THE SNAP GUN Early in GTA 6 🔫",
-  "descricao": "This early-game weapon is a game-changer for stealth. Here is how to unlock it! #GTA6 #GTAVI #Shorts #GamingTips",
+  "descricao": "This early-game weapon is a game-changer for stealth. Here is how to unlock it! #GTA6 #GTAVI #Shorts #GamingTips\n\n🎬 Full guide 👉 https://youtu.be/m_u7JSFtkCE",
   "tags": [
    "gta 6",
    "gta vi",
@@ -2804,16 +2804,28 @@
    "tiktok": "6b0d6afddb2617be1ffdc3a8",
    "instagram": "6b0d6aff1f2801a7efa272d8"
   },
-  "ajustado": false,
+  "ajustado": true,
   "formato_yt": "rapido",
-  "comentario": "Are you playing stealthy or going in guns blazing? 🔫",
+  "comentario": "Are you playing stealthy or going in guns blazing? 🔫 Full guide here 👉 https://youtu.be/m_u7JSFtkCE",
   "fb_textos": [],
   "playlist": "shorts",
   "urgente": false,
   "quando_redes": {
    "tiktok": "11:00",
    "instagram": "13:00"
-  }
+  },
+  "traducoes": {
+   "es": {
+    "title": "CONSIGO LA SNAP GUN temprano en GTA 6 🔫",
+    "description": "Esta arma de inicio cambia el juego para el sigilo. ¡Así la desbloqueas! #GTA6 #GTAVI #Shorts #GamingTips 🎬 Guía completa 👉 https://youtu.be/m_u7JSFtkCE"
+   },
+   "pt": {
+    "title": "CONQUISTE A SNAP GUN cedo em GTA 6 🔫",
+    "description": "Esta arma inicial revoluciona o stealth. Veja como desbloquear! #GTA6 #GTAVI #Shorts #GamingTips 🎬 Guia completa 👉 https://youtu.be/m_u7JSFtkCE"
+   }
+  },
+  "video_id": "UFLsxl_RgIE",
+  "na_playlist": true
  },
  {
   "tipo": "short",
