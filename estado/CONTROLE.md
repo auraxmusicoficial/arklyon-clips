@@ -1,18 +1,18 @@
 # Controle diário — posts de 29/11
 
-(atualizado 30/11 07:25; números de ~1 dia — o robô atualiza 2x por dia)
+(atualizado 30/11 20:58; números de ~1 dia — o robô atualiza 2x por dia)
 
-- Posts de ontem: **4** · views somadas: YouTube **82** · TikTok **1005** · Instagram **3746**
-- Melhor de ontem: **How to Open Bank Vaults SILENTLY in GTA 6 💰🚨** · Pior: TAG YOUR BOAT PILOT RIGHT NOW
+- Posts de ontem: **4** · views somadas: YouTube **112** · TikTok **1353** · Instagram **3942**
+- Melhor de ontem: **How to Open Bank Vaults SILENTLY in GTA 6 💰🚨** · Pior: SECRET CAR SECRETS In GTA 6 You Missed 🚨
 - "vs. média" = quantas vezes a mediana da rede onde foi melhor (1.0x = normal)
 
 ## Posts de ontem
 | Hora | Tipo | Título | YouTube | TikTok | Instagram | vs. média |
 |---|---|---|---|---|---|---|
-| 16:00 | short | How to Open Bank Vaults SILENTLY in GTA 6 💰🚨 | 61 | 324 | 1344 | 3.3x |
-| 13:00 | short | SECRET CAR SECRETS In GTA 6 You Missed 🚨 | 2 | 319 | 1246 | 1.1x |
-| 21:00 | short | TOP 5 HIDDEN WEAPONS in GTA 6 Ranked 🎯🔥 | 19 | 117 | 1027 | 1.0x |
-| 19:00 | carrossel | TAG YOUR BOAT PILOT RIGHT NOW | — | 245 | 129 | 0.8x |
+| 16:00 | short | How to Open Bank Vaults SILENTLY in GTA 6 💰🚨 | 92 | 347 | 1368 | 4.8x |
+| 19:00 | carrossel | TAG YOUR BOAT PILOT RIGHT NOW | — | 367 | 129 | 1.2x |
+| 21:00 | short | TOP 5 HIDDEN WEAPONS in GTA 6 Ranked 🎯🔥 | 18 | 320 | 1197 | 1.0x |
+| 13:00 | short | SECRET CAR SECRETS In GTA 6 You Missed 🚨 | 2 | 319 | 1248 | 1.0x |
 
 ## Tendência (views somadas dos posts de cada dia)
 | Dia | Posts | YouTube | TikTok | Instagram |
@@ -26,4 +26,4 @@
 | 27/11 | 5 | 372 | 1864 | 4695 |
 | 28/11 | 3 | 78 | 885 | 2778 |
 | 28/11 | 3 | 198 | 885 | 2787 |
-| 29/11 | 4 | 82 | 1005 | 3746 |
+| 29/11 | 4 | 112 | 1353 | 3942 |
