@@ -2959,5 +2959,157 @@
   ],
   "ajustado": true,
   "quando": "2026-11-30T10:30:00-03:00"
+ },
+ {
+  "tipo": "short",
+  "quando": "2026-12-01T13:00:00-03:00",
+  "upload": "2026-12-01T10:00:00-03:00",
+  "yt_title": "FIX GRAPHICS DOWNGRADE in GTA 6 ⚠️",
+  "descricao": "Did patch 1.003 ruin your GTA 6 visuals? Try this simple reset trick! Did it work for you? #GTA6 #GTAVI #Shorts #PS5 #GamingTips",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta 6 graphics",
+   "gta 6 patch",
+   "gta 6 ps5",
+   "ps5 pro gta 6",
+   "gta 6 update",
+   "gta 6 visual fix",
+   "gta 6 hdr fix",
+   "rockstar games",
+   "vice city graphics"
+  ],
+  "thumb": "https://github.com/auraxmusicoficial/arklyon-clips/releases/download/pub-2026-12-01/thumb_s1.jpg",
+  "buffer": {
+   "tiktok": "6b0ec2e3bc229a9418230882",
+   "instagram": "6b0ec2e4bc229a94182308d3"
+  },
+  "ajustado": true,
+  "formato_yt": "rapido",
+  "comentario": "Did patch 1.003 make your GTA 6 look softer or did the reset fix it?",
+  "fb_textos": [],
+  "playlist": "shorts",
+  "urgente": false,
+  "quando_redes": {
+   "tiktok": "11:00",
+   "instagram": "13:00"
+  }
+ },
+ {
+  "tipo": "short",
+  "quando": "2026-12-01T16:00:00-03:00",
+  "upload": "2026-12-01T13:00:00-03:00",
+  "yt_title": "How to Get the Thrax Supercar in GTA 6 🏎️",
+  "descricao": "Looking for the fastest stock supercar in GTA 6? Here is the complete breakdown on finding the Truffade Thrax. Did you find it yet? #GTA6 #GTAVI #Shorts #GamingTips #ViceCity",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "how to get thrax",
+   "truffade thrax",
+   "gta 6 bugatti",
+   "gta 6 fastest car",
+   "starfish island",
+   "gta 6 secret cars",
+   "gta 6 guide",
+   "vice city",
+   "leonida"
+  ],
+  "thumb": "https://github.com/auraxmusicoficial/arklyon-clips/releases/download/pub-2026-12-01/thumb_s2.jpg",
+  "buffer": {
+   "youtube": "6b0ec2e5bc229a941823090b",
+   "tiktok": "6b0ec2e541a1bafe83896504",
+   "instagram": "6b0ec2e641a1bafe83896536"
+  },
+  "ajustado": false,
+  "formato_yt": "rapido",
+  "comentario": "Is the Truffade Thrax your favorite car in GTA 6 so far?",
+  "fb_textos": [],
+  "playlist": "shorts",
+  "urgente": false,
+  "quando_redes": {
+   "tiktok": "20:00",
+   "instagram": "13:00"
+  }
+ },
+ {
+  "tipo": "short",
+  "quando": "2026-12-01T21:00:00-03:00",
+  "upload": "2026-12-01T18:00:00-03:00",
+  "yt_title": "SECRET SCUBA GEAR Location in GTA 6 🤿",
+  "descricao": "Unlock deep sea exploration in GTA 6! Here is the exact location for free scuba gear and underwater loot. Have you explored underwater yet? #GTA6 #GTAVI #Shorts #GamingTips #ViceCity",
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "scuba gear gta 6",
+   "where to find scuba gear",
+   "key lento gta 6",
+   "island dreams",
+   "underwater gta 6",
+   "gta 6 treasure",
+   "jason boat gta 6",
+   "gta 6 map guide"
+  ],
+  "thumb": "https://github.com/auraxmusicoficial/arklyon-clips/releases/download/pub-2026-12-01/thumb_s3.jpg",
+  "buffer": {
+   "youtube": "6b0ec2e75d4fcbed98b7ae19",
+   "tiktok": "6b0ec2e85d4fcbed98b7af15",
+   "instagram": "6b0ec2e9bc229a9418230a0d"
+  },
+  "ajustado": false,
+  "formato_yt": "rapido",
+  "comentario": "What is the coolest underwater wreck you found in GTA 6?",
+  "fb_textos": [],
+  "playlist": "shorts",
+  "urgente": false,
+  "quando_redes": {
+   "tiktok": "22:00",
+   "instagram": "16:00"
+  }
+ },
+ {
+  "tipo": "carrossel",
+  "id": "c1",
+  "capa": [
+   "CAR DAMAGE",
+   "PHYSICS",
+   "V VS VI"
+  ],
+  "yt_title": "CAR DAMAGE PHYSICS V VS VI",
+  "buffer": {
+   "instagram": "6b0ec2e95d4fcbed98b7af9a",
+   "tiktok": "6b0ec2eabc229a9418230ae3"
+  },
+  "imagens": [
+   "car_c1_01.jpg",
+   "car_c1_02.jpg",
+   "car_c1_03.jpg",
+   "car_c1_04.jpg",
+   "car_c1_05.jpg",
+   "car_c1_06.jpg",
+   "car_c1_07.jpg"
+  ],
+  "ajustado": true,
+  "quando": "2026-12-01T19:00:00-03:00"
+ },
+ {
+  "tipo": "carrossel",
+  "id": "c2",
+  "capa": [
+   "TAG YOUR",
+   "HEIST PARTNER",
+   "FOR VICE CITY"
+  ],
+  "yt_title": "TAG YOUR HEIST PARTNER FOR VICE CITY",
+  "buffer": {
+   "instagram": "6b0ec2ebbc229a9418230b23",
+   "tiktok": "6b0ec2ec41a1bafe83896760"
+  },
+  "imagens": [
+   "car_c2_01.jpg",
+   "car_c2_02.jpg",
+   "car_c2_03.jpg"
+  ],
+  "ajustado": true,
+  "quando": "2026-12-01T10:30:00-03:00"
  }
 ]
