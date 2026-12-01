@@ -1,4 +1,4 @@
-# YouTube Analytics (últimos 28 dias, dados até ~2 dias atrás) — gerado 2026-11-30
+# YouTube Analytics (últimos 28 dias, dados até ~2 dias atrás) — gerado 2026-12-01
 
 Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo de 45% o YouTube para de mostrar). Longo bom: 35%+.
 
@@ -12,8 +12,8 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 - NO_LINK_OTHER: 5 views
 
 ## Por tipo
-- shorts: 6124 views, retenção 57%, 35s em média
-- videoOnDemand: 46 views, retenção 11%, 72s em média
+- shorts: 6122 views, retenção 57%, 35s em média
+- videoOnDemand: 45 views, retenção 11%, 74s em média
 
 ## Países
 - US: 1926
@@ -33,7 +33,7 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 - 2026-11-23: 169 views, retenção 49%, +0 inscritos
 - 2026-11-24: 100 views, retenção 34%, +0 inscritos
 - 2026-11-25: 88 views, retenção 35%, +0 inscritos
-- 2026-11-26: 88 views, retenção 19%, +0 inscritos
+- 2026-11-26: 88 views, retenção 21%, +0 inscritos
 - 2026-11-27: 375 views, retenção 37%, +0 inscritos
 - 2026-11-28: 313 views, retenção 53%, +0 inscritos
 
@@ -60,7 +60,7 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 | 2026-11-28 | 26 | 67% | 34s | 0 | 5 THINGS You Can MISS FOREVER in GTA 6 (Ranked) ⚠️ |
 | 2026-11-28 | 21 | 38% | 19s | 0 | TOP 5 Military Vehicles You Can Steal in GTA 6 (Ranked) ✈️ |
 | 2026-11-21 | 20 | 543% | 385s | 0 | This GTA 6 Bank Job Paid $140,000 in 10 Minutes 🤯 |
-| 2026-11-26 | 17 | 52% | 25s | 0 | TOP 4 SECRET Easter Eggs Hidden in GTA 6 (Ranked) 🔥 |
+| 2026-11-26 | 17 | 58% | 28s | 0 | TOP 4 SECRET Easter Eggs Hidden in GTA 6 (Ranked) 🔥 |
 | 2026-11-26 | 17 | 44% | 22s | 0 | GTA 6 Is Watching What You Eat (Your Body Changes) 🍔 |
 | 2026-11-24 | 14 | 9% | 87s | 0 | GTA 6 Cheats: All 18 Working Codes & How To Unlock Them (PS5 |
 | 2026-11-22 | 13 | 45% | 33s | 0 | STEAL ATMs in GTA 6? 168 of Them Can Be Towed 😳 |
@@ -73,7 +73,7 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 | 2026-11-15 | 3 | 13% | 7s | 0 | React New GTA 6  #gta #gta6 #reaction |
 | 2026-11-15 | 3 | 18% | 9s | 0 | Jason & Lucia: Romance Is YOUR Choice in GTA 6 ❤️ #GTA6 #Jas |
 | 2026-11-17 | 3 | 28% | 10s | 0 | STOP Clicking! GTA 6 Ending Secret Revealed 🤫 |
-| 2026-11-26 | 3 | 2% | 11s | 0 | How To Make Money Fast In GTA 6 (8 Best Methods Ranked) |
+| 2026-11-26 | 3 | 1% | 4s | 0 | How To Make Money Fast In GTA 6 (8 Best Methods Ranked) |
 | 2026-11-16 | 2 | 17% | 8s | 0 | Stealing Cars in GTA 6 Changed Everything 🚗 |
 | 2026-11-15 | 2 | 44% | 20s | 0 | STOP: GTA 6's 'Crazy' Mode Is Actually a Trap 🚫 |
 | 2026-11-28 | 2 | 126% | 79s | 0 | Never Lose Your Guns in GTA 6 — Do This ⚠️ |
@@ -91,4 +91,4 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 | 2026-11-20 | 0 | 0% | 0s | 0 | GTA 6: Unlock Hidden $500k Car Trunk Loot – No Cheats Needed |
 | 2026-11-24 | 0 | 0% | 0s | 0 | DON’T MISS GTA 6 Save Trick Before Using Cheats ⚠️ |
 | 2026-11-20 | 0 | 0% | 0s | 0 | GTA 6 HIDDEN FEATURE Most Players Missed On Day 1 🤫 |
-| 2026-11-25 | 0 | 12% | 6s | 0 | GTA 6: LOCATE THE HIDDEN VICE CITY PORTAL – Step‑by‑Step Gui |
+| 2026-11-25 | 0 | 0% | 0s | 0 | GTA 6: LOCATE THE HIDDEN VICE CITY PORTAL – Step‑by‑Step Gui |

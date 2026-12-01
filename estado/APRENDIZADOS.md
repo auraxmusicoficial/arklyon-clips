@@ -1,44 +1,40 @@
-# Aprendizados automáticos do canal — 30/11/2026 20:58
+# Aprendizados automáticos do canal — 01/12/2026 01:00
 
 _Gerado pelo robô a partir do desempenho real dos vídeos. A produção DEVE aplicar isto no longo e nos Shorts do dia._
 
-**## O que está funcionando (padrões dos melhores)**  
-| Métrica | Valor médio dos Top 5 Shorts |
-|---------|------------------------------|
-| **Duração** | 55 – 68 s (ideal ≈ 60 s) |
-| **Horário de postagem** | 09 h – 13 h BRT (pico de visualizações) |
-| **Tipo de assunto** | *Gameplay imediato*: mecânicas novas (cops mais inteligentes, “first thing to do”, registro de carro), dinheiro rápido, cheats que já funcionam. |
-| **Palavras‑chave** | “How to”, “Do This FIRST”, “Back”, “Smarter”, “$1.6 BILLION”, “FREE MONEY”, “TOP 5”. |
-| **Emoji** | 🚨 ⚠️ 💰 🚗 🔥 – sempre 1‑2 emojis ligados ao tema. |
-| **Engajamento** | Mesmo com 2‑4 % de retenção, o volume de visualizações por dia > 90. |
-| **Thumbnail** | Close‑up de ação (câmera de dentro do carro, polícia, dinheiro) + texto grande “FREE $” ou “FIRST STEP”. |
+## O que está funcionando  
+**Assunto** – Dicas práticas que dão vantagem imediata (ex.: “6 Wanted Stars Are Back”, “Do This FIRST”, “Keyless Car Hack”).  
+**Palavras‑chave** – “How to”, “Do This”, “First”, “Back”, “Smart”, “Secret”, “Unlock”.  
+**Emojis** – 🚨, ⚠️, 💰, 🔥, 🎮 – sempre 1‑2 emojis no início ou fim do título.  
+**Duração** – Shorts entre 45 s e 70 s; picos de visualizações/dia acima de 90 v/dia ficam entre 50‑70 s.  
+**Horário de publicação** – 09h‑13h BRT (pico de 09h, 11h, 13h) traz mais visualizações nos primeiros dias.  
+**Engajamento** – Mesmo com baixa taxa, vídeos > 2 % mantêm crescimento; foco em “call‑to‑action” rápido (ex.: “Deixe o like se quiser mais hacks”).  
 
-**## O que evitar (padrões dos piores)**  
-- **Duração > 70 s** sem ritmo acelerado → queda de views/dia.  
-- **Assuntos genéricos** (“Easter Eggs”, “Reviews”) que não entregam valor imediato.  
-- **Título sem verbo de ação** ou sem promessa clara (“TOP 5 HIDDEN WEAPONS”).  
-- **Postar depois das 16 h** → queda de 30 % nas visualizações diárias.  
-- **Thumbnail sem elemento visual forte** (texto pequeno, fundo escuro).  
+## O que evitar  
+- Títulos genéricos sem promessa clara (“TOP 5 HIDDEN WEAPONS”) → < 30 v/dia.  
+- Duração > 70 s sem ritmo rápido → queda de retenção.  
+- Publicar depois de 16h BRT (ex.: 18h‑21h) gera menos visualizações.  
+- Conteúdo muito “list‑style” sem ação direta (ex.: “TOP 5 FASTEST Ways to Make Money”) tem baixa performance.  
 
-**## Fórmulas de título para amanhã**  
+## Fórmulas de título para amanhã  
 
 ### Shorts (INGLÊS)  
-1. “**How to Get $[X] Instantly in GTA 6 – No Cheats Needed** 🚀”  
-2. “**Do THIS FIRST When You Spawn in GTA 6 or Lose Everything** ⚠️”  
-3. “**GTA 6 Cops Are Smarter – 3 Tips to Lose Your Wanted Level Fast** 🚨”  
-4. “**Unlock the Secret [X] Car Trick in GTA 6 – Step‑by‑Step** 🚗”  
-5. “**FREE $[X] Hidden in Every Vehicle Trunk – GTA 6 Guide** 💰”  
-6. “**Top 5 Money‑Making Hacks in GTA 6 (Ranked) – #3 Will Shock You** 🔥”
+1. **“[X] Secret Ways to Beat the Wanted Level in GTA 6 🚨”**  
+2. **“Do This FIRST in GTA 6 or Lose [X] Dollars ⚠️”**  
+3. **“How to Steal Any Keyless Car in GTA 6 – Step‑by‑Step 🔑🚗”**  
+4. **“Unlock the Hidden $[X] Car Trunk Loot in GTA 6 (No Cheats) 💰”**  
+5. **“GTA 6’s New Cop AI: 3 Tricks to Stay Unnoticed 🚔”**  
+6. **“FAST Money Hack: Earn $[X] in 5 Minutes in GTA 6 💸”**  
 
-### Vídeo longo (INGLÊS)  
-1. “**GTA 6 Complete Money Guide 2026 – 8 Proven Methods Ranked**”  
-2. “**Ultimate GTA 6 Cheat Sheet 2026 – All Working Codes & How to Use Them**”
+### Vídeos longos (INGLÊS)  
+1. **“GTA 6 Complete Guide: All Money‑Making Methods Ranked (2024 Update)”**  
+2. **“Ultimate GTA 6 Secrets: 18 Working Cheats & How to Use Them (PS5/Xbox)”**  
 
-**## Ajustes no vídeo longo**  
-- **Título:** copie a estrutura “GTA 6 + verbo de ação + benefício + ano”. Ex.: “*GTA 6 Complete Money Guide 2026 – 8 Proven Methods Ranked*”.  
-- **Capa:** use a mesma estética dos Shorts vencedores – foto de carro/banco + texto grande “$[X] FAST”.  
-- **Gancho (primeiros 30 s):** comece com uma pergunta de impacto (“Quer ganhar $10 k na primeira hora?”) seguida de um teaser visual de 3‑5 clips rápidos (cenas de roubo, polícia, dinheiro). Mantenha ritmo de 2 s por corte, como nos Shorts.
+## Ajustes no vídeo longo  
+- **Título**: Adote a fórmula “All X Methods Ranked” + palavra‑chave “Complete Guide”. Ex.: *“GTA 6 Complete Guide: All 18 Working Cheats Ranked (2024)”*.  
+- **Thumbnail**: Use 2 emojis grandes (🚨 + 💰), número destacado (“18”), e imagem de ação (cena de fuga ou dinheiro).  
+- **Gancho (primeiros 30 s)**: Comece com um “hook” de 3 s: “Quer ganhar $10 k em 10 min? Veja agora!”; siga imediatamente com a primeira dica de alto valor (ex.: “Keyless Car Hack”) para manter retenção.  
 
-**## O que testar a seguir**  
-1. **Teste A/B de horário:** publique 2 Shorts semelhantes (mesmo título/thumbnail) às 10 h e às 17 h BRT por 3 dias; compare views/dia.  
-2. **Thumbnail com texto vs. sem texto:** para o próximo vídeo longo, crie duas capas (uma só imagem, outra com “$[X] FAST”); veja qual gera mais cliques nas primeiras 24 h.
+## O que testar a seguir  
+1. **Teste de horário** – Publique 3 Shorts às 09h, 11h e 13h (mesmo conteúdo) e compare visualizações/dia nos primeiros 48 h.  
+2. **Teste de CTA** – Em 2 Shorts, inclua “Comente ‘🚗’ se quiser mais hacks de carros”; nos outros 2, deixe sem CTA. Meça taxa de engajamento e retenção para validar a eficácia do CTA rápido.
