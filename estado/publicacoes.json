@@ -3064,7 +3064,7 @@
   "quando": "2026-12-01T21:00:00-03:00",
   "upload": "2026-12-01T18:00:00-03:00",
   "yt_title": "SECRET SCUBA GEAR Location in GTA 6 🤿",
-  "descricao": "Unlock deep sea exploration in GTA 6! Here is the exact location for free scuba gear and underwater loot. Have you explored underwater yet? #GTA6 #GTAVI #Shorts #GamingTips #ViceCity",
+  "descricao": "Unlock deep sea exploration in GTA 6! Here is the exact location for free scuba gear and underwater loot. Have you explored underwater yet? #GTA6 #GTAVI #Shorts #GamingTips #ViceCity\n\n🎬 Full guide 👉 https://youtu.be/m_u7JSFtkCE",
   "tags": [
    "gta 6",
    "gta vi",
@@ -3083,16 +3083,28 @@
    "tiktok": "6b0ec2e85d4fcbed98b7af15",
    "instagram": "6b0ec2e9bc229a9418230a0d"
   },
-  "ajustado": false,
+  "ajustado": true,
   "formato_yt": "rapido",
-  "comentario": "What is the coolest underwater wreck you found in GTA 6?",
+  "comentario": "What is the coolest underwater wreck you found in GTA 6? Full guide here 👉 https://youtu.be/m_u7JSFtkCE",
   "fb_textos": [],
   "playlist": "shorts",
   "urgente": false,
   "quando_redes": {
    "tiktok": "22:00",
    "instagram": "16:00"
-  }
+  },
+  "traducoes": {
+   "es": {
+    "title": "¡Equipo de buceo secreto! Ubicación en GTA 6 🤿",
+    "description": "¡Desbloquea la exploración submarina en GTA 6! Aquí tienes la ubicación exacta del equipo de buceo gratis y el botín bajo el agua. ¿Ya exploraste el fondo marino? #GTA6 #GTAVI #Shorts #GamingTips #ViceCity\n\n🎬 Guía completa 👉 https://youtu.be/m_u7JSFtkCE"
+   },
+   "pt": {
+    "title": "Equipamento de mergulho secreto! Localização no GTA 6 🤿",
+    "description": "Desbloqueie a exploração submarina em GTA 6! Aqui está a localização exata do equipamento de mergulho grátis e dos tesouros subaquáticos. Já explorou o fundo do mar? #GTA6 #GTAVI #Shorts #GamingTips #ViceCity\n\n🎬 Guia completa 👉 https://youtu.be/m_u7JSFtkCE"
+   }
+  },
+  "video_id": "v4g4AfY-jwY",
+  "na_playlist": true
  },
  {
   "tipo": "carrossel",
