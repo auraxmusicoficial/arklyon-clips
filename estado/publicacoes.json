@@ -1284,7 +1284,8 @@
    }
   },
   "na_playlist": true,
-  "comentou": true
+  "comentou": true,
+  "publico_ok": true
  },
  {
   "tipo": "longo",
@@ -3013,7 +3014,7 @@
   "quando": "2026-12-01T16:00:00-03:00",
   "upload": "2026-12-01T13:00:00-03:00",
   "yt_title": "How to Get the Thrax Supercar in GTA 6 🏎️",
-  "descricao": "Looking for the fastest stock supercar in GTA 6? Here is the complete breakdown on finding the Truffade Thrax. Did you find it yet? #GTA6 #GTAVI #Shorts #GamingTips #ViceCity",
+  "descricao": "Looking for the fastest stock supercar in GTA 6? Here is the complete breakdown on finding the Truffade Thrax. Did you find it yet? #GTA6 #GTAVI #Shorts #GamingTips #ViceCity\n\n🎬 Full guide 👉 https://youtu.be/m_u7JSFtkCE",
   "tags": [
    "gta 6",
    "gta vi",
@@ -3033,16 +3034,28 @@
    "tiktok": "6b0ec2e541a1bafe83896504",
    "instagram": "6b0ec2e641a1bafe83896536"
   },
-  "ajustado": false,
+  "ajustado": true,
   "formato_yt": "rapido",
-  "comentario": "Is the Truffade Thrax your favorite car in GTA 6 so far?",
+  "comentario": "Is the Truffade Thrax your favorite car in GTA 6 so far? Full guide here 👉 https://youtu.be/m_u7JSFtkCE",
   "fb_textos": [],
   "playlist": "shorts",
   "urgente": false,
   "quando_redes": {
    "tiktok": "20:00",
    "instagram": "13:00"
-  }
+  },
+  "traducoes": {
+   "es": {
+    "title": "Cómo conseguir el supercoche Thrax en GTA 6 🏎️",
+    "description": "¿Buscas el supercoche de serie más rápido en GTA 6? Aquí tienes la guía completa para encontrar el Truffade Thrax. ¿Ya lo hallaste? #GTA6 #GTAVI #Shorts #GamingTips #ViceCity\n\n🎬 Guía completa 👉 https://youtu.be/m_u7JSFtkCE"
+   },
+   "pt": {
+    "title": "Como conseguir o Supercarro Thrax em GTA 6 🏎️",
+    "description": "Procurando o supercarro de fábrica mais rápido em GTA 6? Aqui está o guia completo para achar o Truffade Thrax. Já encontrou? #GTA6 #GTAVI #Shorts #GamingTips #ViceCity\n\n🎬 Guia completa 👉 https://youtu.be/m_u7JSFtkCE"
+   }
+  },
+  "video_id": "plpFLdA1j7M",
+  "na_playlist": true
  },
  {
   "tipo": "short",
