@@ -3055,7 +3055,9 @@
    }
   },
   "video_id": "plpFLdA1j7M",
-  "na_playlist": true
+  "na_playlist": true,
+  "publico_ok": true,
+  "comentou": true
  },
  {
   "tipo": "short",
