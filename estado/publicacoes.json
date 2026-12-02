@@ -3154,5 +3154,119 @@
   ],
   "ajustado": true,
   "quando": "2026-12-01T10:30:00-03:00"
+ },
+ {
+  "tipo": "short",
+  "quando": "2026-12-02T13:00:00-03:00",
+  "upload": "2026-12-02T10:00:00-03:00",
+  "yt_title": "Big Update for GTA 6 1.003.000 🛠️",
+  "descricao": "Rockstar just dropped a massive patch for GTA 6 fixing over 117 bugs! #GTA6 #GTAVI #Shorts #Update",
+  "tags": [
+   "gta 6 update",
+   "gta vi patch notes",
+   "gta 6 1.003.000",
+   "gta 6 bug fixes",
+   "rockstar games",
+   "gta 6 news"
+  ],
+  "thumb": "https://github.com/auraxmusicoficial/arklyon-clips/releases/download/pub-2026-12-02/thumb_s1.jpg",
+  "buffer": {
+   "tiktok": "6b1022ef655d235170f34fe8",
+   "instagram": "6b1022f0af361f461d4fe0b1"
+  },
+  "ajustado": true,
+  "formato_yt": "rapido",
+  "comentario": "Which bug were you most annoyed by before this update?",
+  "fb_textos": [],
+  "playlist": "shorts",
+  "urgente": false
+ },
+ {
+  "tipo": "short",
+  "quando": "2026-12-02T16:00:00-03:00",
+  "upload": "2026-12-02T13:00:00-03:00",
+  "yt_title": "GTA 6 VS GTA 5: Drifting Physics Comparison 🏎️",
+  "descricao": "Comparing the new drifting mechanics in GTA 6 to GTA 5. Which one is better? #GTA6 #GTAVI #GTA5 #Comparison",
+  "tags": [
+   "gta 6 vs gta 5",
+   "gta 6 drifting",
+   "gta 6 physics",
+   "gta 6 car handling",
+   "gta 6 evolution",
+   "gta 6 vs gta 5 physics"
+  ],
+  "thumb": "https://github.com/auraxmusicoficial/arklyon-clips/releases/download/pub-2026-12-02/thumb_s2.jpg",
+  "buffer": {
+   "youtube": "6b1022f1f4880db4f6218978",
+   "tiktok": "6b1022f2cc8ed25fcf0460ce",
+   "instagram": "6b1022f2cc8ed25fcf046131"
+  },
+  "ajustado": false,
+  "formato_yt": "rapido",
+  "comentario": "Do you like the more realistic drifting in GTA 6 or the arcade feel of 5?",
+  "fb_textos": [],
+  "playlist": "shorts",
+  "urgente": false,
+  "quando_redes": {
+   "tiktok": "20:00",
+   "instagram": "13:00"
+  }
+ },
+ {
+  "tipo": "short",
+  "quando": "2026-12-02T21:00:00-03:00",
+  "upload": "2026-12-02T18:00:00-03:00",
+  "yt_title": "How to Get Jason's Car Back in GTA 6 🔑",
+  "descricao": "Lost Jason's personal vehicle? Here are the top 3 secrets found in the hidden McClane Garage! #GTA6 #GTAVI #Secrets #Jason",
+  "tags": [
+   "gta 6 jason car",
+   "gta 6 vapid ganado",
+   "gta 6 secret garage",
+   "gta 6 brian garage",
+   "gta 6 hidden weapons",
+   "gta 6 how to recover car"
+  ],
+  "thumb": "https://github.com/auraxmusicoficial/arklyon-clips/releases/download/pub-2026-12-02/thumb_s3.jpg",
+  "buffer": {
+   "youtube": "6b1022f3655d235170f351d2",
+   "tiktok": "6b1022f4f4880db4f6218ebc",
+   "instagram": "6b1022f503f7dad14f0e5ae6"
+  },
+  "ajustado": false,
+  "formato_yt": "rapido",
+  "comentario": "Did you find the secret pistol in the back room yet?",
+  "fb_textos": [],
+  "playlist": "shorts",
+  "urgente": false,
+  "quando_redes": {
+   "tiktok": "22:00",
+   "instagram": "16:00"
+  }
+ },
+ {
+  "tipo": "carrossel",
+  "id": "c1",
+  "capa": [
+   "HOW TO GET",
+   "GLOVES",
+   "IN GTA 6"
+  ],
+  "yt_title": "HOW TO GET GLOVES IN GTA 6",
+  "buffer": {
+   "instagram": "6b1022f629901c9f7bf6b4f4",
+   "tiktok": "6b1022f7f4880db4f621900e"
+  },
+  "imagens": [
+   "car_c1_01.jpg",
+   "car_c1_02.jpg",
+   "car_c1_03.jpg",
+   "car_c1_04.jpg",
+   "car_c1_05.jpg",
+   "car_c1_06.jpg",
+   "car_c1_07.jpg",
+   "car_c1_08.jpg"
+  ],
+  "ajustado": true,
+  "quando": "2026-12-02T19:00:00-03:00"
  }
 ]
