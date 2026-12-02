@@ -1096,12 +1096,13 @@
    "tiktok": "6b02b0ae846b0ee907727658",
    "instagram": "6b0ad04cb8ec87c6cec6beff"
   },
-  "ajustado": "nao_encontrado",
+  "ajustado": false,
   "formato_yt": "completo",
   "comentario": "Be honest: did you ever check for cameras before a robbery? 📹",
   "fb_textos": [],
   "playlist": "shorts",
-  "urgente": false
+  "urgente": false,
+  "video_id": "M6TkmI7klqU"
  },
  {
   "tipo": "short",
