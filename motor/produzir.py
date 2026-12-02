@@ -438,6 +438,10 @@ def validar(saida, n, d, pesquisas=()):
             s["ranking"] = ok
         th = s["thumb"]; th["t"] = min(max(0, float(th.get("t", d / 2))), d - 1)
         th.setdefault("linhas", ["GTA 6"]); th.setdefault("foco", [0.5, 0.55]); th.setdefault("zoom", 1.3)
+        # título sem palavras em CAIXA ALTA (30/11: regra que a IA às vezes ignora) — só GTA, NPC, RP etc. ficam
+        manter = {"GTA", "GTA6", "NPC", "NPCS", "RP", "VI", "V", "PS5", "XP", "HP", "TOP", "AI", "UFO", "FIB", "LSPD", "VCPD"}
+        s["yt_title"] = " ".join(w if (not w.isupper() or len(w) <= 2 or w.strip("!?.,:()") in manter) else w.capitalize()
+                                 for w in s.get("yt_title", "").split())
         for k in ("titulo_tela", "yt_title", "tt_title", "texto_youtube", "texto_tiktok", "texto_instagram", "comentario_youtube"):
             s[k] = re.sub(r"GTA Six", "GTA 6", s.get(k, ""), flags=re.I)   # "GTA Six" é só para a voz falar certo
         s["thumb"]["linhas"] = [re.sub(r"GTA SIX", "GTA 6", x, flags=re.I) for x in s["thumb"].get("linhas", [])]
