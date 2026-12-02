@@ -1077,7 +1077,7 @@
   "quando": "2026-11-22T11:00:00-03:00",
   "upload": "2026-11-22T08:00:00-03:00",
   "yt_title": "This GTA 6 Camera Can't Be Destroyed (Check First) ⚠️",
-  "descricao": "GTA 6 has local CCTV you can destroy and cloud CCTV you can't. Which one got you caught? #GTA6 #GTAVI #Shorts #GTA6Tips",
+  "descricao": "GTA 6 has local CCTV you can destroy and cloud CCTV you can't. Which one got you caught? #GTA6 #GTAVI #Shorts #GTA6Tips\n\n🎬 Full guide 👉 https://youtu.be/m_u7JSFtkCE",
   "tags": [
    "gta 6",
    "gta vi",
@@ -1096,13 +1096,25 @@
    "tiktok": "6b02b0ae846b0ee907727658",
    "instagram": "6b0ad04cb8ec87c6cec6beff"
   },
-  "ajustado": false,
+  "ajustado": true,
   "formato_yt": "completo",
-  "comentario": "Be honest: did you ever check for cameras before a robbery? 📹",
+  "comentario": "Be honest: did you ever check for cameras before a robbery? 📹 Full guide here 👉 https://youtu.be/m_u7JSFtkCE",
   "fb_textos": [],
   "playlist": "shorts",
   "urgente": false,
-  "video_id": "M6TkmI7klqU"
+  "video_id": "M6TkmI7klqU",
+  "traducoes": {
+   "es": {
+    "title": "Esta cámara de GTA 6 no se puede destruir (¡Compruébalo!) ⚠️",
+    "description": "GTA 6 tiene CCTV local que puedes destruir y CCTV en la nube que no puedes. ¿Cuál te atrapó? #GTA6 #GTAVI #Shorts #GTA6Tips\n\n🎬 Guía completa 👉 https://youtu.be/m_u7JSFtkCE"
+   },
+   "pt": {
+    "title": "Esta câmera de GTA 6 não pode ser destruída (Confira primeiro) ⚠️",
+    "description": "GTA 6 tem CFTV local que você pode destruir e CFTV na nuvem que não pode. Qual te pegou? #GTA6 #GTAVI #Shorts #GTA6Tips\n\n🎬 Guia completa 👉 https://youtu.be/m_u7JSFtkCE"
+   }
+  },
+  "na_playlist": true,
+  "comentou": true
  },
  {
   "tipo": "short",
