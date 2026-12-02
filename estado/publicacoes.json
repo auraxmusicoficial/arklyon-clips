@@ -3244,7 +3244,7 @@
   "quando": "2026-12-02T21:00:00-03:00",
   "upload": "2026-12-02T18:00:00-03:00",
   "yt_title": "How to Get Jason's Car Back in GTA 6 🔑",
-  "descricao": "Lost Jason's personal vehicle? Here are the top 3 secrets found in the hidden McClane Garage! #GTA6 #GTAVI #Secrets #Jason",
+  "descricao": "Lost Jason's personal vehicle? Here are the top 3 secrets found in the hidden McClane Garage! #GTA6 #GTAVI #Secrets #Jason\n\n🎬 Full guide 👉 https://youtu.be/m_u7JSFtkCE",
   "tags": [
    "gta 6 jason car",
    "gta 6 vapid ganado",
@@ -3259,16 +3259,28 @@
    "tiktok": "6b1022f4f4880db4f6218ebc",
    "instagram": "6b1022f503f7dad14f0e5ae6"
   },
-  "ajustado": false,
+  "ajustado": true,
   "formato_yt": "rapido",
-  "comentario": "Did you find the secret pistol in the back room yet?",
+  "comentario": "Did you find the secret pistol in the back room yet? Full guide here 👉 https://youtu.be/m_u7JSFtkCE",
   "fb_textos": [],
   "playlist": "shorts",
   "urgente": false,
   "quando_redes": {
    "tiktok": "22:00",
    "instagram": "16:00"
-  }
+  },
+  "traducoes": {
+   "es": {
+    "title": "Cómo recuperar el coche de Jason en GTA 6 🔑",
+    "description": "¿Perdiste el vehículo personal de Jason? Aquí tienes los 3 mejores secretos del garaje secreto de McClane! #GTA6 #GTAVI #Secrets #Jason\n\n🎬 Guía completa 👉 https://youtu.be/m_u7JSFtkCE"
+   },
+   "pt": {
+    "title": "Como recuperar o carro do Jason no GTA 6 🔑",
+    "description": "Perdeu o veículo pessoal do Jason? Confira os 3 segredos principais da garagem escondida do McClane! #GTA6 #GTAVI #Secrets #Jason\n\n🎬 Guia completa 👉 https://youtu.be/m_u7JSFtkCE"
+   }
+  },
+  "video_id": "ova4qPa64KM",
+  "na_playlist": true
  },
  {
   "tipo": "carrossel",
