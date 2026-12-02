@@ -1114,7 +1114,8 @@
    }
   },
   "na_playlist": true,
-  "comentou": true
+  "comentou": true,
+  "publico_ok": true
  },
  {
   "tipo": "short",
@@ -3198,7 +3199,7 @@
   "quando": "2026-12-02T16:00:00-03:00",
   "upload": "2026-12-02T13:00:00-03:00",
   "yt_title": "GTA 6 VS GTA 5: Drifting Physics Comparison 🏎️",
-  "descricao": "Comparing the new drifting mechanics in GTA 6 to GTA 5. Which one is better? #GTA6 #GTAVI #GTA5 #Comparison",
+  "descricao": "Comparing the new drifting mechanics in GTA 6 to GTA 5. Which one is better? #GTA6 #GTAVI #GTA5 #Comparison\n\n🎬 Full guide 👉 https://youtu.be/m_u7JSFtkCE",
   "tags": [
    "gta 6 vs gta 5",
    "gta 6 drifting",
@@ -3213,16 +3214,28 @@
    "tiktok": "6b1022f2cc8ed25fcf0460ce",
    "instagram": "6b1022f2cc8ed25fcf046131"
   },
-  "ajustado": false,
+  "ajustado": true,
   "formato_yt": "rapido",
-  "comentario": "Do you like the more realistic drifting in GTA 6 or the arcade feel of 5?",
+  "comentario": "Do you like the more realistic drifting in GTA 6 or the arcade feel of 5? Full guide here 👉 https://youtu.be/m_u7JSFtkCE",
   "fb_textos": [],
   "playlist": "shorts",
   "urgente": false,
   "quando_redes": {
    "tiktok": "20:00",
    "instagram": "13:00"
-  }
+  },
+  "traducoes": {
+   "es": {
+    "title": "GTA 6 VS GTA 5: Comparación de Física de Drifting 🏎️",
+    "description": "Comparando las nuevas mecánicas de drifting en GTA 6 con GTA 5. ¿Cuál es mejor? #GTA6 #GTAVI #GTA5 #Comparison\n\n🎬 Guía completa 👉 https://youtu.be/m_u7JSFtkCE"
+   },
+   "pt": {
+    "title": "GTA 6 VS GTA 5: Comparação da Física de Drifting 🏎️",
+    "description": "Comparando as novas mecânicas de drifting no GTA 6 com o GTA 5. Qual é melhor? #GTA6 #GTAVI #GTA5 #Comparison\n\n🎬 Guia completa 👉 https://youtu.be/m_u7JSFtkCE"
+   }
+  },
+  "video_id": "pV9ttBSO368",
+  "na_playlist": true
  },
  {
   "tipo": "short",
