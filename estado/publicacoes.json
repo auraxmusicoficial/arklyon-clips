@@ -2993,7 +2993,7 @@
   "quando": "2026-12-01T13:00:00-03:00",
   "upload": "2026-12-01T10:00:00-03:00",
   "yt_title": "FIX GRAPHICS DOWNGRADE in GTA 6 ⚠️",
-  "descricao": "Did patch 1.003 ruin your GTA 6 visuals? Try this simple reset trick! Did it work for you? #GTA6 #GTAVI #Shorts #PS5 #GamingTips",
+  "descricao": "Did patch 1.003 ruin your GTA 6 visuals? Try this simple reset trick! Did it work for you? #GTA6 #GTAVI #Shorts #PS5 #GamingTips\n\n🎬 Full guide 👉 https://youtu.be/m_u7JSFtkCE",
   "tags": [
    "gta 6",
    "gta vi",
@@ -3012,9 +3012,9 @@
    "tiktok": "6b0ec2e3bc229a9418230882",
    "instagram": "6b0ec2e4bc229a94182308d3"
   },
-  "ajustado": false,
+  "ajustado": true,
   "formato_yt": "rapido",
-  "comentario": "Did patch 1.003 make your GTA 6 look softer or did the reset fix it?",
+  "comentario": "Did patch 1.003 make your GTA 6 look softer or did the reset fix it? Full guide here 👉 https://youtu.be/m_u7JSFtkCE",
   "fb_textos": [],
   "playlist": "shorts",
   "urgente": false,
@@ -3022,7 +3022,19 @@
    "tiktok": "11:00",
    "instagram": "13:00"
   },
-  "video_id": "R80O3TvX6gw"
+  "video_id": "R80O3TvX6gw",
+  "traducoes": {
+   "es": {
+    "title": "ARREGLA LA BAJA DE GRÁFICOS en GTA 6 ⚠️",
+    "description": "¿El parche 1.003 arruinó los visuales de tu GTA 6? ¡Prueba este sencillo truco de reinicio! ¿Te funcionó? #GTA6 #GTAVI #Shorts #PS5 #GamingTips\n\n🎬 Guía completa 👉 https://youtu.be/m_u7JSFtkCE"
+   },
+   "pt": {
+    "title": "CORRIJA A REBAIXA DE GRÁFICOS no GTA 6 ⚠️",
+    "description": "A atualização 1.003 estragou os visuais do seu GTA 6? Experimente este truque simples de reset! Funcionou para você? #GTA6 #GTAVI #Shorts #PS5 #GamingTips\n\n🎬 Guia completa 👉 https://youtu.be/m_u7JSFtkCE"
+   }
+  },
+  "na_playlist": true,
+  "comentou": true
  },
  {
   "tipo": "short",
