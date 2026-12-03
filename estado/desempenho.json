@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T04:49:20.308024+00:00",
+ "atualizado": "2026-12-03T23:46:34.426715+00:00",
  "historico": [
   {
    "data": "2026-11-17",
@@ -186,6 +186,12 @@
    "inscritos": 11,
    "views": 6528,
    "videos": 64
+  },
+  {
+   "data": "2026-12-03",
+   "inscritos": 11,
+   "views": 6573,
+   "videos": 65
   }
  ],
  "videos": [
@@ -197,10 +203,10 @@
    "views": 760,
    "likes": 34,
    "coments": 1,
-   "views_dia": 57.0,
+   "views_dia": 53.8,
    "engaj": 4.6,
    "hora_brt": "18",
-   "dias": 13.3
+   "dias": 14.1
   },
   {
    "id": "5kCCspaOdnE",
@@ -213,7 +219,7 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "12",
-   "dias": 13.6
+   "dias": 14.4
   },
   {
    "id": "kNzOszVFf70",
@@ -223,10 +229,10 @@
    "views": 1153,
    "likes": 22,
    "coments": 1,
-   "views_dia": 84.7,
+   "views_dia": 80.1,
    "engaj": 2.0,
    "hora_brt": "11",
-   "dias": 13.6
+   "dias": 14.4
   },
   {
    "id": "MI3JQ2je-FQ",
@@ -236,10 +242,10 @@
    "views": 773,
    "likes": 23,
    "coments": 4,
-   "views_dia": 56.4,
+   "views_dia": 53.4,
    "engaj": 3.5,
    "hora_brt": "09",
-   "dias": 13.7
+   "dias": 14.5
   },
   {
    "id": "-_O8FyG6qYg",
@@ -249,23 +255,23 @@
    "views": 177,
    "likes": 4,
    "coments": 6,
-   "views_dia": 12.5,
+   "views_dia": 11.8,
    "engaj": 5.6,
    "hora_brt": "21",
-   "dias": 14.2
+   "dias": 15.0
   },
   {
    "id": "y99xw4Mmuvg",
    "titulo": "\"A Professional Adapts\" — Lucia Proves Herself in GTA 6 🔥",
    "tipo": "short",
    "dur": 39,
-   "views": 149,
+   "views": 150,
    "likes": 3,
    "coments": 2,
-   "views_dia": 10.3,
-   "engaj": 3.4,
+   "views_dia": 9.9,
+   "engaj": 3.3,
    "hora_brt": "16",
-   "dias": 14.4
+   "dias": 15.2
   },
   {
    "id": "ex3cGJ8APxQ",
@@ -275,10 +281,10 @@
    "views": 112,
    "likes": 2,
    "coments": 3,
-   "views_dia": 7.7,
+   "views_dia": 7.3,
    "engaj": 4.5,
    "hora_brt": "14",
-   "dias": 14.5
+   "dias": 15.2
   },
   {
    "id": "49tnnie3Jjo",
@@ -288,10 +294,10 @@
    "views": 1400,
    "likes": 31,
    "coments": 6,
-   "views_dia": 96.4,
+   "views_dia": 91.4,
    "engaj": 2.6,
    "hora_brt": "13",
-   "dias": 14.5
+   "dias": 15.3
   },
   {
    "id": "P5dyUUPJh04",
@@ -301,10 +307,10 @@
    "views": 13,
    "likes": 8,
    "coments": 9,
-   "views_dia": 0.9,
+   "views_dia": 0.8,
    "engaj": 130.8,
    "hora_brt": "12",
-   "dias": 14.6
+   "dias": 15.4
   },
   {
    "id": "psqeW0oueVU",
@@ -314,10 +320,10 @@
    "views": 38,
    "likes": 2,
    "coments": 4,
-   "views_dia": 2.5,
+   "views_dia": 2.4,
    "engaj": 15.8,
    "hora_brt": "21",
-   "dias": 15.2
+   "dias": 16.0
   },
   {
    "id": "pCJSmriKY50",
@@ -330,7 +336,7 @@
    "views_dia": 0.3,
    "engaj": 180.0,
    "hora_brt": "12",
-   "dias": 15.6
+   "dias": 16.4
   },
   {
    "id": "GfJxx6e3jUY",
@@ -343,20 +349,20 @@
    "views_dia": 0.2,
    "engaj": 33.3,
    "hora_brt": "09",
-   "dias": 15.7
+   "dias": 16.5
   },
   {
    "id": "Zrug6PtEZzo",
    "titulo": "GTA 6 Extended Look: Everything It Reveals About the Story",
    "tipo": "longo",
    "dur": 308,
-   "views": 5,
+   "views": 7,
    "likes": 3,
    "coments": 4,
-   "views_dia": 0.3,
-   "engaj": 140.0,
+   "views_dia": 0.4,
+   "engaj": 100.0,
    "hora_brt": "21",
-   "dias": 16.2
+   "dias": 17.0
   },
   {
    "id": "5v79bZYpaZY",
@@ -369,7 +375,7 @@
    "views_dia": 0.1,
    "engaj": 50.0,
    "hora_brt": "19",
-   "dias": 16.3
+   "dias": 17.1
   },
   {
    "id": "BZIopAaJ-4k",
@@ -382,7 +388,7 @@
    "views_dia": 0.2,
    "engaj": 100.0,
    "hora_brt": "19",
-   "dias": 17.3
+   "dias": 18.1
   },
   {
    "id": "6bSau3WJl-Y",
@@ -395,7 +401,7 @@
    "views_dia": 0.1,
    "engaj": 150.0,
    "hora_brt": "14",
-   "dias": 17.5
+   "dias": 18.3
   },
   {
    "id": "h-zUFcFzLfs",
@@ -408,7 +414,7 @@
    "views_dia": 0.1,
    "engaj": 50.0,
    "hora_brt": "11",
-   "dias": 17.6
+   "dias": 18.4
   },
   {
    "id": "6L_wWzXfH54",
@@ -421,7 +427,7 @@
    "views_dia": 0.2,
    "engaj": 33.3,
    "hora_brt": "11",
-   "dias": 17.6
+   "dias": 18.4
   },
   {
    "id": "Vm5YUmBRys0",
@@ -434,7 +440,7 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "18",
-   "dias": 12.3
+   "dias": 13.1
   },
   {
    "id": "BOQeEsESTug",
@@ -447,7 +453,7 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "16",
-   "dias": 12.4
+   "dias": 13.2
   },
   {
    "id": "xJacJXth4ac",
@@ -460,7 +466,7 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "12",
-   "dias": 12.6
+   "dias": 13.4
   },
   {
    "id": "JMY5qf_Pubg",
@@ -473,7 +479,7 @@
    "views_dia": 0.1,
    "engaj": 200.0,
    "hora_brt": "09",
-   "dias": 12.7
+   "dias": 13.5
   },
   {
    "id": "SS0zYQhOJ_w",
@@ -486,7 +492,7 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "08",
-   "dias": 10.7
+   "dias": 11.5
   },
   {
    "id": "xNhkjNYSKL0",
@@ -496,10 +502,10 @@
    "views": 85,
    "likes": 1,
    "coments": 1,
-   "views_dia": 7.5,
+   "views_dia": 7.0,
    "engaj": 2.4,
    "hora_brt": "18",
-   "dias": 11.3
+   "dias": 12.1
   },
   {
    "id": "I4Ne3Avq8FY",
@@ -509,10 +515,10 @@
    "views": 21,
    "likes": 1,
    "coments": 1,
-   "views_dia": 1.8,
+   "views_dia": 1.7,
    "engaj": 9.5,
    "hora_brt": "16",
-   "dias": 11.4
+   "dias": 12.2
   },
   {
    "id": "bKvMl3uqXt0",
@@ -525,20 +531,20 @@
    "views_dia": 0.3,
    "engaj": 50.0,
    "hora_brt": "12",
-   "dias": 11.6
+   "dias": 12.4
   },
   {
    "id": "jBavJjK9HI8",
    "titulo": "FREE MONEY Is Hiding in GTA 6 Car Trunks 💰",
    "tipo": "short",
    "dur": 71,
-   "views": 492,
+   "views": 496,
    "likes": 1,
    "coments": 1,
-   "views_dia": 42.0,
+   "views_dia": 39.7,
    "engaj": 0.4,
    "hora_brt": "09",
-   "dias": 11.7
+   "dias": 12.5
   },
   {
    "id": "8ENKRnmz-9o",
@@ -548,10 +554,10 @@
    "views": 13,
    "likes": 1,
    "coments": 1,
-   "views_dia": 1.2,
+   "views_dia": 1.1,
    "engaj": 15.4,
    "hora_brt": "22",
-   "dias": 11.2
+   "dias": 11.9
   },
   {
    "id": "Kw5tDGk_Xv4",
@@ -564,20 +570,20 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "16",
-   "dias": 10.4
+   "dias": 11.2
   },
   {
    "id": "uAr8e1CuA6k",
    "titulo": "GTA 6 Wanted System Explained: How To Escape Cops EVERY Time",
    "tipo": "longo",
    "dur": 907,
-   "views": 1,
+   "views": 2,
    "likes": 1,
    "coments": 1,
-   "views_dia": 0.1,
-   "engaj": 200.0,
+   "views_dia": 0.2,
+   "engaj": 100.0,
    "hora_brt": "12",
-   "dias": 10.6
+   "dias": 11.4
   },
   {
    "id": "NZstdWK7tMk",
@@ -590,7 +596,7 @@
    "views_dia": 0.2,
    "engaj": 50.0,
    "hora_brt": "09",
-   "dias": 10.7
+   "dias": 11.5
   },
   {
    "id": "5xh1bWqi2nw",
@@ -603,7 +609,7 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "16",
-   "dias": 9.4
+   "dias": 10.2
   },
   {
    "id": "uvfhpIXMkX4",
@@ -613,10 +619,10 @@
    "views": 77,
    "likes": 1,
    "coments": 1,
-   "views_dia": 8.1,
+   "views_dia": 7.5,
    "engaj": 2.6,
    "hora_brt": "13",
-   "dias": 9.5
+   "dias": 10.3
   },
   {
    "id": "Xz2vUTiSlk4",
@@ -626,23 +632,23 @@
    "views": 74,
    "likes": 1,
    "coments": 1,
-   "views_dia": 7.6,
+   "views_dia": 7.1,
    "engaj": 2.7,
    "hora_brt": "09",
-   "dias": 9.7
+   "dias": 10.5
   },
   {
    "id": "7g3X5Y8aYp8",
    "titulo": "GTA 6: Why Leaving Lucia Changes Everything 😳",
    "tipo": "short",
    "dur": 74,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "coments": 1,
-   "views_dia": 0.0,
-   "engaj": 0.0,
+   "views_dia": 0.1,
+   "engaj": 100.0,
    "hora_brt": "21",
-   "dias": 9.2
+   "dias": 10.0
   },
   {
    "id": "xkyk5UYDW3M",
@@ -655,7 +661,7 @@
    "views_dia": 0.7,
    "engaj": 16.7,
    "hora_brt": "16",
-   "dias": 8.4
+   "dias": 9.2
   },
   {
    "id": "vKYDSJ4UI7o",
@@ -668,20 +674,20 @@
    "views_dia": 0.1,
    "engaj": 100.0,
    "hora_brt": "13",
-   "dias": 8.5
+   "dias": 9.3
   },
   {
    "id": "eckKOgpnLrg",
    "titulo": "GTA 6 Cheats: All 18 Working Codes & How To Unlock Them (PS5 & Xbox)",
    "tipo": "longo",
    "dur": 930,
-   "views": 14,
+   "views": 18,
    "likes": 0,
    "coments": 1,
-   "views_dia": 1.6,
-   "engaj": 7.1,
+   "views_dia": 1.9,
+   "engaj": 5.6,
    "hora_brt": "12",
-   "dias": 8.6
+   "dias": 9.4
   },
   {
    "id": "Oj8OEjBUX84",
@@ -691,10 +697,10 @@
    "views": 83,
    "likes": 1,
    "coments": 1,
-   "views_dia": 10.1,
+   "views_dia": 9.2,
    "engaj": 2.4,
    "hora_brt": "21",
-   "dias": 8.2
+   "dias": 9.0
   },
   {
    "id": "yLr3-Puka6s",
@@ -707,7 +713,7 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "16",
-   "dias": 7.4
+   "dias": 8.2
   },
   {
    "id": "asJ_iRztkus",
@@ -717,10 +723,10 @@
    "views": 8,
    "likes": 0,
    "coments": 1,
-   "views_dia": 1.1,
+   "views_dia": 1.0,
    "engaj": 12.5,
    "hora_brt": "13",
-   "dias": 7.5
+   "dias": 8.3
   },
   {
    "id": "4in4d3QzqT0",
@@ -730,10 +736,10 @@
    "views": 18,
    "likes": 0,
    "coments": 1,
-   "views_dia": 2.5,
+   "views_dia": 2.3,
    "engaj": 5.6,
    "hora_brt": "21",
-   "dias": 7.2
+   "dias": 8.0
   },
   {
    "id": "SuaKea1iKJw",
@@ -743,10 +749,10 @@
    "views": 16,
    "likes": 0,
    "coments": 1,
-   "views_dia": 2.5,
+   "views_dia": 2.2,
    "engaj": 6.2,
    "hora_brt": "16",
-   "dias": 6.4
+   "dias": 7.2
   },
   {
    "id": "OeScNTe9pfo",
@@ -759,7 +765,7 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "13",
-   "dias": 6.5
+   "dias": 7.3
   },
   {
    "id": "m_u7JSFtkCE",
@@ -772,7 +778,7 @@
    "views_dia": 0.3,
    "engaj": 50.0,
    "hora_brt": "12",
-   "dias": 6.6
+   "dias": 7.4
   },
   {
    "id": "E5XQYsVYV2k",
@@ -782,10 +788,10 @@
    "views": 126,
    "likes": 2,
    "coments": 1,
-   "views_dia": 20.3,
+   "views_dia": 18.0,
    "engaj": 2.4,
    "hora_brt": "21",
-   "dias": 6.2
+   "dias": 7.0
   },
   {
    "id": "_-xILEeeWP0",
@@ -795,23 +801,23 @@
    "views": 103,
    "likes": 1,
    "coments": 1,
-   "views_dia": 19.0,
+   "views_dia": 16.6,
    "engaj": 1.9,
    "hora_brt": "16",
-   "dias": 5.4
+   "dias": 6.2
   },
   {
    "id": "2Po_vJBzf88",
    "titulo": "STEAL ANY KEYLESS CAR in GTA 6 (Key Cloner Guide) 🚨",
    "tipo": "short",
    "dur": 50,
-   "views": 310,
+   "views": 316,
    "likes": 1,
    "coments": 1,
-   "views_dia": 56.0,
+   "views_dia": 50.0,
    "engaj": 0.6,
    "hora_brt": "13",
-   "dias": 5.5
+   "dias": 6.3
   },
   {
    "id": "CxgY_7dX86Q",
@@ -821,10 +827,10 @@
    "views": 26,
    "likes": 0,
    "coments": 1,
-   "views_dia": 5.0,
+   "views_dia": 4.3,
    "engaj": 3.8,
    "hora_brt": "21",
-   "dias": 5.2
+   "dias": 6.0
   },
   {
    "id": "ELVdwcVqxOM",
@@ -834,10 +840,10 @@
    "views": 219,
    "likes": 0,
    "coments": 1,
-   "views_dia": 49.7,
+   "views_dia": 42.1,
    "engaj": 0.5,
    "hora_brt": "16",
-   "dias": 4.4
+   "dias": 5.2
   },
   {
    "id": "BBlLPopa0ic",
@@ -847,10 +853,10 @@
    "views": 28,
    "likes": 0,
    "coments": 1,
-   "views_dia": 6.2,
+   "views_dia": 5.3,
    "engaj": 3.6,
    "hora_brt": "13",
-   "dias": 4.5
+   "dias": 5.3
   },
   {
    "id": "7lC5LCczouo",
@@ -863,7 +869,7 @@
    "views_dia": 0.4,
    "engaj": 50.0,
    "hora_brt": "10",
-   "dias": 4.7
+   "dias": 5.4
   },
   {
    "id": "FXAv8vRRF6Q",
@@ -873,10 +879,10 @@
    "views": 100,
    "likes": 0,
    "coments": 1,
-   "views_dia": 29.3,
+   "views_dia": 23.8,
    "engaj": 1.0,
    "hora_brt": "16",
-   "dias": 3.4
+   "dias": 4.2
   },
   {
    "id": "yDAsXN5RR10",
@@ -886,10 +892,10 @@
    "views": 2,
    "likes": 0,
    "coments": 1,
-   "views_dia": 0.6,
+   "views_dia": 0.5,
    "engaj": 50.0,
    "hora_brt": "13",
-   "dias": 3.5
+   "dias": 4.3
   },
   {
    "id": "VxCTxYJBkb8",
@@ -899,10 +905,10 @@
    "views": 22,
    "likes": 0,
    "coments": 1,
-   "views_dia": 6.9,
+   "views_dia": 5.5,
    "engaj": 4.5,
    "hora_brt": "21",
-   "dias": 3.2
+   "dias": 4.0
   },
   {
    "id": "02zn2dWTSBo",
@@ -912,10 +918,10 @@
    "views": 6,
    "likes": 0,
    "coments": 1,
-   "views_dia": 2.5,
+   "views_dia": 1.9,
    "engaj": 16.7,
    "hora_brt": "16",
-   "dias": 2.4
+   "dias": 3.2
   },
   {
    "id": "UFLsxl_RgIE",
@@ -925,14 +931,14 @@
    "views": 37,
    "likes": 1,
    "coments": 1,
-   "views_dia": 14.6,
+   "views_dia": 11.1,
    "engaj": 5.4,
    "hora_brt": "13",
-   "dias": 2.5
+   "dias": 3.3
   },
   {
    "id": "nHut7Y8vHxo",
-   "titulo": "ROB JEWELRY FOR MAX PROFIT in GTA 6 💎",
+   "titulo": "GTA 6: Unlock Hidden Money Glitches Before Patch Drops 🚀",
    "tipo": "short",
    "dur": 52,
    "views": 0,
@@ -941,20 +947,20 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "21",
-   "dias": 2.2
+   "dias": 3.0
   },
   {
    "id": "plpFLdA1j7M",
    "titulo": "How to Get the Thrax Supercar in GTA 6 🏎️",
    "tipo": "short",
    "dur": 45,
-   "views": 23,
+   "views": 27,
    "likes": 0,
    "coments": 1,
-   "views_dia": 16.3,
-   "engaj": 4.3,
+   "views_dia": 12.3,
+   "engaj": 3.7,
    "hora_brt": "16",
-   "dias": 1.4
+   "dias": 2.2
   },
   {
    "id": "HO6dXcMFlQ0",
@@ -964,62 +970,75 @@
    "views": 5,
    "likes": 0,
    "coments": 1,
-   "views_dia": 3.1,
+   "views_dia": 2.1,
    "engaj": 20.0,
    "hora_brt": "10",
-   "dias": 1.6
+   "dias": 2.4
   },
   {
    "id": "v4g4AfY-jwY",
    "titulo": "SECRET SCUBA GEAR Location in GTA 6 🤿",
    "tipo": "short",
    "dur": 46,
-   "views": 21,
+   "views": 32,
    "likes": 0,
    "coments": 1,
-   "views_dia": 17.5,
-   "engaj": 4.8,
+   "views_dia": 16.1,
+   "engaj": 3.1,
    "hora_brt": "21",
-   "dias": 1.2
+   "dias": 2.0
   },
   {
    "id": "pV9ttBSO368",
    "titulo": "GTA 6 VS GTA 5: Drifting Physics Comparison 🏎️",
    "tipo": "short",
    "dur": 51,
-   "views": 2,
+   "views": 0,
    "likes": 0,
    "coments": 1,
-   "views_dia": 4.9,
-   "engaj": 50.0,
+   "views_dia": 0.0,
+   "engaj": 0.0,
    "hora_brt": "16",
-   "dias": 0.4
+   "dias": 1.2
   },
   {
    "id": "M6TkmI7klqU",
    "titulo": "This GTA 6 Camera Can't Be Destroyed (Check First) ⚠️",
    "tipo": "short",
    "dur": 74,
-   "views": 5,
+   "views": 8,
    "likes": 0,
    "coments": 1,
-   "views_dia": 7.9,
-   "engaj": 20.0,
+   "views_dia": 5.6,
+   "engaj": 12.5,
    "hora_brt": "10",
-   "dias": 0.6
+   "dias": 1.4
   },
   {
    "id": "ova4qPa64KM",
    "titulo": "How to Get Jason's Car Back in GTA 6 🔑",
    "tipo": "short",
    "dur": 49,
-   "views": 2,
+   "views": 6,
    "likes": 0,
    "coments": 1,
-   "views_dia": 10.0,
-   "engaj": 50.0,
+   "views_dia": 6.1,
+   "engaj": 16.7,
    "hora_brt": "21",
-   "dias": 0.2
+   "dias": 1.0
+  },
+  {
+   "id": "R80O3TvX6gw",
+   "titulo": "FIX GRAPHICS DOWNGRADE in GTA 6 ⚠️",
+   "tipo": "short",
+   "dur": 47,
+   "views": 7,
+   "likes": 0,
+   "coments": 1,
+   "views_dia": 16.6,
+   "engaj": 14.3,
+   "hora_brt": "10",
+   "dias": 0.4
   }
  ]
 }
