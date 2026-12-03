@@ -3012,7 +3012,7 @@
    "tiktok": "6b0ec2e3bc229a9418230882",
    "instagram": "6b0ec2e4bc229a94182308d3"
   },
-  "ajustado": true,
+  "ajustado": false,
   "formato_yt": "rapido",
   "comentario": "Did patch 1.003 make your GTA 6 look softer or did the reset fix it?",
   "fb_textos": [],
@@ -3021,7 +3021,8 @@
   "quando_redes": {
    "tiktok": "11:00",
    "instagram": "13:00"
-  }
+  },
+  "video_id": "R80O3TvX6gw"
  },
  {
   "tipo": "short",
