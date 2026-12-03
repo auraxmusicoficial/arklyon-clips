@@ -3280,7 +3280,9 @@
    }
   },
   "video_id": "ova4qPa64KM",
-  "na_playlist": true
+  "na_playlist": true,
+  "publico_ok": true,
+  "comentou": true
  },
  {
   "tipo": "carrossel",
