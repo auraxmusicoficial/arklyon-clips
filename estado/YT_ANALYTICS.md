@@ -1,4 +1,4 @@
-# YouTube Analytics (últimos 28 dias, dados até ~2 dias atrás) — gerado 2026-12-02
+# YouTube Analytics (últimos 28 dias, dados até ~2 dias atrás) — gerado 2026-12-03
 
 Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo de 45% o YouTube para de mostrar). Longo bom: 35%+.
 
@@ -45,7 +45,7 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 | 2026-11-19 | 773 | 54% | 34s | 1 | GTA 6 Is Finally Out — Know This Before You Play 🎮 |
 | 2026-11-19 | 760 | 38% | 25s | 1 | GTA 6 Made $1.6 BILLION Before Launch 🤯 |
 | 2026-11-21 | 489 | 45% | 32s | 0 | FREE MONEY Is Hiding in GTA 6 Car Trunks 💰 |
-| 2026-11-27 | 311 | 65% | 32s | 0 | STEAL ANY KEYLESS CAR in GTA 6 (Key Cloner Guide) 🚨 |
+| 2026-11-27 | 309 | 65% | 32s | 0 | STEAL ANY KEYLESS CAR in GTA 6 (Key Cloner Guide) 🚨 |
 | 2026-11-28 | 217 | 63% | 31s | 0 | How to Permanently Register Any Car in GTA 6 (Step-by-Step)  |
 | 2026-11-19 | 177 | 53% | 21s | 0 | The San Andreas Gym Is BACK in GTA 6 💪 |
 | 2026-11-18 | 149 | 45% | 17s | 0 | "A Professional Adapts" — Lucia Proves Herself in GTA 6 🔥 |

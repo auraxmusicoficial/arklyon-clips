@@ -150,7 +150,7 @@
   "titulo_novo": "GTA 6: STOP WASTING AMMO, Keep Every Gun 🚀",
   "views_dia_antes": 0.8,
   "mediana_tipo": 3.5,
-  "views_dia_agora": 0.5
+  "views_dia_agora": 0.4
  },
  "xkyk5UYDW3M": {
   "tipo": "short",
@@ -159,7 +159,7 @@
   "titulo_novo": "GTA 6: UNLOCK EVERY SAFE CODE (No Reset Needed) 🔓",
   "views_dia_antes": 0.9,
   "mediana_tipo": 3.5,
-  "views_dia_agora": 0.8
+  "views_dia_agora": 0.7
  },
  "yDAsXN5RR10": {
   "tipo": "short",
@@ -167,6 +167,15 @@
   "titulo_antigo": "SECRET CAR SECRETS In GTA 6 You Missed 🚨",
   "titulo_novo": "GTA 6 UNLOCK Hidden Car Tricks (No Mods Needed) 🚀",
   "views_dia_antes": 0.8,
-  "mediana_tipo": 3.0
+  "mediana_tipo": 3.0,
+  "views_dia_agora": 0.6
+ },
+ "nHut7Y8vHxo": {
+  "tipo": "short",
+  "quando": "2026-12-03T01:49:52.224189-03:00",
+  "titulo_antigo": "ROB JEWELRY FOR MAX PROFIT in GTA 6 💎",
+  "titulo_novo": "GTA 6: Unlock Hidden Money Glitches Before Patch Drops 🚀",
+  "views_dia_antes": 0.0,
+  "mediana_tipo": 3.1
  }
 }
