@@ -1580,7 +1580,7 @@
   "quando": "2026-11-23T14:48:45.140064-03:00",
   "upload": "2026-11-23T14:48:45.140064-03:00",
   "yt_title": "GTA 6's FIRST PATCH Just Dropped - Autosave Fixed 🚨",
-  "descricao": "GTA 6 just got its first post-launch update: crashes, autosave, story phone calls and the Wanted Level bug fixed. Did your save get wiped? #GTA6 #GTAVI #Shorts #GTA6Update",
+  "descricao": "GTA 6 just got its first post-launch update: crashes, autosave, story phone calls and the Wanted Level bug fixed. Did your save get wiped? #GTA6 #GTAVI #Shorts #GTA6Update\n\n🎬 Full guide 👉 https://youtu.be/m_u7JSFtkCE",
   "tags": [
    "gta 6",
    "gta vi",
@@ -1600,13 +1600,25 @@
    "tiktok": "6b047a27ff0a846b7facce49",
    "instagram": "6b047a283a14e6e105dc05c2"
   },
-  "ajustado": false,
+  "ajustado": true,
   "formato_yt": "completo",
-  "comentario": "Be honest: how much progress did the autosave bug cost you? 😭",
+  "comentario": "Be honest: how much progress did the autosave bug cost you? 😭 Full guide here 👉 https://youtu.be/m_u7JSFtkCE",
   "fb_textos": [],
   "playlist": "shorts",
   "urgente": true,
-  "video_id": "d-QorfujrxE"
+  "video_id": "d-QorfujrxE",
+  "traducoes": {
+   "es": {
+    "title": "¡El PRIMER PARCHE de GTA 6 ya está aquí - Autosave arreglado 🚨",
+    "description": "GTA 6 acaba de recibir su primera actualización post‑lanzamiento: se arreglaron los crashes, autosave, llamadas de la historia y el error del nivel de búsqueda. ¿Se borró tu partida? #GTA6 #GTAVI #Shorts #GTA6Update\n\n🎬 Guía completa 👉 https://youtu.be/m_u7JSFtkCE"
+   },
+   "pt": {
+    "title": "O PRIMEIRO PATCH de GTA 6 acabou de sair - Autosave corrigido 🚨",
+    "description": "GTA 6 recebeu sua primeira atualização pós‑lançamento: bugs de travamento, autosave, ligações da história e o erro do Nível de Procura foram consertados. Seu save foi apagado? #GTA6 #GTAVI #Shorts #GTA6Update\n\n🎬 Guia completa 👉 https://youtu.be/m_u7JSFtkCE"
+   }
+  },
+  "na_playlist": true,
+  "comentou": true
  },
  {
   "tipo": "short",
