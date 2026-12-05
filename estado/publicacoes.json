@@ -807,12 +807,13 @@
    "tiktok": "6b015ebc20a2d09a0ae8925f",
    "instagram": "6b015ebddd205ed779d1e2f5"
   },
-  "ajustado": "nao_encontrado",
+  "ajustado": false,
   "formato_yt": "completo",
   "comentario": "Moses or Randy: who's the better buyer? 🚗",
   "fb_textos": [],
   "playlist": "shorts",
-  "urgente": false
+  "urgente": false,
+  "video_id": "REo3ZB_dNZw"
  },
  {
   "tipo": "short",
