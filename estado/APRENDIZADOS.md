@@ -1,46 +1,67 @@
-# Aprendizados automáticos do canal — 04/12/2026 20:55
+# Aprendizados automáticos do canal — 05/12/2026 06:55
 
 _Gerado pelo robô a partir do desempenho real dos vídeos. A produção DEVE aplicar isto no longo e nos Shorts do dia._
 
 ## O que está funcionando  
-**Assuntos** – Dicas práticas que afetam o gameplay imediato (polícia, dinheiro, armas, carros).  
-**Palavras‑chave** – “FIRST”, “BACK”, “SMAR​TER”, “FREE MONEY”, “FAST”, “SECRET”, “HOW TO”.  
-**Emojis** – 🚨 ⚠️ 💰 🚗 🔥 🔫 🤯 💪 – sempre no início ou ao final do título, dão destaque visual.  
-**Duração** – Shorts entre 55 s e 75 s têm a melhor performance; os mais curtos (≈55 s) geram até 85 vpd.  
-**Horário de publicação** – Maioria dos tops postados entre 09 h e 13 h BRT; picos de visualizações diárias logo após o lançamento (primeiras 12 h).  
-**Formato** – Título em caixa alta, frase curta + “🚨” ou “⚠️” + promessa de benefício rápido.
+**Assuntos que puxam visualizações**  
+- **Gameplay imediato**: “First thing to do”, “Wanted stars back”, “Cops are smarter”.  
+- **Dinheiro rápido**: “Top 5 fastest ways to make money”, “Free money in car trunks”.  
+- **Segredos e bugs**: “Fix graphics downgrade”, “How to permanently register any car”.  
+
+**Palavras‑chave & emojis que convertem**  
+- Verbos de ação no início: **Do This FIRST**, **How to**, **TOP 5**, **FIX**, **UNLOCK**.  
+- Emojis de alerta/ação (🚨, ⚠️, 💰, 🔥) aparecem nos 5 shorts com >70 vpd.  
+
+**Duração**  
+- Shorts entre **50 – 70 s** entregam a maior taxa de visualizações por dia (≈ 45 vpd).  
+- Shorts > 70 s começam a perder força (ex.: 71 s → 36 vpd).  
+
+**Horário de publicação**  
+- Picos entre **09 h – 13 h BRT** (todos os 5 melhores foram postados nesse intervalo).  
+- Postagens após 16 h têm queda acentuada de visualizações/dia.  
+
+**Engajamento**  
+- Mesmo com engajamento baixo (≈ 2 %), o volume de visualizações compensa.  
+- Shorts com > 4 % de engajamento têm < 30 vpd (ex.: 5,6 % → 18 vpd), indicando que “click‑bait” exagerado pode afastar o algoritmo.  
+
+---
 
 ## O que evitar  
-- **Temas genéricos ou “pré‑lançamento”** (ex.: “GTA 6 Made $1.6 BILLION Before Launch”).  
-- **Longos demais** (> 70 s) sem hook forte; caem em < 10 vpd.  
-- **Baixa taxa de engajamento** apesar de visualizações (ex.: “FIX GRAPHICS DOWNGRADE” – 0,6 % engaj).  
-- **Título sem verbo de ação** ou sem indicação de “como/por que”; vídeos com “TOP 5” sem palavra‑chave de benefício perdem tração.  
-- **Postar depois de 16 h BRT** tende a reduzir visualizações diárias (picos caem para < 10 vpd).  
+- **Temas genéricos ou “pré‑lançamento”** (ex.: “GTA 6 Made $1.6 BILLION Before Launch”) – baixa vpd (≈ 49).  
+- **Duração > 70 s** sem promessa clara de “ranked” ou “top X”.  
+- **Publicar depois de 16 h** – visualizações caem drasticamente (ex.: 18 h → 41 vpd).  
+- **Título sem verbo forte ou sem número** – vídeos com “Secret Scuba Gear Location” (46 s) rendem apenas 14 vpd.  
+- **Excesso de emojis** (mais de 2) não traz ganho perceptível e pode parecer “spam”.  
+
+---
 
 ## Fórmulas de título para amanhã  
 
-### Shorts (INGLÊS)  
-1. **“[X] MUST DO FIRST in GTA 6 – Don’t Lose Your Money! 🚨”**  
-2. **“How to Unlock FREE $500K in GTA 6 TODAY 💰 (Step‑by‑Step)”**  
-3. **“GTA 6 Police Are Smarter – 3 Tricks to Lose Your Wanted Level ⚠️”**  
-4. **“GET THE NEW SNAP GUN Instantly – Where to Find It in GTA 6 🔫”**  
-5. **“TOP 5 Fastest Money‑Making Methods in GTA 6 – Ranked 🔥”**  
-6. **“Secret Car Hack: Register Any Ride in GTA 6 (No Mod) 🚗”**  
+**Shorts (INGLÊS)**  
 
-### Vídeos longos (INGLÊS)  
-1. **“Complete Guide to Making $1 M in GTA 6 – 8 Proven Strategies (2024)”**  
-2. **“GTA 6 Patch 2.0 Breakdown: New Features, Bugs Fixed & How They Affect You”**  
+1. `🚨 DO THIS FIRST in GTA 6 – [X] Minutes to Win!`  
+2. `💰 TOP 5 Fastest Money Hacks in GTA 6 (Ranked) – [X] Tips`  
+3. `⚠️ FIX the [X] Glitch That’s Killing Your Earns in GTA 6`  
+4. `🔫 UNLOCK the Secret Weapon in GTA 6 – [X] Steps`  
+5. `🚓 6 Wanted Stars Are BACK – How Cops React Now!`  
+6. `🔥 QUICK GUIDE: How to Steal Any Car in GTA 6 – [X] Seconds`
 
-*(Substitua **[X]** pelo fato do dia – ex.: “New Heist Mission”, “Weekend Event”, “Patch 1.1”.)*  
+**Vídeos longos (INGLÊS)**  
+
+1. `GTA 6 Complete Money‑Making Guide – 8 Proven Methods (Updated for Patch [X])`  
+2. `Everything You Need to Know About GTA 6’s New Wanted System – Deep Dive (Patch [X])`
+
+*Substitua **[X]** pelo dado do dia (ex.: “Patch 1.02”, “10 Minutes”, “5 Tips”).*  
+
+---
 
 ## Ajustes no vídeo longo  
-1. **Título** – Adote a fórmula “How to … in GTA 6 – [Benefit] 🔥”. Ex.: “How to Earn $250K in One Hour – GTA 6 Money Guide”.  
-2. **Thumbnail** – Use imagem de alta‑contraste (personagem segurando dinheiro ou arma) + texto curto em caixa alta “$250K IN 1 HR”. Inclua 1‑2 emojis pequenos.  
-3. **Gancho (0‑30 s)** – Comece com uma pergunta de impacto (“Quer ganhar $250 K antes do próximo patch?”) seguida de um teaser visual da recompensa e “Fique até o final para ver o truque secreto”.  
-4. **Divida o conteúdo** – Insira “Quick‑Tip” de 5 s a cada 2‑3 minutos, replicando o ritmo dos Shorts.  
+1. **Título** – Adote a estrutura “TOP X / HOW TO / EVERYTHING YOU NEED TO KNOW” + emoji de alerta. Ex.: `🚨 EVERYTHING You Need to Know About GTA 6’s New Wanted System (Patch [X])`.  
+2. **Thumbnail** – Use uma imagem de alta‑contraste com número grande (e.g., “5 Methods”) + emoji (💰).  
+3. **Gancho (primeiros 30 s)** – Comece com uma pergunta de impacto: “Quer ganhar $10 k em 10 min? Vou te mostrar o método #3 que ninguém revelou ainda.” Em seguida, mostre rapidamente o resultado (ex.: tela de dinheiro + contagem).  
+
+---
 
 ## O que testar a seguir  
-1. **Teste A/B de horário** – Publique 2 Shorts idênticos (mesmo título, mesma thumbnail) às 10 h e às 15 h BRT por 3 dias; compare VPD e taxa de retenção.  
-2. **Thumbnail + Emoji vs. sem emoji** – Crie duas versões de thumbnail para um mesmo vídeo longo (uma com emojis “💰🚨”, outra sem). Meça CTR nas primeiras 24 h.  
-
-Esses ajustes alinham seu conteúdo ao que já está gerando mais visualizações e engajamento, enquanto os testes ajudam a refinar ainda mais a estratégia. Boa produção!
+1. **Teste de horário** – Publique 3 novos Shorts entre **09 h – 11 h** e 3 entre **14 h – 16 h**; compare vpd e retenção.  
+2. **Teste de número vs. “top X”** – Crie duas versões de um mesmo conteúdo: uma com “TOP 5” e outra com apenas “How to…”. Mensure qual gera mais visualizações/dia e taxa de cliques.
