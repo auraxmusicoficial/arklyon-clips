@@ -105,7 +105,7 @@
   "titulo_novo": "STOP DOING THIS in GTA 6 (You're Wasting Time) 🛑",
   "views_dia_antes": 0.0,
   "mediana_tipo": 3.1,
-  "views_dia_agora": 0.0
+  "views_dia_agora": 0.1
  },
  "7g3X5Y8aYp8": {
   "tipo": "short",
@@ -132,7 +132,7 @@
   "titulo_novo": "GTA 6: LOCATE THE HIDDEN VICE CITY PORTAL – Step‑by‑Step Guide 🌴",
   "views_dia_antes": 0.0,
   "mediana_tipo": 3.1,
-  "views_dia_agora": 0.0
+  "views_dia_agora": 0.1
  },
  "OeScNTe9pfo": {
   "tipo": "short",
@@ -159,7 +159,7 @@
   "titulo_novo": "GTA 6: UNLOCK EVERY SAFE CODE (No Reset Needed) 🔓",
   "views_dia_antes": 0.9,
   "mediana_tipo": 3.5,
-  "views_dia_agora": 0.6
+  "views_dia_agora": 0.5
  },
  "yDAsXN5RR10": {
   "tipo": "short",
@@ -178,5 +178,13 @@
   "views_dia_antes": 0.0,
   "mediana_tipo": 3.1,
   "views_dia_agora": 0.0
+ },
+ "pV9ttBSO368": {
+  "tipo": "short",
+  "quando": "2026-12-06T06:55:41.289474-03:00",
+  "titulo_antigo": "GTA 6 VS GTA 5: Drifting Physics Comparison 🏎️",
+  "titulo_novo": "GTA 6 DRIFTING Is BROKEN? (Why It Feels Different) 🚗",
+  "views_dia_antes": 0.6,
+  "mediana_tipo": 2.1
  }
 }
