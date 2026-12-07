@@ -1,46 +1,68 @@
-# Aprendizados automáticos do canal — 07/12/2026 20:06
+# Aprendizados automáticos do canal — 07/12/2026 20:59
 
 _Gerado pelo robô a partir do desempenho real dos vídeos. A produção DEVE aplicar isto no longo e nos Shorts do dia._
 
-## O que está funcionando  
-| Padrão | Detalhes |
-|--------|----------|
-| **Assunto** | Dicas “primeiro passo”, segredos de gameplay (cops, dinheiro, carros), novidades imediatas do jogo. |
-| **Palavras‑chave** | “FIRST”, “BACK”, “SMAR‑TER”, “FREE MONEY”, “FAST”, “SECRETS”, “HOW TO”. Verbos de ação no início do título aumentam o click. |
-| **Emojis** | 🚨⚠️💰🚗🔥 – sempre 1‑2 emojis que reforcem a emoção (alerta, dinheiro, ação). |
-| **Duração** | Shorts entre 55 – 70 s geram mais visualizações/dia; vídeos longos acima de 8 min ainda não rendem. |
-| **Horário de publicação** | Entre 09h‑13h BRT (pico de visualizações ≈ 70 v/d). O melhor short (“6 Wanted Stars…”) foi postado às 13h. |
-| **Engajamento** | Mesmo com visualizações menores, títulos com “⚠️” ou “🚨” mantêm taxa de engajamento > 4 % (ex.: “FIX GRAPHICS DOWNGRADE” – 3,6 %). |
+**## O que está funcionando (padrões dos melhores)**  
 
-## O que evitar  
-* **Temas genéricos** (“GTA 6 Just Tied the Highest Metacritic Score”) – baixa visualização/dia.  
-* **Longos “Top 5” sem hook claro** – desempenho mediano (≈ 6‑10 v/d).  
-* **Vídeos > 8 min sem thumbnail chamativa** – quase nenhum view.  
-* **Título sem verbo de ação ou sem emoji** – engajamento cai abaixo de 2 %.  
-* **Postagens muito tarde (≥ 16h)** – diminui visualizações diárias (ex.: “How to Get the Thrax Supercar” – 4,7 v/d).  
+| Métrica | Valor médio dos top‑5 Shorts |
+|---|---|
+| **Duração** | 55‑70 s (ideal: ~60 s) |
+| **Horário de publicação** | 09 h – 13 h BRT (pico de 09 h) |
+| **Título** | • Começa com verbo de ação (“Do This”, “Know This”, “Are Back”)  <br>• Usa número ou “X” (6 Wanted Stars, First, $1.6 BILLION)  <br>• Inclui emoji de alerta ou dinheiro (🚨, ⚠️, 💰)  <br>• Promete “primeiro”, “segredo” ou “antes que…”. |
+| **Engajamento** | Mesmo com 2‑5 % de engajamento, o volume de visualizações diárias é alto – o algoritmo favorece retenção > 50 % nos primeiros 15 s. |
+| **Formato** | Shorts “lista rápida” ou “como fazer” com corte dinâmico, sem introdução longa. |
 
-## Fórmulas de título para amanhã  
-**Shorts (INGLÊS)**  
+**Padrões de assunto que geram mais views**  
+1. **Novidades imediatas** – “First”, “Back”, “Just Dropped”.  
+2. **Economia de dinheiro** – “FASTEST Ways to Make Money”, “FREE MONEY”.  
+3. **Mudança de gameplay** – “Cops Are Smarter”, “Wanted Stars Are Back”.  
 
-1. “DO THIS FIRST in GTA 6 – [X] Before the Police Catch You 🚨”  
-2. “How to Get FREE MONEY in GTA 6 Car Trunks – [X] Tips 💰”  
-3. “6 WANTED STARS ARE BACK – Smarter Cops in GTA 6 (What Changed?) ⚠️”  
-4. “STEAL ANY KEYLESS CAR in GTA 6 – [X] Simple Trick 🚗”  
-5. “TOP 5 FASTEST Ways to Make Money in GTA 6 – Ranked (Day [X]) 💸”  
-6. “FIX GRAPHICS DOWNGRADE in GTA 6 – Quick Fix for [X] Issue 🔧”  
+---
 
-**Vídeos longos (INGLÊS)**  
+**## O que evitar (padrões dos piores)**  
 
-1. “GTA 6 COMPLETE GUIDE: How to Earn $[X] in 24 Hours – All Money Hacks”  
-2. “THE ULTIMATE GTA 6 PLAYTHROUGH: Day [X] – Secrets, Bugs & Best Strategies”  
+| Problema | Exemplos |
+|---|---|
+| **Duração > 80 s** | Vídeos de 80‑93 s têm < 7 views/dia. |
+| **Título genérico / sem número** | “TOP 5 CHEATS to Unlock First” (10 views/dia) – ainda funciona, mas menos que títulos com “FIRST” ou “$X”. |
+| **Baixa urgência** – “Why Leaving Lucia Changes Everything” (1 view/dia). |
+| **Postagem tarde da noite (≥ 18 h)** | A maioria dos vídeos com < 5 views/dia foram publicados depois das 16 h. |
+| **Falta de emoji** | Vídeos sem emoji tendem a ter menor CTR. |
 
-## Ajustes no vídeo longo  
-1. **Título** – Adote a mesma fórmula curta + número + benefício + emoji (ex.: “GTA 6: Earn $[X] in 24 h – All Money Hacks 💰”).  
-2. **Thumbnail** – Use close‑up de dinheiro ou carro raro, texto grande “$[X] IN 24 h” + emoji de fogo. Cores contrastantes (vermelho/ amarelo).  
-3. **Gancho (0‑30 s)** – Comece com “Você quer ganhar $[X] hoje? Veja isso agora!” + teaser visual de recompensa. Corte direto para a primeira dica em 5 s.  
+---
 
-## O que testar a seguir  
-1. **A/B de horário** – Publique dois shorts idênticos às 09h e 13h BRT por 3 dias; compare visualizações/dia e engajamento.  
-2. **Thumbnail vs. sem emoji** – Crie duas versões da capa do próximo vídeo longo (uma com emoji, outra sem) e meça CTR nos primeiros 24 h.  
+**## Fórmulas de título para amanhã**  
 
-Essas mudanças devem consolidar o padrão que já está gerando mais visualizações e acelerar o crescimento de inscritos. Boa sorte!
+### Shorts (INGLÊS) – 6 opções  
+1. **“[X] MUST‑DO Tips Right After GTA 6 Launch 🚀”**  
+2. **“How to Earn $[X] in 10 Minutes – GTA 6 Money Hack 💰”**  
+3. **“The NEW 6‑Star Wanted System Explained – Stay Alive! ⚠️”**  
+4. **“Unlock THIS Secret Car Before Anyone Else – GTA 6 (60 s)”**  
+5. **“DON’T Miss These [X] Hidden Easter Eggs in GTA 6 🐰”**  
+6. **“First‑Time Players: Avoid THIS Mistake & Save $[X] 🎮”**  
+
+### Vídeos longos (INGLÊS) – 2 opções  
+1. **“GTA 6 Complete Beginner’s Guide – Everything You Need on Day 1 (2024)”**  
+2. **“All 18 Working GTA 6 Cheats + How to Activate Them – Full Walkthrough”**  
+
+*(Substitua **[X]** pelo número/valor do dia – ex.: “$150 K”, “6”, “5”.)*  
+
+---
+
+**## Ajustes no vídeo longo**  
+
+| Elemento | Como adaptar o padrão dos Shorts |
+|---|---|
+| **Título** | Use verbo de ação + número + emoji, ex.: “Unlock ALL 18 GTA 6 Cheats in 5 Minutes 🚀”. |
+| **Capa** | Imagem de alta contraste com número grande (“18 CHEATS”) + emoji de explosão. |
+| **Gancho (0‑30 s)** | Comece com a frase “If you want to earn $[X] right now, watch this” e mostre rapidamente 2‑3 clipes de cheats funcionando. Mantenha cortes a cada 3‑4 s, como nos Shorts. |
+| **Formato** | Divida o vídeo em 5 blocos de 2‑3 min, cada um com “TOP X” e um CTA rápido (“Stay tuned for the next cheat”). |
+
+---
+
+**## O que testar a seguir**  
+
+1. **Teste de horário** – Publique 3 Shorts às 09 h, 3 às 13 h e 3 às 16 h (todos com a mesma fórmula de título). Compare visualizações/dia e retenção.  
+2. **Teste de emoji** – Crie duas versões de um mesmo título: uma com emoji de alerta (⚠️) e outra sem emoji. Meça CTR na página de resultados e tempo médio de visualização.  
+
+Acompanhe as métricas por 48 h e ajuste conforme os resultados. Boa produção!

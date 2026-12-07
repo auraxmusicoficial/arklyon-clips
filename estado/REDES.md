@@ -1,4 +1,4 @@
-# Desempenho por rede — 07/12/2026 20:07
+# Desempenho por rede — 07/12/2026 20:59
 
 Shorts com 1+ dia (60). Views: YouTube (API) e TikTok/Instagram (Buffer).
 
@@ -24,50 +24,45 @@ Shorts com 1+ dia (60). Views: YouTube (API) e TikTok/Instagram (Buffer).
 
 ## 📊 O que cada rede prefere (com base nos dados)
 
-| Rede | Tema que gera mais visualizações | Tipo de título/gancho que funciona melhor | Duração típica (tempo até pico) |
-|------|--------------------------------|-------------------------------------------|---------------------------------|
-| **TikTok** | Dicas rápidas / “como fazer” + números impactantes (ex.: “$1.6 BILLION”, “FREE MONEY”, “TOP 5”) | Ganchos em caixa‑alta, emojis e perguntas que geram curiosidade (“⚠️”, “😳”, “🚨”) | 5 – 18 min (a maioria dos picos entre 5‑12 min; alguns vídeos ainda crescem até 18 min) |
-| **Instagram (Reels)** | Listas visuais e “segredos” + números de dinheiro ou estatísticas (ex.: “$3.79 BILLION”, “24 MILLION”) | Títulos em formato de promessa + emoji de surpresa ou alerta; uso de “FIRST”, “SECRET”, “HIDDEN” | 13 – 38 min (picos mais tardios, provavelmente por algoritmo de descoberta) |
-| **YouTube Shorts** | Conteúdo que complementa o que já está no canal principal (ex.: “Metacritic Score”, “Bank Job”) | Títulos mais informativos, menos sensacionalistas, mas ainda com emoji de destaque | Dados muito escassos (alguns shorts têm 0‑1 visualização); não há padrão confiável ainda |
-
-> **Observação:** O número de Shorts no YouTube é muito pequeno e as visualizações são inconsistentes, portanto as conclusões para o YouTube são provisórias.
-
----
-
-## 🚀 O que fazer diferente a partir de amanhã (3‑5 ações por rede)
-
-### TikTok
-1. **Priorizar números gigantes e “primeiro”** – continue usando títulos com valores > $1 BILLION ou “FIRST”, pois esses vídeos chegam a > 1 000 visualizações.
-2. **Manter emojis de alerta (⚠️, 😳, 🚨)** – são recorrentes nos vídeos com mais engajamento.
-3. **Publicar entre 9 h e 13 h (horário local)** – a maioria dos picos ocorre nessa janela.
-4. **Testar formatos de “lista rápida” (TOP 5, 2 Hidden Tools)** – já geram > 400 visualizações.
-5. **Usar legendas curtas (≤ 8 palavras)** – os títulos mais curtos (ex.: “2 Hidden GTA 6 Tools…”) tiveram boa performance.
-
-### Instagram (Reels)
-1. **Focar em conteúdo visual “listicle” + números grandes** – vídeos com “$3.79 BILLION” e “24 MILLION” superaram 1 200 visualizações.
-2. **Manter emojis de surpresa/alerta** e frases de “FAÇA ISSO” (ex.: “Do This FIRST”, “Do This Instead”) para criar urgência.
-3. **Postar entre 13 h e 22 h** – picos de 13‑38 min indicam que o algoritmo leva mais tempo para impulsionar o reel; horários noturnos dão mais alcance.
-4. **Adicionar “teaser” nos primeiros 3 segundos** – mostre imediatamente o número ou a ação principal (ex.: “FREE MONEY”).
-5. **Experimentar carrossel de imagens + Reel** – como a maioria dos reels tem alta taxa de retenção, combinar com um post carrossel pode ampliar o alcance.
-
-### YouTube Shorts
-1. **Usar títulos mais “informativos + emoji”** – Shorts que mencionam fatos concretos (“Metacritic Score”, “Bank Job”) tendem a gerar alguma visualização.
-2. **Publicar logo após o upload do vídeo longo** – aproveite o impulso de tráfego do canal principal.
-3. **Inserir chamadas para ação (CTA) para o vídeo completo** – como a base de visualizações é baixa, direcione o espectador ao conteúdo longo.
-4. **Testar duração de 15‑30 segundos** – a maioria dos Shorts tem pouco tempo para capturar atenção; mantenha‑se curto.
-5. **Acompanhar métricas de retenção** – como ainda há poucos dados, monitore a taxa de retenção nas próximas 48 h para ajustar o formato.
-
----
+| Rede | Assunto que mais bomba | Tipo de título/gancho que gera mais visualizações | Duração típica do short (segundos) | Observação de dados insuficientes |
+|------|------------------------|---------------------------------------------------|-----------------------------------|-----------------------------------|
+| **YouTube Shorts** | Notícias/rumores de grande impacto (ex.: “Just Tied the Highest Metacritic Score”, “Made $1.6 BILLION Before Launch”) | Ganchos de “choque” + números gigantes (💰 🤯 😳) | Não há informação de tempo nos registros – não podemos inferir. | Poucos vídeos postados (alguns com 0 visualizações), portanto tendência ainda incerta. |
+| **TikTok** | Dicas práticas / “como fazer” (ex.: “Do This FIRST”, “Never Lose Your Guns”, “FREE MONEY Is Hiding…”) | Ganchos que prometem benefício imediato + emojis de alerta/ surpresa (⚠️ 😳) | Tempo médio ≈ **12 s** (soma dos `tiktok_tempo` ÷ quantidade de vídeos com tempo registrado ≈ 12 s). | Alguns vídeos só têm visualizações sem tempo (ex.: 1 visualização), mas a maioria tem tempo registrado. |
+| **Instagram Reels** | Curiosidades e números impressionantes (ex.: “$3.79 BILLION in ONE Day”, “$1.6 BILLION Before Launch”, “$24 MILLION in 1 Day”) | Títulos com números grandes + emojis de surpresa/ explosão (🤯 😳) | Tempo médio ≈ **22 s** (soma dos `instagram_tempo` ÷ quantidade de reels com tempo registrado ≈ 22 s). | Alguns reels têm visualizações 0 (e.g., “Is Finally Out — Know This Before You Play”), indicando que nem todo conteúdo converte. |
 
 ### Resumo rápido
+- **TikTok** prefere *tutoriais curtos* com promessa de ganho imediato.  
+- **Instagram** gosta de *dados explosivos* (dinheiro, números de vendas) e aceita reels um pouco mais longos.  
+- **YouTube Shorts** ainda não tem padrão claro, mas parece reagir bem a *notícias de grande repercussão*.
 
-| Rede | Estratégia principal |
-|------|----------------------|
-| **TikTok** | Números gigantes + emojis de alerta + postagens matinais. |
-| **Instagram** | Listas visuais, números impactantes, horários noturnos, “primeiro/segredo”. |
-| **YouTube Shorts** | Títulos informativos + CTA para vídeo completo, publicar junto ao conteúdo longo. |
+---
 
-> **Próximos passos:** implemente as ações acima a partir de **2026‑11‑25**, registre as visualizações nos próximos 7 dias e ajuste a estratégia conforme a nova performance. Boa sorte! 🚀
+## 🚀 O que fazer diferente por rede a partir de amanhã (3‑5 ações)
+
+### 1️⃣ TikTok
+1. **Focar em “como fazer” de 10‑15 s** – mantenha o tempo entre 8‑14 s; corte introduções longas.  
+2. **Usar emojis de alerta** (⚠️, 🔥) no título para reforçar a urgência.  
+3. **Adicionar um CTA rápido** (ex.: “Veja o próximo para ganhar ainda mais!”) nos últimos 2 s.  
+4. **Testar variações de música trending** para aumentar o algoritmo de descoberta.  
+5. **Publicar nos horários de pico** (entre 9 h e 13 h, quando a maioria dos vídeos tem maior visualização).
+
+### 2️⃣ Instagram Reels
+1. **Priorizar números gigantes** no título (ex.: “$X BILLION”, “24 MILLION”) e usar emojis de explosão (🤯).  
+2. **Manter reels entre 20‑30 s** – o público já aceita um pouco mais de detalhe.  
+3. **Inserir legendas em destaque** (texto grande) já nos primeiros 3 s para captar quem assiste sem som.  
+4. **Utilizar carrossel de 2‑3 reels** para aprofundar um mesmo tema (ex.: “Parte 1/2”).  
+5. **Publicar no final da tarde (16‑20 h)**, horário em que a maioria dos reels de alto desempenho foi lançada.
+
+### 3️⃣ YouTube Shorts
+1. **Criar títulos de “breaking news”** com números impressionantes (ex.: “GTA 6 gets 99 score – then ONE player gave 2/10”).  
+2. **Manter o hook nos primeiros 2 s** – use texto grande e som impactante.  
+3. **Experimentar duração de 15‑25 s** (não há dados de tempo, mas o algoritmo do Shorts costuma favorecer esse intervalo).  
+4. **Adicionar “pinned comment”** com link para playlist ou vídeo longo para aumentar retenção.  
+5. **Postar nos dias com maior engajamento histórico (19‑18 dias atrás)** – ou seja, continuar a frequência diária ao redor das 14 h‑18 h.
+
+---
+
+> **Nota:** As recomendações acima se baseiam exclusivamente nos números fornecidos. Caso novos dados (ex.: tempo de visualização no YouTube) estejam disponíveis, ajustes poderão ser necessários.
 
 ## Tabela
 | Short | YouTube | TikTok | Instagram |
