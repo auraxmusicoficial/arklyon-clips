@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-07",
+ "gerado": "2026-12-08",
  "fontes": [
   {
    "insightTrafficSourceType": "SHORTS",
@@ -843,6 +843,12 @@
    "day": "2026-12-05",
    "views": 53,
    "averageViewPercentage": 45.09,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-03",
+   "views": 76,
+   "averageViewPercentage": 41.96,
    "subscribersGained": 0
   }
  ],

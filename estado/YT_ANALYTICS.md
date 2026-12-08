@@ -1,4 +1,4 @@
-# YouTube Analytics (últimos 28 dias, dados até ~2 dias atrás) — gerado 2026-12-07
+# YouTube Analytics (últimos 28 dias, dados até ~2 dias atrás) — gerado 2026-12-08
 
 Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo de 45% o YouTube para de mostrar). Longo bom: 35%+.
 
@@ -33,7 +33,7 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 - 2026-11-30: 71 views, retenção 34%, +0 inscritos
 - 2026-12-01: 67 views, retenção 93%, +0 inscritos
 - 2026-12-02: 47 views, retenção 46%, +0 inscritos
-- 2026-12-03: 79 views, retenção 42%, +0 inscritos
+- 2026-12-03: 76 views, retenção 42%, +0 inscritos
 - 2026-12-04: 89 views, retenção 53%, +0 inscritos
 - 2026-12-05: 53 views, retenção 45%, +0 inscritos
 
