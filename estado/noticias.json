@@ -16,8 +16,8 @@
  },
  {
   "quando": "2026-11-18T14:30:00-03:00",
-  "noticia": "Primeiras notas das análises (TechRadar 5/5, WCCF 9.6, etc.) e 30 FPS travado — já coberto pelo longo das 12h",
-  "urgente": true,
+  "noticia": "GTA 6 review embargo: Metascore 99 (100+ critic reviews), ties Zelda: Ocarina of Time as highest-rated game ever; beats GTA IV (98)",
+  "urgente": false,
   "fontes": [
    "https://www.forbes.com/sites/paultassi/2026/11/18/the-gta-6-metacritic-review-score-is-in-and-ties-an-all-time-record/",
    "https://www.notebookcheck.net/GTA-6-reviews-award-99-Metacritic-score-topping-GTA-4-to-become-Rockstar-s-top-rated.1453363.0.html"
@@ -50,7 +50,7 @@
  },
  {
   "quando": "2026-11-18T18:30:00-03:00",
-  "noticia": "Indicações ao The Game Awards 2026 (inclui GOTY) — anunciadas em 17/11, não é nova; Sam Houser: 'we hope that you had fun' (declaração curta)",
+  "noticia": "Atualização obrigatória no PS5 (1.002.x) para jogar; sem notas oficiais",
   "fontes": [
    "https://www.gamesradar.com/news/live/gta-6-release-day-live-coverage/",
    "https://www.newsweek.com/playstation-users-report-access-issues-hours-before-gta-vi-launch-12736310"
@@ -401,6 +401,66 @@
   "grande": true,
   "porque": "Official patch release with 117 fixes that impact gameplay, weather, and crashes—critical for all GTA 6 players",
   "visto": "2026-12-02T08:16-03:00",
+  "urgente": true,
+  "produzido": false,
+  "via": "robo-groq"
+ },
+ {
+  "titulo": "GTA 6 Update 930.087.001 Fixes Autosave & Mission Bugs",
+  "fonte": "Video Games Chronicle",
+  "url": "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-more-autosave-issues-and-other-mission-bugs/",
+  "quando": "2026‑12‑08 11:55 AM",
+  "grande": true,
+  "porque": "Official patch addressing widespread autosave crashes that cost players hours of progress",
+  "visto": "2026-12-08T12:06-03:00",
+  "urgente": true,
+  "produzido": false,
+  "via": "robo-groq"
+ },
+ {
+  "titulo": "GTA 6 New Update Fixes Mission‑Breaking Bugs",
+  "fonte": "GameSpot",
+  "url": "https://www.gamespot.com/articles/gta-6-new-update-fixes-several-mission-breaking-bugs-and-other-issues/",
+  "quando": "2026‑12‑08 05:09 AM PST",
+  "grande": true,
+  "porque": "Patch removes crashes and mission stalls that were preventing story progression",
+  "visto": "2026-12-08T12:06-03:00",
+  "urgente": true,
+  "produzido": false,
+  "via": "robo-groq"
+ },
+ {
+  "titulo": "Third GTA 6 Patch Tackles Heat Haze, Autosave & More",
+  "fonte": "Digital Foundry",
+  "url": "https://www.digitalfoundry.net/news/2026/12/third-gta-6-patch-fixes-heat-haze-bug-pop-in-autosaves-and-more",
+  "quando": "2026‑12‑08 02:00 AM (approx)",
+  "grande": true,
+  "porque": "Fixes a long‑standing visual glitch plus key gameplay bugs, improving overall stability",
+  "visto": "2026-12-08T12:06-03:00",
+  "urgente": true,
+  "produzido": false,
+  "via": "robo-groq"
+ },
+ {
+  "titulo": "GTA 6 Update 1.003.001 Is Live Today – Patch Notes",
+  "fonte": "VICE",
+  "url": "https://www.vice.com/en/article/gta-6-update-1-003-001-patch-notes/",
+  "quando": "2026‑12‑08 06:05 AM",
+  "grande": true,
+  "porque": "Official announcement detailing all critical bug fixes and download size, vital for all players",
+  "visto": "2026-12-08T12:06-03:00",
+  "urgente": true,
+  "produzido": false,
+  "via": "robo-groq"
+ },
+ {
+  "titulo": "GTA 6 Update: All Key Fixes in Patch 1.003.001",
+  "fonte": "The Independent",
+  "url": "https://www.independent.co.uk/bulletin/news/gta-6-update-1-003-001-ps5-xbox-b3098769.html",
+  "quando": "2026‑12‑08 12:28 GMT",
+  "grande": true,
+  "porque": "Comprehensive overview of the patch’s impact on mission completion and technical stability",
+  "visto": "2026-12-08T12:06-03:00",
   "urgente": true,
   "produzido": false,
   "via": "robo-groq"
