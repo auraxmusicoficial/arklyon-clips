@@ -1,4 +1,4 @@
-# YouTube Analytics (últimos 28 dias, dados até ~2 dias atrás) — gerado 2026-12-08
+# YouTube Analytics (últimos 28 dias, dados até ~2 dias atrás) — gerado 2026-12-09
 
 Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo de 45% o YouTube para de mostrar). Longo bom: 35%+.
 
