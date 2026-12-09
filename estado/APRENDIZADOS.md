@@ -1,40 +1,55 @@
-# Aprendizados automáticos do canal — 09/12/2026 00:13
+# Aprendizados automáticos do canal — 09/12/2026 20:13
 
 _Gerado pelo robô a partir do desempenho real dos vídeos. A produção DEVE aplicar isto no longo e nos Shorts do dia._
 
 ## O que está funcionando  
-**Assuntos** – táticas imediatas que dão vantagem ao jogador (ex.: “6 Wanted Stars Are Back”, “Do This FIRST”, “FREE MONEY Is Hiding”).  
-**Palavras‑chave** – verbos de ação + “FIRST”, “BACK”, “SMAR­TER”, “FAST”, “SECRET”, “FREE”.  
-**Emojis** – 🚨, ⚠️, 💰, 🎮, 🔥, 🤯, 😳 que chamam atenção e dão tom de urgência.  
-**Duração** – Shorts entre **45 s e 75 s** (pico em 55‑70 s).  
-**Horário de publicação** – Entre **09 h e 13 h BRT** (pico de 09 h e 11 h).  
-**Engajamento** – Mesmo com baixa taxa, os Shorts com 3‑5 % de “likes + comments / views” (ex.: 4,6 % no “FREE MONEY”) mantêm boa retenção.  
+
+| Padrão | Observação |
+|--------|------------|
+| **Assunto** | Dicas rápidas que dão vantagem imediata (ex.: “6 Wanted Stars Are Back”, “Do This FIRST”, “FREE MONEY Is Hiding”).  Conteúdos de “segredo”, “primeiro passo” e “economia de dinheiro” geram maior retenção. |
+| **Palavras‑chave do título** | Começo forte com **verbos de ação** (“Do This”, “Know This”, “STEAL”, “FIX”), uso de **números** (“TOP 5”, “6 Wanted Stars”), e **adjetivos de urgência** (“FIRST”, “NOW”, “FAST”). |
+| **Emoji** | Sempre 1‑2 emojis que reforcem o tema (🚨, ⚠️, 💰, 🔥). Eles aumentam a taxa de clique nos Shorts. |
+| **Duração** | 45 – 70 s. O melhor vídeo tem 55 s; a maioria dos top‑5 está entre 55 s e 71 s. |
+| **Horário de postagem** | Entre 09h – 13h BRT (pico de visualizações/dia). Os Shorts com maior “views/day” foram publicados nesse intervalo. |
+| **Engajamento** | Mesmo com visualizações modestas, títulos que prometem “segredo” ou “hack” têm >4 % de engajamento.  |
 
 ## O que evitar  
-- Títulos genéricos ou “listas” sem benefício direto (“TOP 5 CHEATS”, “TOP 5 HIDDEN WEAPONS”) – baixas visualizações (≤ 80 v/dia).  
-- Durações acima de **80 s** ou abaixo de **40 s** – queda de visualizações (ex.: 75 s “FIRST PATCH” → 8 v/dia).  
-- Postagens depois de **16 h** – engajamento menor (ex.: 16 h “How to Open Bank Vaults” → 10,8 v/dia).  
-- Uso excessivo de “click‑bait” sem entrega clara (“GTA 6’s Darkest Hint Yet”) → 1,8 v/dia apesar de 15 % de engajamento.  
+
+| Padrão problemático | Motivo |
+|----------------------|--------|
+| **Títulos genéricos ou “click‑bait” sem benefício claro** (ex.: “GTA 6’s Darkest Hint Yet”, “GTA 6 Reviews Are In”).  Baixa curiosidade e CTR. |
+| **Duração > 80 s** ou **vídeos longos sem estrutura clara** – pouca retenção nos primeiros 30 s. |
+| **Postagens tarde da noite (≥ 16h BRT)** – queda de “views/day”. |
+| **Uso excessivo de “secret” sem entrega concreta** – engajamento cai abaixo de 1 %. |
+| **Muitos emojis ou títulos muito longos** – confundem o algoritmo e o usuário. |
 
 ## Fórmulas de título para amanhã  
 
-### Shorts (INGLÊS)  
-1. **“[X] Seconds to Get FREE Cash in GTA 6 – No Cheats Needed 🚀”**  
-2. **“DON’T START GTA 6 Until You Do THIS FIRST! ⚠️”**  
-3. **“6 NEW Wanted Star Tricks You Missed in GTA 6 (2024 Patch) 🚨”**  
-4. **“How to STEAL Any Car in GTA 6 in Under 30 Seconds 🔑”**  
-5. **“TOP 3 Fastest Money‑Making Methods in GTA 6 – Rank #1 Revealed 💰”**  
-6. **“Secret Cops in GTA 6: Hide Your Star Rating NOW! 👮‍♂️”**  
+### Shorts (inglês) – 6 modelos  
 
-### Vídeos longos (INGLÊS)  
-1. **“GTA 6 Complete Money Guide 2024: 8 Proven Methods Ranked (Full Walk‑through)”**  
-2. **“GTA 6 Patch 1.2 Deep Dive: All Changes, Bugs Fixed & New Secrets (Full Review)”**  
+1. **“[X] Secret Money Glitch in GTA 6 You Can Use Right Now 💰”**  
+2. **“How to Get the New [X] Weapon Instantly – GTA 6 Guide 🚀”**  
+3. **“TOP 5 Fastest Ways to Earn $[X] in GTA 6 (Ranked) 🔥”**  
+4. **“Do This BEFORE You Start Your First Heist in GTA 6 ⚠️”**  
+5. **“Why the New [X] Police AI Is Smarter – 3 Tips to Beat Them 🚔”**  
+6. **“Unlock the Hidden [X] Car Trick – No Mods Needed 🚗”**  
+
+### Vídeos longos (inglês) – 2 modelos  
+
+1. **“GTA 6 Complete Money‑Making Guide 2024: 8 Proven Methods Ranked”**  
+2. **“All GTA 6 Cheats & Hacks Explained: How to Use Every Code Safely (PS5 & Xbox)”**  
+
+*Substitua **[X]** pelo fato ou número do dia (ex.: “$200k”, “Night Vision Goggles”, “Turbo Boost”).*
 
 ## Ajustes no vídeo longo  
-- **Título**: copie a fórmula “GTA 6 + [benefício claro] + 2024 + (Full Walk‑through)”. Ex.: *“GTA 6 Complete Money Guide 2024: 8 Proven Methods Ranked”*.  
-- **Capa**: use imagem de ação (ex.: carro luxuoso, caixa de dinheiro) com texto grande “FAST CASH 2024” + emojis 💰🚗.  
-- **Gancho (0‑30 s)**: comece com uma afirmação de impacto (“In the next 30 seconds I’ll show you how to make $10 k in GTA 6 without a single mission”) e mostre rapidamente o resultado (clip de dinheiro aparecendo).  
+
+1. **Título** – Adote a fórmula de “número + benefício + palavra‑chave” (ex.: “8 Proven Money‑Making Methods in GTA 6 – Ranked”).  
+2. **Thumbnail** – Use 1‑2 emojis grandes, cores contrastantes (vermelho + preto), e destaque visual do “ganho” (dinheiro, carro raro). Inclua texto curto: “$200K in 10 min!”.  
+3. **Gancho (primeiros 30 s)** – Comece com uma pergunta de urgência (“Quer ganhar $200 k antes da primeira missão?”) seguida de um teaser do resultado (“Vou mostrar como eu fiz em 10 minutos, sem cheats”). Use cortes rápidos e música de ritmo acelerado, como nos Shorts de sucesso.  
 
 ## O que testar a seguir  
-1. **Teste de horário** – publique 3 Shorts às 09 h, 11 h e 13 h (todos com mesma fórmula) e compare visualizações/dia.  
-2. **Teste de thumbnail** – para os Shorts com alta taxa de cliques, experimente thumbnails com **texto grande + emoji** vs. apenas imagem de gameplay; mensure CTR nos primeiros 24 h.
+
+1. **Teste A/B de horário** – Publique dois Shorts idênticos (mesmo título, thumbnail) às 10h e às 15h BRT durante 3 dias; compare “views/day” e CTR.  
+2. **Mini‑serie de “Primeiro Passo”** – Crie 3 Shorts consecutivos (ex.: “First Weapon”, “First Car”, “First Money Hack”) lançados em sequência nas 24 h iniciais. Meça retenção média e crescimento de inscritos.  
+
+Essas ações alinham o conteúdo ao que já está funcionando e permitem validar rapidamente novos gatilhos de crescimento. Boa produção!
