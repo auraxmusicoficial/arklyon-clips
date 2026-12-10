@@ -430,6 +430,21 @@
    "insightTrafficSourceType": "YT_SEARCH",
    "views": 2095,
    "estimatedMinutesWatched": 590
+  },
+  {
+   "insightTrafficSourceType": "SHORTS",
+   "views": 4558,
+   "estimatedMinutesWatched": 1529
+  },
+  {
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 2115,
+   "estimatedMinutesWatched": 593
+  },
+  {
+   "insightTrafficSourceType": "EXT_URL",
+   "views": 33,
+   "estimatedMinutesWatched": 44
   }
  ],
  "tipos": [
@@ -654,6 +669,12 @@
    "views": 50,
    "averageViewPercentage": 16.53,
    "averageViewDuration": 117
+  },
+  {
+   "creatorContentType": "shorts",
+   "views": 6810,
+   "averageViewPercentage": 57.02,
+   "averageViewDuration": 34
   }
  ],
  "dias": [
@@ -931,6 +952,12 @@
    "day": "2026-12-07",
    "views": 25,
    "averageViewPercentage": 20.17,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-08",
+   "views": 22,
+   "averageViewPercentage": 47.33,
    "subscribersGained": 0
   }
  ],
@@ -2662,6 +2689,48 @@
    "views": 9,
    "averageViewDuration": 29,
    "averageViewPercentage": 43.99,
+   "subscribersGained": 0
+  },
+  {
+   "video": "2Po_vJBzf88",
+   "views": 320,
+   "averageViewDuration": 31,
+   "averageViewPercentage": 63.62,
+   "subscribersGained": 0
+  },
+  {
+   "video": "R80O3TvX6gw",
+   "views": 106,
+   "averageViewDuration": 29,
+   "averageViewPercentage": 63.3,
+   "subscribersGained": 0
+  },
+  {
+   "video": "v4g4AfY-jwY",
+   "views": 56,
+   "averageViewDuration": 33,
+   "averageViewPercentage": 72.86,
+   "subscribersGained": 0
+  },
+  {
+   "video": "UFLsxl_RgIE",
+   "views": 47,
+   "averageViewDuration": 43,
+   "averageViewPercentage": 87.47,
+   "subscribersGained": 0
+  },
+  {
+   "video": "ova4qPa64KM",
+   "views": 22,
+   "averageViewDuration": 20,
+   "averageViewPercentage": 41.03,
+   "subscribersGained": 0
+  },
+  {
+   "video": "HO6dXcMFlQ0",
+   "views": 10,
+   "averageViewDuration": 29,
+   "averageViewPercentage": 44.2,
    "subscribersGained": 0
   }
  ]
