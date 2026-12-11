@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T03:17:50.751179+00:00",
+ "atualizado": "2026-12-11T23:10:04.664768+00:00",
  "historico": [
   {
    "data": "2026-11-17",
@@ -276,6 +276,12 @@
    "inscritos": 11,
    "views": 6872,
    "videos": 67
+  },
+  {
+   "data": "2026-12-11",
+   "inscritos": 11,
+   "views": 6880,
+   "videos": 67
   }
  ],
  "videos": [
@@ -287,10 +293,10 @@
    "views": 760,
    "likes": 34,
    "coments": 1,
-   "views_dia": 35.7,
+   "views_dia": 34.4,
    "engaj": 4.6,
    "hora_brt": "18",
-   "dias": 21.3
+   "dias": 22.1
   },
   {
    "id": "5kCCspaOdnE",
@@ -303,7 +309,7 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "12",
-   "dias": 21.5
+   "dias": 22.3
   },
   {
    "id": "kNzOszVFf70",
@@ -313,10 +319,10 @@
    "views": 1153,
    "likes": 22,
    "coments": 1,
-   "views_dia": 53.5,
+   "views_dia": 51.5,
    "engaj": 2.0,
    "hora_brt": "11",
-   "dias": 21.5
+   "dias": 22.4
   },
   {
    "id": "MI3JQ2je-FQ",
@@ -326,10 +332,10 @@
    "views": 773,
    "likes": 23,
    "coments": 4,
-   "views_dia": 35.7,
+   "views_dia": 34.4,
    "engaj": 3.5,
    "hora_brt": "09",
-   "dias": 21.6
+   "dias": 22.5
   },
   {
    "id": "-_O8FyG6qYg",
@@ -339,10 +345,10 @@
    "views": 177,
    "likes": 4,
    "coments": 6,
-   "views_dia": 8.0,
+   "views_dia": 7.7,
    "engaj": 5.6,
    "hora_brt": "21",
-   "dias": 22.1
+   "dias": 23.0
   },
   {
    "id": "y99xw4Mmuvg",
@@ -352,10 +358,10 @@
    "views": 152,
    "likes": 3,
    "coments": 2,
-   "views_dia": 6.8,
+   "views_dia": 6.6,
    "engaj": 3.3,
    "hora_brt": "16",
-   "dias": 22.3
+   "dias": 23.2
   },
   {
    "id": "ex3cGJ8APxQ",
@@ -365,10 +371,10 @@
    "views": 112,
    "likes": 2,
    "coments": 3,
-   "views_dia": 5.0,
+   "views_dia": 4.8,
    "engaj": 4.5,
    "hora_brt": "14",
-   "dias": 22.4
+   "dias": 23.2
   },
   {
    "id": "49tnnie3Jjo",
@@ -378,10 +384,10 @@
    "views": 1400,
    "likes": 31,
    "coments": 6,
-   "views_dia": 62.3,
+   "views_dia": 60.1,
    "engaj": 2.6,
    "hora_brt": "13",
-   "dias": 22.5
+   "dias": 23.3
   },
   {
    "id": "P5dyUUPJh04",
@@ -394,7 +400,7 @@
    "views_dia": 0.6,
    "engaj": 130.8,
    "hora_brt": "12",
-   "dias": 22.5
+   "dias": 23.3
   },
   {
    "id": "psqeW0oueVU",
@@ -407,7 +413,7 @@
    "views_dia": 1.6,
    "engaj": 15.8,
    "hora_brt": "21",
-   "dias": 23.1
+   "dias": 24.0
   },
   {
    "id": "pCJSmriKY50",
@@ -417,10 +423,10 @@
    "views": 6,
    "likes": 5,
    "coments": 4,
-   "views_dia": 0.3,
+   "views_dia": 0.2,
    "engaj": 150.0,
    "hora_brt": "12",
-   "dias": 23.5
+   "dias": 24.3
   },
   {
    "id": "GfJxx6e3jUY",
@@ -433,7 +439,7 @@
    "views_dia": 0.1,
    "engaj": 33.3,
    "hora_brt": "09",
-   "dias": 23.6
+   "dias": 24.5
   },
   {
    "id": "Zrug6PtEZzo",
@@ -446,7 +452,7 @@
    "views_dia": 0.2,
    "engaj": 140.0,
    "hora_brt": "21",
-   "dias": 24.1
+   "dias": 25.0
   },
   {
    "id": "5v79bZYpaZY",
@@ -459,7 +465,7 @@
    "views_dia": 0.1,
    "engaj": 50.0,
    "hora_brt": "19",
-   "dias": 24.2
+   "dias": 25.0
   },
   {
    "id": "BZIopAaJ-4k",
@@ -472,7 +478,7 @@
    "views_dia": 0.1,
    "engaj": 100.0,
    "hora_brt": "19",
-   "dias": 25.2
+   "dias": 26.0
   },
   {
    "id": "6bSau3WJl-Y",
@@ -485,7 +491,7 @@
    "views_dia": 0.1,
    "engaj": 150.0,
    "hora_brt": "14",
-   "dias": 25.4
+   "dias": 26.3
   },
   {
    "id": "h-zUFcFzLfs",
@@ -498,7 +504,7 @@
    "views_dia": 0.1,
    "engaj": 50.0,
    "hora_brt": "11",
-   "dias": 25.5
+   "dias": 26.3
   },
   {
    "id": "6L_wWzXfH54",
@@ -511,20 +517,20 @@
    "views_dia": 0.1,
    "engaj": 33.3,
    "hora_brt": "11",
-   "dias": 25.5
+   "dias": 26.4
   },
   {
    "id": "Vm5YUmBRys0",
    "titulo": "GTA 6: Unlock Hidden $500k Car Trunk Loot – No Cheats Needed 💰",
    "tipo": "short",
    "dur": 78,
-   "views": 0,
+   "views": 6,
    "likes": 1,
    "coments": 1,
-   "views_dia": 0.0,
-   "engaj": 0.0,
+   "views_dia": 0.3,
+   "engaj": 33.3,
    "hora_brt": "18",
-   "dias": 20.2
+   "dias": 21.1
   },
   {
    "id": "BOQeEsESTug",
@@ -537,7 +543,7 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "16",
-   "dias": 20.3
+   "dias": 21.2
   },
   {
    "id": "xJacJXth4ac",
@@ -550,7 +556,7 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "12",
-   "dias": 20.5
+   "dias": 21.3
   },
   {
    "id": "JMY5qf_Pubg",
@@ -563,7 +569,7 @@
    "views_dia": 0.0,
    "engaj": 200.0,
    "hora_brt": "09",
-   "dias": 20.6
+   "dias": 21.5
   },
   {
    "id": "SS0zYQhOJ_w",
@@ -576,7 +582,7 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "08",
-   "dias": 18.7
+   "dias": 19.5
   },
   {
    "id": "xNhkjNYSKL0",
@@ -586,10 +592,10 @@
    "views": 87,
    "likes": 1,
    "coments": 1,
-   "views_dia": 4.5,
+   "views_dia": 4.3,
    "engaj": 2.3,
    "hora_brt": "18",
-   "dias": 19.3
+   "dias": 20.1
   },
   {
    "id": "I4Ne3Avq8FY",
@@ -599,10 +605,10 @@
    "views": 21,
    "likes": 1,
    "coments": 1,
-   "views_dia": 1.1,
+   "views_dia": 1.0,
    "engaj": 9.5,
    "hora_brt": "16",
-   "dias": 19.3
+   "dias": 20.2
   },
   {
    "id": "bKvMl3uqXt0",
@@ -615,7 +621,7 @@
    "views_dia": 0.2,
    "engaj": 50.0,
    "hora_brt": "12",
-   "dias": 19.5
+   "dias": 20.3
   },
   {
    "id": "jBavJjK9HI8",
@@ -625,10 +631,10 @@
    "views": 514,
    "likes": 1,
    "coments": 1,
-   "views_dia": 26.2,
+   "views_dia": 25.1,
    "engaj": 0.4,
    "hora_brt": "09",
-   "dias": 19.6
+   "dias": 20.5
   },
   {
    "id": "8ENKRnmz-9o",
@@ -641,7 +647,7 @@
    "views_dia": 0.7,
    "engaj": 15.4,
    "hora_brt": "22",
-   "dias": 19.1
+   "dias": 19.9
   },
   {
    "id": "Kw5tDGk_Xv4",
@@ -654,7 +660,7 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "16",
-   "dias": 18.3
+   "dias": 19.2
   },
   {
    "id": "uAr8e1CuA6k",
@@ -667,7 +673,7 @@
    "views_dia": 0.1,
    "engaj": 100.0,
    "hora_brt": "12",
-   "dias": 18.5
+   "dias": 19.3
   },
   {
    "id": "NZstdWK7tMk",
@@ -680,7 +686,7 @@
    "views_dia": 0.2,
    "engaj": 33.3,
    "hora_brt": "09",
-   "dias": 18.6
+   "dias": 19.5
   },
   {
    "id": "5xh1bWqi2nw",
@@ -693,7 +699,7 @@
    "views_dia": 0.2,
    "engaj": 33.3,
    "hora_brt": "16",
-   "dias": 17.3
+   "dias": 18.2
   },
   {
    "id": "uvfhpIXMkX4",
@@ -703,10 +709,10 @@
    "views": 78,
    "likes": 1,
    "coments": 1,
-   "views_dia": 4.5,
+   "views_dia": 4.3,
    "engaj": 2.6,
    "hora_brt": "13",
-   "dias": 17.5
+   "dias": 18.3
   },
   {
    "id": "Xz2vUTiSlk4",
@@ -716,10 +722,10 @@
    "views": 76,
    "likes": 1,
    "coments": 1,
-   "views_dia": 4.3,
+   "views_dia": 4.1,
    "engaj": 2.6,
    "hora_brt": "09",
-   "dias": 17.6
+   "dias": 18.5
   },
   {
    "id": "7g3X5Y8aYp8",
@@ -732,7 +738,7 @@
    "views_dia": 0.1,
    "engaj": 100.0,
    "hora_brt": "21",
-   "dias": 17.1
+   "dias": 18.0
   },
   {
    "id": "xkyk5UYDW3M",
@@ -742,10 +748,10 @@
    "views": 6,
    "likes": 0,
    "coments": 1,
-   "views_dia": 0.4,
+   "views_dia": 0.3,
    "engaj": 16.7,
    "hora_brt": "16",
-   "dias": 16.3
+   "dias": 17.2
   },
   {
    "id": "vKYDSJ4UI7o",
@@ -758,7 +764,7 @@
    "views_dia": 0.1,
    "engaj": 100.0,
    "hora_brt": "13",
-   "dias": 16.5
+   "dias": 17.3
   },
   {
    "id": "eckKOgpnLrg",
@@ -768,10 +774,10 @@
    "views": 19,
    "likes": 0,
    "coments": 1,
-   "views_dia": 1.2,
+   "views_dia": 1.1,
    "engaj": 5.3,
    "hora_brt": "12",
-   "dias": 16.5
+   "dias": 17.3
   },
   {
    "id": "Oj8OEjBUX84",
@@ -781,10 +787,10 @@
    "views": 84,
    "likes": 1,
    "coments": 1,
-   "views_dia": 5.2,
+   "views_dia": 5.0,
    "engaj": 2.4,
    "hora_brt": "21",
-   "dias": 16.1
+   "dias": 17.0
   },
   {
    "id": "yLr3-Puka6s",
@@ -797,7 +803,7 @@
    "views_dia": 0.1,
    "engaj": 50.0,
    "hora_brt": "16",
-   "dias": 15.3
+   "dias": 16.2
   },
   {
    "id": "asJ_iRztkus",
@@ -810,7 +816,7 @@
    "views_dia": 0.5,
    "engaj": 12.5,
    "hora_brt": "13",
-   "dias": 15.5
+   "dias": 16.3
   },
   {
    "id": "4in4d3QzqT0",
@@ -820,10 +826,10 @@
    "views": 18,
    "likes": 0,
    "coments": 1,
-   "views_dia": 1.2,
+   "views_dia": 1.1,
    "engaj": 5.6,
    "hora_brt": "21",
-   "dias": 15.1
+   "dias": 16.0
   },
   {
    "id": "SuaKea1iKJw",
@@ -836,7 +842,7 @@
    "views_dia": 1.1,
    "engaj": 6.2,
    "hora_brt": "16",
-   "dias": 14.3
+   "dias": 15.2
   },
   {
    "id": "OeScNTe9pfo",
@@ -849,7 +855,7 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "13",
-   "dias": 14.5
+   "dias": 15.3
   },
   {
    "id": "m_u7JSFtkCE",
@@ -862,7 +868,7 @@
    "views_dia": 0.1,
    "engaj": 50.0,
    "hora_brt": "12",
-   "dias": 14.5
+   "dias": 15.3
   },
   {
    "id": "E5XQYsVYV2k",
@@ -872,10 +878,10 @@
    "views": 126,
    "likes": 2,
    "coments": 1,
-   "views_dia": 8.9,
+   "views_dia": 8.4,
    "engaj": 2.4,
    "hora_brt": "21",
-   "dias": 14.1
+   "dias": 15.0
   },
   {
    "id": "_-xILEeeWP0",
@@ -885,10 +891,10 @@
    "views": 103,
    "likes": 1,
    "coments": 1,
-   "views_dia": 7.7,
+   "views_dia": 7.3,
    "engaj": 1.9,
    "hora_brt": "16",
-   "dias": 13.3
+   "dias": 14.2
   },
   {
    "id": "2Po_vJBzf88",
@@ -898,10 +904,10 @@
    "views": 321,
    "likes": 1,
    "coments": 1,
-   "views_dia": 23.8,
+   "views_dia": 22.4,
    "engaj": 0.6,
    "hora_brt": "13",
-   "dias": 13.5
+   "dias": 14.3
   },
   {
    "id": "CxgY_7dX86Q",
@@ -911,10 +917,10 @@
    "views": 27,
    "likes": 0,
    "coments": 1,
-   "views_dia": 2.1,
+   "views_dia": 1.9,
    "engaj": 3.7,
    "hora_brt": "21",
-   "dias": 13.1
+   "dias": 14.0
   },
   {
    "id": "ELVdwcVqxOM",
@@ -924,10 +930,10 @@
    "views": 220,
    "likes": 0,
    "coments": 1,
-   "views_dia": 17.8,
+   "views_dia": 16.7,
    "engaj": 0.5,
    "hora_brt": "16",
-   "dias": 12.3
+   "dias": 13.2
   },
   {
    "id": "BBlLPopa0ic",
@@ -937,10 +943,10 @@
    "views": 28,
    "likes": 0,
    "coments": 1,
-   "views_dia": 2.3,
+   "views_dia": 2.1,
    "engaj": 3.6,
    "hora_brt": "13",
-   "dias": 12.4
+   "dias": 13.3
   },
   {
    "id": "7lC5LCczouo",
@@ -950,23 +956,23 @@
    "views": 2,
    "likes": 0,
    "coments": 1,
-   "views_dia": 0.2,
+   "views_dia": 0.1,
    "engaj": 50.0,
    "hora_brt": "10",
-   "dias": 12.6
+   "dias": 13.4
   },
   {
    "id": "FXAv8vRRF6Q",
    "titulo": "How to Open Bank Vaults SILENTLY in GTA 6 💰🚨",
    "tipo": "short",
    "dur": 49,
-   "views": 101,
+   "views": 102,
    "likes": 0,
    "coments": 1,
-   "views_dia": 8.9,
+   "views_dia": 8.4,
    "engaj": 1.0,
    "hora_brt": "16",
-   "dias": 11.3
+   "dias": 12.2
   },
   {
    "id": "yDAsXN5RR10",
@@ -979,7 +985,7 @@
    "views_dia": 0.2,
    "engaj": 50.0,
    "hora_brt": "13",
-   "dias": 11.5
+   "dias": 12.3
   },
   {
    "id": "VxCTxYJBkb8",
@@ -989,10 +995,10 @@
    "views": 22,
    "likes": 0,
    "coments": 1,
-   "views_dia": 2.0,
+   "views_dia": 1.8,
    "engaj": 4.5,
    "hora_brt": "21",
-   "dias": 11.1
+   "dias": 12.0
   },
   {
    "id": "02zn2dWTSBo",
@@ -1002,10 +1008,10 @@
    "views": 6,
    "likes": 0,
    "coments": 1,
-   "views_dia": 0.6,
+   "views_dia": 0.5,
    "engaj": 16.7,
    "hora_brt": "16",
-   "dias": 10.3
+   "dias": 11.2
   },
   {
    "id": "UFLsxl_RgIE",
@@ -1015,10 +1021,10 @@
    "views": 47,
    "likes": 1,
    "coments": 1,
-   "views_dia": 4.5,
+   "views_dia": 4.2,
    "engaj": 4.3,
    "hora_brt": "13",
-   "dias": 10.5
+   "dias": 11.3
   },
   {
    "id": "nHut7Y8vHxo",
@@ -1031,7 +1037,7 @@
    "views_dia": 0.0,
    "engaj": 0.0,
    "hora_brt": "21",
-   "dias": 10.1
+   "dias": 11.0
   },
   {
    "id": "plpFLdA1j7M",
@@ -1041,10 +1047,10 @@
    "views": 29,
    "likes": 0,
    "coments": 1,
-   "views_dia": 3.1,
+   "views_dia": 2.9,
    "engaj": 3.4,
    "hora_brt": "16",
-   "dias": 9.3
+   "dias": 10.2
   },
   {
    "id": "HO6dXcMFlQ0",
@@ -1057,7 +1063,7 @@
    "views_dia": 1.0,
    "engaj": 10.0,
    "hora_brt": "10",
-   "dias": 9.6
+   "dias": 10.4
   },
   {
    "id": "v4g4AfY-jwY",
@@ -1067,10 +1073,10 @@
    "views": 58,
    "likes": 0,
    "coments": 1,
-   "views_dia": 6.3,
+   "views_dia": 5.8,
    "engaj": 1.7,
    "hora_brt": "21",
-   "dias": 9.1
+   "dias": 10.0
   },
   {
    "id": "pV9ttBSO368",
@@ -1083,7 +1089,7 @@
    "views_dia": 0.2,
    "engaj": 50.0,
    "hora_brt": "16",
-   "dias": 8.3
+   "dias": 9.2
   },
   {
    "id": "M6TkmI7klqU",
@@ -1096,7 +1102,7 @@
    "views_dia": 1.0,
    "engaj": 11.1,
    "hora_brt": "10",
-   "dias": 8.6
+   "dias": 9.4
   },
   {
    "id": "ova4qPa64KM",
@@ -1106,23 +1112,23 @@
    "views": 23,
    "likes": 0,
    "coments": 1,
-   "views_dia": 2.8,
+   "views_dia": 2.6,
    "engaj": 4.3,
    "hora_brt": "21",
-   "dias": 8.1
+   "dias": 9.0
   },
   {
    "id": "R80O3TvX6gw",
    "titulo": "FIX GRAPHICS DOWNGRADE in GTA 6 ⚠️",
    "tipo": "short",
    "dur": 47,
-   "views": 117,
+   "views": 119,
    "likes": 3,
    "coments": 1,
-   "views_dia": 15.5,
+   "views_dia": 14.2,
    "engaj": 3.4,
    "hora_brt": "10",
-   "dias": 7.6
+   "dias": 8.4
   },
   {
    "id": "d-QorfujrxE",
@@ -1132,10 +1138,10 @@
    "views": 37,
    "likes": 0,
    "coments": 1,
-   "views_dia": 5.6,
+   "views_dia": 5.0,
    "engaj": 2.7,
    "hora_brt": "09",
-   "dias": 6.6
+   "dias": 7.4
   },
   {
    "id": "REo3ZB_dNZw",
@@ -1145,10 +1151,10 @@
    "views": 27,
    "likes": 0,
    "coments": 1,
-   "views_dia": 4.8,
+   "views_dia": 4.2,
    "engaj": 3.7,
    "hora_brt": "10",
-   "dias": 5.6
+   "dias": 6.4
   }
  ]
 }

@@ -1,48 +1,48 @@
 # Relatório do canal — 2026-12-11
 
 - Inscritos: **11** (desde 2026-12-07: +0)
-- Visualizações totais: **6872** (desde 2026-12-07: +80)
+- Visualizações totais: **6880** (desde 2026-12-07: +88)
 - Vídeos públicos: 67 (57 Shorts, 10 longos)
-- Média de views/dia: Shorts **6.6** · longos **0.3**
-- Engajamento médio (curtidas+comentários / views): Shorts 22.5% · longos 62.6%
+- Média de views/dia: Shorts **6.3** · longos **0.2**
+- Engajamento médio (curtidas+comentários / views): Shorts 23.1% · longos 62.6%
 
-- Teste de formato nos Shorts: rápidos (<45 s) **2.3** views/dia · completos (≥45 s) **7.4** views/dia
+- Teste de formato nos Shorts: rápidos (<45 s) **2.2** views/dia · completos (≥45 s) **7.0** views/dia
 
-- Teste de título nos Shorts (dica do Rayel): começo em CAIXA ALTA **5.7** views/dia (20 vídeos) · padrão **7.2** views/dia
-- Teste do aviso aos inscritos nos longos (dica do Lucas Roudi): COM aviso **0.5** views/dia (3) · SEM aviso **0.2** views/dia (1)
+- Teste de título nos Shorts (dica do Rayel): começo em CAIXA ALTA **5.4** views/dia (20 vídeos) · padrão **6.9** views/dia
+- Teste do aviso aos inscritos nos longos (dica do Lucas Roudi): COM aviso **0.4** views/dia (3) · SEM aviso **0.2** views/dia (1)
 
-- Resgates (título trocado nos flops, dica do Alan): GTA 6: STOP WASTING AMMO, Keep Every Gun… 0.8→0.2 views/dia; GTA 6: UNLOCK EVERY SAFE CODE (No Reset … 0.9→0.4 views/dia; GTA 6 UNLOCK Hidden Car Tricks (No Mods … 0.8→0.2 views/dia; GTA 6: Unlock Hidden Money Glitches Befo… 0.0→0.0 views/dia; GTA 6 DRIFTING Is BROKEN? (Why It Feels … 0.6→0.3 views/dia
+- Resgates (título trocado nos flops, dica do Alan): GTA 6: STOP WASTING AMMO, Keep Every Gun… 0.8→0.2 views/dia; GTA 6: UNLOCK EVERY SAFE CODE (No Reset … 0.9→0.4 views/dia; GTA 6 UNLOCK Hidden Car Tricks (No Mods … 0.8→0.2 views/dia; GTA 6: Unlock Hidden Money Glitches Befo… 0.0→0.0 views/dia; GTA 6 DRIFTING Is BROKEN? (Why It Feels … 0.6→0.2 views/dia
 
 ## Melhores vídeos (views por dia)
 | # | Tipo | Título | Views | Views/dia | Engaj. |
 |---|---|---|---|---|---|
-| 1 | short | 6 Wanted Stars Are Back in GTA 6 (And Cops Are Smarter) 🚨 | 1400 | 62.3 | 2.6% |
-| 2 | short | Do This FIRST in GTA 6 (Before It's Too Late) ⚠️ | 1153 | 53.5 | 2.0% |
-| 3 | short | GTA 6 Made $1.6 BILLION Before Launch 🤯 | 760 | 35.7 | 4.6% |
-| 4 | short | GTA 6 Is Finally Out — Know This Before You Play 🎮 | 773 | 35.7 | 3.5% |
-| 5 | short | FREE MONEY Is Hiding in GTA 6 Car Trunks 💰 | 514 | 26.2 | 0.4% |
-| 6 | short | STEAL ANY KEYLESS CAR in GTA 6 (Key Cloner Guide) 🚨 | 321 | 23.8 | 0.6% |
-| 7 | short | How to Permanently Register Any Car in GTA 6 (Step-by-Step) 🚗 | 220 | 17.8 | 0.5% |
-| 8 | short | FIX GRAPHICS DOWNGRADE in GTA 6 ⚠️ | 117 | 15.5 | 3.4% |
-| 9 | short | How to Open Bank Vaults SILENTLY in GTA 6 💰🚨 | 101 | 8.9 | 1.0% |
-| 10 | short | TOP 5 FASTEST Ways to Make Money in GTA 6 (Ranked) 💰 | 126 | 8.9 | 2.4% |
+| 1 | short | 6 Wanted Stars Are Back in GTA 6 (And Cops Are Smarter) 🚨 | 1400 | 60.1 | 2.6% |
+| 2 | short | Do This FIRST in GTA 6 (Before It's Too Late) ⚠️ | 1153 | 51.5 | 2.0% |
+| 3 | short | GTA 6 Made $1.6 BILLION Before Launch 🤯 | 760 | 34.4 | 4.6% |
+| 4 | short | GTA 6 Is Finally Out — Know This Before You Play 🎮 | 773 | 34.4 | 3.5% |
+| 5 | short | FREE MONEY Is Hiding in GTA 6 Car Trunks 💰 | 514 | 25.1 | 0.4% |
+| 6 | short | STEAL ANY KEYLESS CAR in GTA 6 (Key Cloner Guide) 🚨 | 321 | 22.4 | 0.6% |
+| 7 | short | How to Permanently Register Any Car in GTA 6 (Step-by-Step) 🚗 | 220 | 16.7 | 0.5% |
+| 8 | short | FIX GRAPHICS DOWNGRADE in GTA 6 ⚠️ | 119 | 14.2 | 3.4% |
+| 9 | short | How to Open Bank Vaults SILENTLY in GTA 6 💰🚨 | 102 | 8.4 | 1.0% |
+| 10 | short | TOP 5 FASTEST Ways to Make Money in GTA 6 (Ranked) 💰 | 126 | 8.4 | 2.4% |
 
 ## Piores (evite repetir o ângulo/estilo)
 - GTA 6 BROKE ME: 3 Things You Must Know Before Playing 🎮 — 0.0 views/dia
 - GTA 6 UNLOCK Hidden Secrets Before Anyone Else 🚀 — 0.0 views/dia
 - GTA 6 HIDDEN FEATURE Most Players Missed On Day 1 🤫 — 0.0 views/dia
 - STOP! GTA 6 Cops Track You Like This 👮 — 0.0 views/dia
-- GTA 6: Unlock Hidden $500k Car Trunk Loot – No Cheats Needed 💰 — 0.0 views/dia
+- UNVEILED GTA 6: Hidden Story Secrets & Real Gameplay Preview 🚀 — 0.0 views/dia
 
 ## Horário de publicação (BRT) × views/dia
-- 11h: 17.9 views/dia (3 vídeos)
-- 18h: 13.4 views/dia (3 vídeos)
-- 13h: 10.9 views/dia (9 vídeos)
-- 09h: 10.3 views/dia (7 vídeos)
-- 10h: 4.5 views/dia (5 vídeos)
-- 16h: 3.4 views/dia (14 vídeos)
-- 21h: 3.2 views/dia (12 vídeos)
-- 14h: 2.5 views/dia (2 vídeos)
+- 11h: 17.2 views/dia (3 vídeos)
+- 18h: 13.0 views/dia (3 vídeos)
+- 13h: 10.4 views/dia (9 vídeos)
+- 09h: 9.8 views/dia (7 vídeos)
+- 10h: 4.1 views/dia (5 vídeos)
+- 16h: 3.2 views/dia (14 vídeos)
+- 21h: 3.0 views/dia (12 vídeos)
+- 14h: 2.4 views/dia (2 vídeos)
 
 ## Como usar (robô)
 - Antes de escolher o tema: repita o ASSUNTO/formato dos 3 melhores (com ângulo novo) e evite o que está entre os piores.

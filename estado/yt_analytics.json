@@ -445,6 +445,21 @@
    "insightTrafficSourceType": "EXT_URL",
    "views": 33,
    "estimatedMinutesWatched": 44
+  },
+  {
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 2123,
+   "estimatedMinutesWatched": 595
+  },
+  {
+   "insightTrafficSourceType": "EXT_URL",
+   "views": 37,
+   "estimatedMinutesWatched": 47
+  },
+  {
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 7,
+   "estimatedMinutesWatched": 1
   }
  ],
  "tipos": [
@@ -675,6 +690,18 @@
    "views": 6810,
    "averageViewPercentage": 57.02,
    "averageViewDuration": 34
+  },
+  {
+   "creatorContentType": "shorts",
+   "views": 6822,
+   "averageViewPercentage": 57.02,
+   "averageViewDuration": 34
+  },
+  {
+   "creatorContentType": "videoOnDemand",
+   "views": 51,
+   "averageViewPercentage": 16.43,
+   "averageViewDuration": 117
   }
  ],
  "dias": [
@@ -958,6 +985,12 @@
    "day": "2026-12-08",
    "views": 22,
    "averageViewPercentage": 47.33,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-09",
+   "views": 13,
+   "averageViewPercentage": 23.91,
    "subscribersGained": 0
   }
  ],
@@ -2731,6 +2764,48 @@
    "views": 10,
    "averageViewDuration": 29,
    "averageViewPercentage": 44.2,
+   "subscribersGained": 0
+  },
+  {
+   "video": "2Po_vJBzf88",
+   "views": 321,
+   "averageViewDuration": 31,
+   "averageViewPercentage": 63.24000000000001,
+   "subscribersGained": 0
+  },
+  {
+   "video": "R80O3TvX6gw",
+   "views": 114,
+   "averageViewDuration": 30,
+   "averageViewPercentage": 64.63,
+   "subscribersGained": 0
+  },
+  {
+   "video": "xNhkjNYSKL0",
+   "views": 87,
+   "averageViewDuration": 47,
+   "averageViewPercentage": 64.88,
+   "subscribersGained": 0
+  },
+  {
+   "video": "CxgY_7dX86Q",
+   "views": 27,
+   "averageViewDuration": 32,
+   "averageViewPercentage": 63.07000000000001,
+   "subscribersGained": 0
+  },
+  {
+   "video": "eckKOgpnLrg",
+   "views": 19,
+   "averageViewDuration": 135,
+   "averageViewPercentage": 14.52,
+   "subscribersGained": 0
+  },
+  {
+   "video": "yLr3-Puka6s",
+   "views": 2,
+   "averageViewDuration": 33,
+   "averageViewPercentage": 64.04,
    "subscribersGained": 0
   }
  ]
