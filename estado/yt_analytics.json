@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11",
+ "gerado": "2026-12-12",
  "fontes": [
   {
    "insightTrafficSourceType": "SHORTS",
@@ -460,6 +460,16 @@
    "insightTrafficSourceType": "SUBSCRIBER",
    "views": 7,
    "estimatedMinutesWatched": 1
+  },
+  {
+   "insightTrafficSourceType": "SHORTS",
+   "views": 4560,
+   "estimatedMinutesWatched": 1530
+  },
+  {
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 2121,
+   "estimatedMinutesWatched": 593
   }
  ],
  "tipos": [
