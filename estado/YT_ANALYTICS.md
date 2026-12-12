@@ -4,15 +4,16 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 
 ## De onde vêm as views
 - SHORTS: 4560 views
-- YT_SEARCH: 2121 views
+- YT_SEARCH: 2125 views
 - YT_OTHER_PAGE: 100 views
 - YT_CHANNEL: 43 views
 - EXT_URL: 37 views
 - SUBSCRIBER: 7 views
 - NO_LINK_OTHER: 5 views
+- PLAYLIST: 3 views
 
 ## Por tipo
-- shorts: 6822 views, retenção 57%, 34s em média
+- shorts: 6829 views, retenção 57%, 34s em média
 - videoOnDemand: 51 views, retenção 16%, 117s em média
 
 ## Países
@@ -26,7 +27,6 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 - FI: 100
 
 ## Por dia
-- 2026-11-30: 71 views, retenção 34%, +0 inscritos
 - 2026-12-01: 67 views, retenção 93%, +0 inscritos
 - 2026-12-02: 47 views, retenção 46%, +0 inscritos
 - 2026-12-03: 76 views, retenção 53%, +0 inscritos
@@ -36,6 +36,7 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 - 2026-12-07: 25 views, retenção 20%, +0 inscritos
 - 2026-12-08: 22 views, retenção 47%, +0 inscritos
 - 2026-12-09: 13 views, retenção 24%, +0 inscritos
+- 2026-12-10: 7 views, retenção 69%, +0 inscritos
 
 ## Vídeos (mais vistos primeiro)
 | publicado | views | retenção | assistido | +insc | título |
@@ -48,9 +49,9 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 | 2026-11-27 | 321 | 63% | 31s | 0 | STEAL ANY KEYLESS CAR in GTA 6 (Key Cloner Guide) 🚨 |
 | 2026-11-28 | 220 | 64% | 31s | 0 | How to Permanently Register Any Car in GTA 6 (Step-by-Step)  |
 | 2026-11-19 | 177 | 53% | 21s | 0 | The San Andreas Gym Is BACK in GTA 6 💪 |
-| 2026-11-18 | 151 | 44% | 17s | 0 | "A Professional Adapts" — Lucia Proves Herself in GTA 6 🔥 |
+| 2026-11-18 | 152 | 43% | 16s | 0 | "A Professional Adapts" — Lucia Proves Herself in GTA 6 🔥 |
 | 2026-11-27 | 126 | 54% | 27s | 0 | TOP 5 FASTEST Ways to Make Money in GTA 6 (Ranked) 💰 |
-| 2026-12-03 | 114 | 65% | 30s | 0 | FIX GRAPHICS DOWNGRADE in GTA 6 ⚠️ |
+| 2026-12-03 | 117 | 67% | 31s | 0 | FIX GRAPHICS DOWNGRADE in GTA 6 ⚠️ |
 | 2026-11-18 | 112 | 158% | 110s | 0 | GTA 6 Just Tied the Highest Metacritic Score Ever 😳 |
 | 2026-11-27 | 103 | 76% | 35s | 0 | How To Lower Your Criminal Profile in GTA 6 ⚠️ |
 | 2026-11-29 | 101 | 39% | 18s | 0 | How to Open Bank Vaults SILENTLY in GTA 6 💰🚨 |
@@ -58,7 +59,7 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 | 2026-11-25 | 84 | 30% | 23s | 0 | TOP 5 CHEATS to Unlock First in GTA 6 (Ranked) 🔥 |
 | 2026-11-23 | 78 | 46% | 31s | 0 | NEVER BLOW UP a Safe in GTA 6 — Do This Instead 💰 |
 | 2026-11-23 | 76 | 32% | 23s | 0 | DEAD EYE AIMING Is in GTA 6 — Aim for the Hands 🎯 |
-| 2026-12-02 | 56 | 73% | 33s | 0 | SECRET SCUBA GEAR Location in GTA 6 🤿 |
+| 2026-12-02 | 58 | 69% | 31s | 0 | SECRET SCUBA GEAR Location in GTA 6 🤿 |
 | 2026-11-30 | 47 | 87% | 43s | 0 | GET THE SNAP GUN Early in GTA 6 🔫 |
 | 2026-11-18 | 38 | 64% | 23s | 0 | GTA 6's Darkest Hint Yet 😶 "These Are Your Glory Days" |
 | 2026-12-04 | 37 | 22% | 16s | 0 | GTA 6's FIRST PATCH Just Dropped - Autosave Fixed 🚨 |
@@ -66,8 +67,8 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 | 2026-11-28 | 28 | 42% | 21s | 0 | TOP 5 Military Vehicles You Can Steal in GTA 6 (Ranked) ✈️ |
 | 2026-11-28 | 27 | 63% | 32s | 0 | 5 THINGS You Can MISS FOREVER in GTA 6 (Ranked) ⚠️ |
 | 2026-12-05 | 27 | 35% | 25s | 0 | STEAL THESE CARS First in GTA 6 for Fast Cash 🚗 |
+| 2026-12-03 | 23 | 41% | 20s | 0 | How to Get Jason's Car Back in GTA 6 🔑 |
 | 2026-11-30 | 22 | 43% | 17s | 0 | TOP 5 HIDDEN WEAPONS in GTA 6 Ranked 🎯🔥 |
-| 2026-12-03 | 22 | 41% | 20s | 0 | How to Get Jason's Car Back in GTA 6 🔑 |
 | 2026-11-21 | 21 | 483% | 342s | 0 | This GTA 6 Bank Job Paid $140,000 in 10 Minutes 🤯 |
 | 2026-11-24 | 19 | 15% | 135s | 0 | GTA 6 Cheats: All 18 Working Codes & How To Unlock Them (PS5 |
 | 2026-11-26 | 18 | 52% | 25s | 0 | TOP 4 SECRET Easter Eggs Hidden in GTA 6 (Ranked) 🔥 |
