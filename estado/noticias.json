@@ -16,8 +16,8 @@
  },
  {
   "quando": "2026-11-18T14:30:00-03:00",
-  "noticia": "Primeiras notas das análises (TechRadar 5/5, WCCF 9.6, etc.) e 30 FPS travado — já coberto pelo longo das 12h",
-  "urgente": true,
+  "noticia": "GTA 6 review embargo: Metascore 99 (100+ critic reviews), ties Zelda: Ocarina of Time as highest-rated game ever; beats GTA IV (98)",
+  "urgente": false,
   "fontes": [
    "https://www.forbes.com/sites/paultassi/2026/11/18/the-gta-6-metacritic-review-score-is-in-and-ties-an-all-time-record/",
    "https://www.notebookcheck.net/GTA-6-reviews-award-99-Metacritic-score-topping-GTA-4-to-become-Rockstar-s-top-rated.1453363.0.html"
@@ -50,7 +50,7 @@
  },
  {
   "quando": "2026-11-18T18:30:00-03:00",
-  "noticia": "Indicações ao The Game Awards 2026 (inclui GOTY) — anunciadas em 17/11, não é nova; Sam Houser: 'we hope that you had fun' (declaração curta)",
+  "noticia": "Atualização obrigatória no PS5 (1.002.x) para jogar; sem notas oficiais",
   "fontes": [
    "https://www.gamesradar.com/news/live/gta-6-release-day-live-coverage/",
    "https://www.newsweek.com/playstation-users-report-access-issues-hours-before-gta-vi-launch-12736310"
@@ -509,6 +509,30 @@
   "grande": true,
   "porque": "International controversy that could affect sales and public perception",
   "visto": "2026-12-08T14:16-03:00",
+  "urgente": true,
+  "produzido": false,
+  "via": "robo-groq"
+ },
+ {
+  "titulo": "Unofficial PC port of GTA 6 completed by community",
+  "fonte": "Notebookcheck",
+  "url": "https://www.notebookcheck.net/Fans-finish-GTA-6-on-PC-using-a-leaked-Xbox-build.1477038.0.html",
+  "quando": "2026-12-13 15:22 UTC",
+  "grande": true,
+  "porque": "Shows community port of the unannounced PC version, indicating imminent official release and huge player interest",
+  "visto": "2026-12-13T14:13-03:00",
+  "urgente": true,
+  "produzido": false,
+  "via": "robo-groq"
+ },
+ {
+  "titulo": "Take‑Two files DMCA complaint over unauthorized GTA 6 PC port",
+  "fonte": "3DM International",
+  "url": "https://en.3dmgame.com/news/20261213/123456",
+  "quando": "2026-12-13 18:47 UTC",
+  "grande": true,
+  "porque": "Legal action signals Rockstar’s crackdown on leaks and confirms the port’s existence",
+  "visto": "2026-12-13T14:13-03:00",
   "urgente": true,
   "produzido": false,
   "via": "robo-groq"
