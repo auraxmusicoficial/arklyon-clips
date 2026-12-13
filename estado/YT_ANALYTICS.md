@@ -3,17 +3,17 @@
 Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo de 45% o YouTube para de mostrar). Longo bom: 35%+.
 
 ## De onde vêm as views
-- SHORTS: 4560 views
-- YT_SEARCH: 2125 views
+- SHORTS: 4561 views
+- YT_SEARCH: 2134 views
 - YT_OTHER_PAGE: 100 views
+- EXT_URL: 47 views
 - YT_CHANNEL: 43 views
-- EXT_URL: 37 views
 - SUBSCRIBER: 7 views
 - NO_LINK_OTHER: 5 views
 - PLAYLIST: 3 views
 
 ## Por tipo
-- shorts: 6829 views, retenção 57%, 34s em média
+- shorts: 6849 views, retenção 57%, 34s em média
 - videoOnDemand: 51 views, retenção 16%, 117s em média
 
 ## Países
@@ -27,7 +27,6 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 - FI: 100
 
 ## Por dia
-- 2026-12-01: 67 views, retenção 93%, +0 inscritos
 - 2026-12-02: 47 views, retenção 46%, +0 inscritos
 - 2026-12-03: 76 views, retenção 53%, +0 inscritos
 - 2026-12-04: 89 views, retenção 53%, +0 inscritos
@@ -37,6 +36,7 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 - 2026-12-08: 22 views, retenção 47%, +0 inscritos
 - 2026-12-09: 13 views, retenção 24%, +0 inscritos
 - 2026-12-10: 7 views, retenção 69%, +0 inscritos
+- 2026-12-11: 20 views, retenção 55%, +0 inscritos
 
 ## Vídeos (mais vistos primeiro)
 | publicado | views | retenção | assistido | +insc | título |
@@ -45,21 +45,21 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 | 2026-11-19 | 1153 | 65% | 42s | 0 | Do This FIRST in GTA 6 (Before It's Too Late) ⚠️ |
 | 2026-11-19 | 773 | 54% | 34s | 1 | GTA 6 Is Finally Out — Know This Before You Play 🎮 |
 | 2026-11-19 | 760 | 38% | 25s | 1 | GTA 6 Made $1.6 BILLION Before Launch 🤯 |
-| 2026-11-21 | 514 | 46% | 32s | 0 | FREE MONEY Is Hiding in GTA 6 Car Trunks 💰 |
+| 2026-11-21 | 515 | 46% | 32s | 0 | FREE MONEY Is Hiding in GTA 6 Car Trunks 💰 |
 | 2026-11-27 | 321 | 63% | 31s | 0 | STEAL ANY KEYLESS CAR in GTA 6 (Key Cloner Guide) 🚨 |
 | 2026-11-28 | 220 | 64% | 31s | 0 | How to Permanently Register Any Car in GTA 6 (Step-by-Step)  |
 | 2026-11-19 | 177 | 53% | 21s | 0 | The San Andreas Gym Is BACK in GTA 6 💪 |
 | 2026-11-18 | 152 | 43% | 16s | 0 | "A Professional Adapts" — Lucia Proves Herself in GTA 6 🔥 |
 | 2026-11-27 | 126 | 54% | 27s | 0 | TOP 5 FASTEST Ways to Make Money in GTA 6 (Ranked) 💰 |
-| 2026-12-03 | 117 | 67% | 31s | 0 | FIX GRAPHICS DOWNGRADE in GTA 6 ⚠️ |
+| 2026-12-03 | 120 | 68% | 32s | 0 | FIX GRAPHICS DOWNGRADE in GTA 6 ⚠️ |
 | 2026-11-18 | 112 | 158% | 110s | 0 | GTA 6 Just Tied the Highest Metacritic Score Ever 😳 |
 | 2026-11-27 | 103 | 76% | 35s | 0 | How To Lower Your Criminal Profile in GTA 6 ⚠️ |
-| 2026-11-29 | 101 | 39% | 18s | 0 | How to Open Bank Vaults SILENTLY in GTA 6 💰🚨 |
+| 2026-11-29 | 102 | 40% | 19s | 0 | How to Open Bank Vaults SILENTLY in GTA 6 💰🚨 |
 | 2026-11-21 | 87 | 65% | 47s | 0 | CUT THE ALARM First When You Rob a Store in GTA 6 🚨 |
 | 2026-11-25 | 84 | 30% | 23s | 0 | TOP 5 CHEATS to Unlock First in GTA 6 (Ranked) 🔥 |
 | 2026-11-23 | 78 | 46% | 31s | 0 | NEVER BLOW UP a Safe in GTA 6 — Do This Instead 💰 |
 | 2026-11-23 | 76 | 32% | 23s | 0 | DEAD EYE AIMING Is in GTA 6 — Aim for the Hands 🎯 |
-| 2026-12-02 | 58 | 69% | 31s | 0 | SECRET SCUBA GEAR Location in GTA 6 🤿 |
+| 2026-12-02 | 60 | 70% | 32s | 0 | SECRET SCUBA GEAR Location in GTA 6 🤿 |
 | 2026-11-30 | 47 | 87% | 43s | 0 | GET THE SNAP GUN Early in GTA 6 🔫 |
 | 2026-11-18 | 38 | 64% | 23s | 0 | GTA 6's Darkest Hint Yet 😶 "These Are Your Glory Days" |
 | 2026-12-04 | 37 | 22% | 16s | 0 | GTA 6's FIRST PATCH Just Dropped - Autosave Fixed 🚨 |
@@ -75,6 +75,7 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 | 2026-11-26 | 16 | 44% | 22s | 0 | GTA 6 Is Watching What You Eat (Your Body Changes) 🍔 |
 | 2026-11-22 | 13 | 45% | 33s | 0 | STEAL ATMs in GTA 6? 168 of Them Can Be Towed 😳 |
 | 2026-11-18 | 13 | 5% | 27s | 1 | GTA 6 Reviews Are In: A Masterpiece With One Big Catch |
+| 2026-11-20 | 13 | 42% | 32s | 0 | GTA 6: Unlock Hidden $500k Car Trunk Loot – No Cheats Needed |
 | 2026-12-01 | 10 | 44% | 29s | 0 | SPLIT UP Jason and Lucia to Lose the Cops in GTA 6 😳 |
 | 2026-12-02 | 9 | 33% | 24s | 0 | This GTA 6 Camera Can't Be Destroyed (Check First) ⚠️ |
 | 2026-11-25 | 8 | 82% | 41s | 0 | FIGHT SATAN in GTA 6 for a Secret Shotgun 😈 |
@@ -100,4 +101,3 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 | 2026-11-24 | 1 | 0% | 0s | 0 | GTA 6: Why Leaving Lucia Changes Everything 😳 |
 | 2026-11-20 | 1 | 95% | 37s | 0 | GTA 6 UNLOCK Hidden Secrets Before Anyone Else 🚀 |
 | 2026-11-24 | 1 | 0% | 0s | 0 | DON’T MISS GTA 6 Save Trick Before Using Cheats ⚠️ |
-| 2026-11-19 | 0 | 0% | 0s | 0 | GTA 6 BROKE ME: 3 Things You Must Know Before Playing 🎮 |
