@@ -1,4 +1,4 @@
-# YouTube Analytics (últimos 28 dias, dados até ~2 dias atrás) — gerado 2026-12-13
+# YouTube Analytics (últimos 28 dias, dados até ~2 dias atrás) — gerado 2026-12-14
 
 Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo de 45% o YouTube para de mostrar). Longo bom: 35%+.
 
@@ -7,13 +7,13 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 - YT_SEARCH: 2134 views
 - YT_OTHER_PAGE: 100 views
 - EXT_URL: 47 views
-- YT_CHANNEL: 43 views
+- YT_CHANNEL: 37 views
 - SUBSCRIBER: 7 views
 - NO_LINK_OTHER: 5 views
 - PLAYLIST: 3 views
 
 ## Por tipo
-- shorts: 6849 views, retenção 57%, 34s em média
+- shorts: 6843 views, retenção 57%, 34s em média
 - videoOnDemand: 51 views, retenção 16%, 117s em média
 
 ## Países
@@ -85,19 +85,19 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 | 2026-11-17 | 5 | 7% | 22s | 0 | GTA 6 Extended Look: Everything It Reveals About the Story |
 | 2026-11-21 | 4 | 25% | 235s | 0 | How To Make Money FAST in GTA 6 (Complete Beginner's Guide) |
 | 2026-11-23 | 3 | 54% | 43s | 0 | STOP DOING THIS in GTA 6 (You're Wasting Time) 🛑 |
-| 2026-11-15 | 3 | 13% | 7s | 0 | React New GTA 6  #gta #gta6 #reaction |
-| 2026-11-15 | 3 | 18% | 9s | 0 | Jason & Lucia: Romance Is YOUR Choice in GTA 6 ❤️ #GTA6 #Jas |
 | 2026-11-17 | 3 | 28% | 10s | 0 | STOP Clicking! GTA 6 Ending Secret Revealed 🤫 |
 | 2026-11-22 | 3 | 0% | 0s | 0 | UNLOCK SECRET COPS IN GTA 6 – How to Hide Your Star Rating 🚨 |
 | 2026-11-16 | 2 | 17% | 8s | 0 | Stealing Cars in GTA 6 Changed Everything 🚗 |
-| 2026-11-15 | 2 | 44% | 20s | 0 | STOP: GTA 6's 'Crazy' Mode Is Actually a Trap 🚫 |
 | 2026-11-28 | 2 | 126% | 79s | 0 | GTA 6: STOP WASTING AMMO, Keep Every Gun 🚀 |
-| 2026-11-15 | 2 | 11% | 4s | 0 | SHOCKING: GTA 6 Physics Break Reality 🤯 |
 | 2026-11-26 | 2 | 0% | 0s | 0 | How To Make Money Fast In GTA 6 (8 Best Methods Ranked) |
 | 2026-12-02 | 2 | 101% | 51s | 0 | GTA 6 DRIFTING Is BROKEN? (Why It Feels Different) 🚗 |
 | 2026-11-22 | 2 | 84% | 760s | 0 | GTA 6 Wanted System Explained: How To Escape Cops EVERY Time |
 | 2026-11-29 | 2 | 32% | 15s | 0 | GTA 6 UNLOCK Hidden Car Tricks (No Mods Needed) 🚀 |
 | 2026-11-25 | 2 | 64% | 33s | 0 | GTA 6: LOCATE THE HIDDEN VICE CITY PORTAL – Step‑by‑Step Gui |
+| 2026-11-15 | 1 | 15% | 8s | 0 | React New GTA 6  #gta #gta6 #reaction |
+| 2026-11-15 | 1 | 46% | 21s | 0 | STOP: GTA 6's 'Crazy' Mode Is Actually a Trap 🚫 |
 | 2026-11-24 | 1 | 0% | 0s | 0 | GTA 6: Why Leaving Lucia Changes Everything 😳 |
+| 2026-11-15 | 1 | 26% | 14s | 0 | Jason & Lucia: Romance Is YOUR Choice in GTA 6 ❤️ #GTA6 #Jas |
 | 2026-11-20 | 1 | 95% | 37s | 0 | GTA 6 UNLOCK Hidden Secrets Before Anyone Else 🚀 |
+| 2026-11-15 | 1 | 11% | 4s | 0 | SHOCKING: GTA 6 Physics Break Reality 🤯 |
 | 2026-11-24 | 1 | 0% | 0s | 0 | DON’T MISS GTA 6 Save Trick Before Using Cheats ⚠️ |

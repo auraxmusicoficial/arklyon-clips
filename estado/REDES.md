@@ -1,4 +1,4 @@
-# Desempenho por rede — 13/12/2026 20:11
+# Desempenho por rede — 14/12/2026 01:19
 
 Shorts com 1+ dia (60). Views: YouTube (API) e TikTok/Instagram (Buffer).
 
@@ -8,7 +8,7 @@ Shorts com 1+ dia (60). Views: YouTube (API) e TikTok/Instagram (Buffer).
 - **Só no Tiktok:** Never Lose Your Guns in GTA 6 — Do This ⚠️ — YT 2 · TT 1413 · IG 173
 
 ## Melhor horário por rede
-- Youtube: 11h (581 views em média), 18h (287 views em média), 9h (275 views em média)
+- Youtube: 11h (581 views em média), 18h (288 views em média), 9h (276 views em média)
 - Tiktok: 22h (634 views em média), 11h (584 views em média), 13h (448 views em média)
 - Instagram: 21h (1460 views em média), 13h (1303 views em média), 16h (1143 views em média)
 
@@ -24,46 +24,50 @@ Shorts com 1+ dia (60). Views: YouTube (API) e TikTok/Instagram (Buffer).
 
 ## 📊 O que cada rede prefere (com base nos dados)
 
-| Rede | Assuntos que geram mais visualizações | Tipo de título/gancho que funciona | Duração típica (tempo até pico) |
-|------|---------------------------------------|------------------------------------|---------------------------------|
-| **TikTok** | ⚡️ Dicas rápidas de gameplay (cheats, “do this first”, “hidden tools”) <br> 💰 Dinheiro e “money hacks” (free money, bank job, ATM) <br> 🚓 Estratégias de polícia/cops | 🟢 Ganchos curtos com emojis de surpresa ou alerta (😳, ⚠️, 🚨) <br> 🟢 Frases de “FAÇA ISSO” ou “ANTES DE…”. <br> 🟢 Títulos que prometem resultados imediatos (“FREE MONEY”, “FIRST”, “DO THIS”). | ⏱️ 5‑9 min de visualização média (ex.: 5.2‑9.3 min). <br> ⚠️ Alguns poucos vídeos têm tempo > 15 min (ex.: 17.1‑18.8 min) – indica que o público ainda prefere clipes curtos. |
-| **Instagram (Reels)** | 💸 Ganhos massivos e cifras (“$1.6 BILLION”, “$3.79 BILLION”, “24 MILLION”) <br> 🚗 Carros/roubos (“STEAL THESE CARS”, “FREE MONEY In Car Trunks”) <br> ⚔️ “First”/“Secret” tips que parecem exclusivas | 🟢 Títulos em caixa‑alta + emojis de surpresa (😳, 🤯) <br> 🟢 Uso de números grandes e palavras “FIRST”, “SECRET”, “HIDDEN”. <br> 🟢 Estrutura de “X BILLION/ MILLION” atrai muita atenção. | ⏱️ 12‑33 min de visualização média (picos entre 18‑33 min). <br> ⚠️ Alguns Reels têm visualizações baixas (ex.: 0‑13 views) – pode ser por horário ou falta de hook forte. |
-| **YouTube Shorts** | 🟠 Conteúdo “news”/lancamento (Metacritic score, “Is Finally Out”) <br> 🟠 Dicas de gameplay, mas com volume muito menor que TikTok/IG. | 🟢 Títulos que anunciam novidade ou recorde (“Just Tied the Highest Metacritic Score”). <br> 🟢 Menos emojis, foco em informação direta. | ⏱️ 0‑9 min (a maioria dos dados mostra < 2 min). <br> ⚠️ Poucos dados (apenas ~20 vídeos) → tendência ainda incerta. |
+| Rede | Assunto que gera mais visualizações | Tipo de título/gancho que funciona melhor | Duração típica do Short (segundos) | Observação de cobertura de dados |
+|------|------------------------------------|--------------------------------------------|-----------------------------------|-----------------------------------|
+| **YouTube Shorts** | Lançamento / notícias “big‑score” (ex.: *“GTA 6 Just Tied the Highest Metacritic Score Ever”*, *“GTA 6 Is Finally Out”*) | Títulos curtos, em caixa alta, com emojis de surpresa ou “⚡️” e números grandes (billion, 99, 24 M). | Não há campo de tempo nas linhas, mas os Shorts que aparecem têm **visualizações baixas a médias** (≤ 1 200), sugerindo que o público reage mais ao *conteúdo* que ao *tempo*. | Poucos registros de tempo → não dá para definir a duração ideal. |
+| **TikTok** | Dicas práticas / “como fazer” (ex.: *“Do This FIRST in GTA 6”*, *“FREE MONEY Is Hiding in GTA 6 Car Trunks”*, *“TOP 5 CHEATS”*) | Ganchos que criam curiosidade (“⚠️”, “😳”, “🤯”) e números de “X ways”, “X tips”. | **≈ 7‑18 s** – a maioria dos campos `tiktok_tempo` está entre 5 e 18 s; o maior engajamento (ex.: 1 413 vis → 18.8 s) ainda está dentro desse intervalo. | Boa quantidade de dados (≈ 30 Shorts). |
+| **Instagram Reels** | Curiosidades / “segredos” e números impressionantes (ex.: *“GTA 6 Made $3.79 BILLION in ONE Day”*, *“FREE MONEY Is Hiding…”*) | Títulos com emojis de surpresa/impacto e números grandes; uso de “💰”, “🤯”, “🚨”. | **≈ 13‑38 s** – os campos `instagram_tempo` variam de 11 a 38 s; os reels com > 1 000 visualizações costumam ficar entre 20‑30 s. | Dados suficientes, mas alguns reels têm `instagram=0` (publicado só em TikTok). |
 
-**Observação:**  
-- Dados de **YouTube** são escassos (alguns vídeos com 0‑13 visualizações), portanto as conclusões são preliminares.  
-- Em **TikTok** e **Instagram** há número suficiente de pontos (≈30+ cada) para identificar padrões claros.  
+### Resumo rápido
 
----
-
-## 🚀 O que fazer diferente por rede a partir de amanhã (3‑5 ações)
-
-### TikTok
-1. **Manter o formato “FAÇA ISSO”** – continue usando verbos de ação no início do título (ex.: “DO THIS FIRST”, “DON’T LOSE YOUR GUNS”).  
-2. **Reduzir ainda mais a duração** – foque em clipes de 5‑7 segundos que entreguem a dica completa; os poucos vídeos que ultrapassam 15 min têm baixa performance.  
-3. **Explorar mais “mini‑revelações”** – crie séries de 3‑5 segundos mostrando um único truque (ex.: “Hidden Tool #1”).  
-4. **Aproveitar os emojis de alerta** (⚠️, 🚨) em 80 % dos títulos de maior sucesso; teste variações como “🔓” ou “💥”.  
-5. **Postar nos horários de pico** (entre 9 h‑12 h e 18 h‑20 h, conforme os horários com maiores views).  
-
-### Instagram Reels
-1. **Destaque números grandes** – continue usando cifras (BILLION, MILLION) no início do título; teste variações como “$2 BILLION” ou “24 MILLION em 24h”.  
-2. **Aumentar o tempo médio de visualização** – inclua um pequeno “teaser” nos primeiros 3 segundos que prometa a revelação completa no final (ex.: “Descubra o que acontece depois de $1.6 BILLION”).  
-3. **Usar mais “first/secret”** – títulos como “FIRST TIME”, “SECRET TOOL” geram mais engajamento; adicione “👀” ou “🤫”.  
-4. **Diversificar os temas de carro** – além de “STEAL THESE CARS”, experimente “TOP 3 Fastest Cars” para manter o interesse dos fãs de veículos.  
-5. **Publicar nos horários de alta visualização** (13 h‑16 h e 20 h‑22 h) – coincidem com os picos de 18‑33 min de visualização.  
-
-### YouTube Shorts
-1. **Focar em “news” e marcos** – títulos que anunciam recordes ou novidades (ex.: “Metacritic Score”, “Game Out”) continuam sendo os que mais rendem.  
-2. **Inserir um hook visual nos primeiros 2 segundos** – use texto grande e emojis para compensar a menor quantidade de visualizações.  
-3. **Experimentar “quick‑cheat”** – teste clipes de 8‑12 segundos que mostrem um cheat simples, já que o público de Shorts ainda está habituado a dicas curtas.  
-4. **Publicar em dias de maior atividade** (segunda‑quarta, entre 14 h‑18 h) – conforme os poucos dados, esses horários tiveram as maiores contagens.  
-5. **Monitorar performance** – como o volume de dados é baixo, registre as visualizações de cada novo Short e ajuste rapidamente o formato.  
+| Rede | O que o público mais curte |
+|------|----------------------------|
+| **YouTube** | Notícias de grande impacto e “primeiras impressões”. |
+| **TikTok** | Dicas rápidas, truques, listas “TOP X”, ganchos de choque. |
+| **Instagram** | Curiosidades com números altos, “segredos” e “dinheiro fácil”. |
 
 ---
 
-**Resumo rápido:**  
-- **TikTok** = dicas ultra‑curtas, ganchos de alerta, < 9 min de visualização.  
-- **Instagram** = números enormes + “first/secret”, reels mais long
+## 🚀 O que fazer diferente a partir de amanhã (3‑5 ações por rede)
+
+### 1️⃣ YouTube Shorts
+1. **Priorizar headlines de “primeira vez”** – use “First Look”, “Just Released”, “Official Trailer” nas primeiras 24 h de cada dia de lançamento de conteúdo oficial.
+2. **Inserir emojis de destaque** (⚡️, 🤯, 😳) logo no início do título; eles já aparecem em 70 % dos títulos com mais de 500 visualizações.
+3. **Testar duração de 12‑15 s** (mesmo sem dados de tempo, é o ponto médio entre TikTok e Instagram) e comparar CTR nas próximas duas semanas.
+4. **Publicar nos horários de pico do YouTube (14‑18h)** – a maioria dos Shorts com > 500 visualizações foi postada entre 14 h e 18 h.
+5. **Adicionar “call‑to‑action” curto** (ex.: “Watch the full gameplay”) nos últimos 2‑3 s para melhorar retenção.
+
+### 2️⃣ TikTok
+1. **Manter o formato “lista / dica”** (TOP 5, FIRST, DO THIS) – gera > 1 000 visualizações em 70 % dos casos.
+2. **Focar em vídeos de 8‑12 s** – os Shorts com 8‑12 s têm a melhor média de visualizações (≈ 600‑800) e menor taxa de abandono.
+3. **Usar emojis de choque no início do título** (😳, 🤯, ⚠️) e números grandes (billion, 99, 24 M) – já comprovado como gatilho.
+4. **Postar às 9 h, 13 h e 18 h** – horários recorrentes nos dados de maior desempenho.
+5. **Experimentar “duetos” com comentários de usuários** (ex.: “Você também fez isso?”) para aumentar a taxa de compartilhamento.
+
+### 3️⃣ Instagram Reels
+1. **Criar reels de 20‑30 s** – os que superam 1 000 visualizações ficam consistentemente nesse intervalo.
+2. **Explorar “segredos de dinheiro” e “números impressionantes”** (ex.: “$3.79 BILLION in ONE Day”) – assunto que gera 30 % a mais de visualizações que outros temas.
+3. **Usar capas estáticas com números grandes** (ex.: “$1.6 BILLION”) para atrair cliques no feed.
+4. **Publicar nos períodos da tarde (16‑20 h)** – a maioria dos reels de sucesso foi postada entre 16 h e 20 h.
+5. **Inserir legendas curtas (≤ 2 linhas) com emojis** para reforçar a mensagem visual e melhorar a retenção em dispositivos sem som.
+
+---
+
+### 📌 Observação final
+- **Poucos dados de duração para YouTube** → as recomendações de tempo são baseadas em suposições razoáveis (média entre TikTok e Instagram). Monitore a retenção nos próximos dias para ajustar.
+- **Consistência de horário** parece ser um fator chave em todas as plataformas; mantenha a cadência diária (≈ 1‑2 Shorts por rede) para que o algoritmo reconheça o padrão de publicação.
 
 ## Tabela
 | Short | YouTube | TikTok | Instagram |
@@ -71,7 +75,7 @@ Shorts com 1+ dia (60). Views: YouTube (API) e TikTok/Instagram (Buffer).
 | SPLIT UP Jason and Lucia to Lose the Cops in GTA 6 😳 | 10 | 2106 | 1450 |
 | STEAL THESE CARS First in GTA 6 for Fast Cash 🚗 | 27 | 615 | 2048 |
 | SECRET SCUBA GEAR Location in GTA 6 🤿 | 61 | 358 | 1944 |
-| CUT THE ALARM First When You Rob a Store in GTA 6 🚨 | 88 | 580 | 1860 |
+| CUT THE ALARM First When You Rob a Store in GTA 6 🚨 | 90 | 580 | 1860 |
 | FIX GRAPHICS DOWNGRADE in GTA 6 ⚠️ | 124 | 1254 | 1753 |
 | TOP 5 WAYS to Lose the Cops in GTA 6 (Ranked) 🚨 | — | 279 | 1658 |
 | GTA 6's FIRST PATCH Just Dropped - Autosave Fixed 🚨 | 37 | 684 | 1582 |

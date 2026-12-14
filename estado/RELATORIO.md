@@ -1,12 +1,12 @@
-# Relatório do canal — 2026-12-13
+# Relatório do canal — 2026-12-14
 
-- Inscritos: **11** (desde 2026-12-09: +0)
-- Visualizações totais: **6913** (desde 2026-12-09: +53)
+- Inscritos: **11** (desde 2026-12-10: +0)
+- Visualizações totais: **6918** (desde 2026-12-10: +46)
 - Vídeos públicos: 67 (57 Shorts, 10 longos)
-- Média de views/dia: Shorts **5.7** · longos **0.2**
+- Média de views/dia: Shorts **5.6** · longos **0.2**
 - Engajamento médio (curtidas+comentários / views): Shorts 22.7% · longos 62.6%
 
-- Teste de formato nos Shorts: rápidos (<45 s) **2.0** views/dia · completos (≥45 s) **6.3** views/dia
+- Teste de formato nos Shorts: rápidos (<45 s) **2.0** views/dia · completos (≥45 s) **6.2** views/dia
 
 - Teste de título nos Shorts (dica do Rayel): começo em CAIXA ALTA **4.7** views/dia (20 vídeos) · padrão **6.2** views/dia
 - Teste do aviso aos inscritos nos longos (dica do Lucas Roudi): COM aviso **0.4** views/dia (3) · SEM aviso **0.2** views/dia (1)
@@ -16,16 +16,16 @@
 ## Melhores vídeos (views por dia)
 | # | Tipo | Título | Views | Views/dia | Engaj. |
 |---|---|---|---|---|---|
-| 1 | short | 6 Wanted Stars Are Back in GTA 6 (And Cops Are Smarter) 🚨 | 1400 | 55.4 | 2.6% |
-| 2 | short | Do This FIRST in GTA 6 (Before It's Too Late) ⚠️ | 1153 | 47.3 | 2.0% |
-| 3 | short | GTA 6 Is Finally Out — Know This Before You Play 🎮 | 773 | 31.6 | 3.5% |
-| 4 | short | GTA 6 Made $1.6 BILLION Before Launch 🤯 | 760 | 31.5 | 4.6% |
-| 5 | short | FREE MONEY Is Hiding in GTA 6 Car Trunks 💰 | 521 | 23.2 | 0.4% |
-| 6 | short | STEAL ANY KEYLESS CAR in GTA 6 (Key Cloner Guide) 🚨 | 321 | 19.7 | 0.6% |
-| 7 | short | How to Permanently Register Any Car in GTA 6 (Step-by-Step) 🚗 | 220 | 14.5 | 0.5% |
-| 8 | short | FIX GRAPHICS DOWNGRADE in GTA 6 ⚠️ | 124 | 11.9 | 3.2% |
-| 9 | short | TOP 5 FASTEST Ways to Make Money in GTA 6 (Ranked) 💰 | 126 | 7.4 | 2.4% |
-| 10 | short | How to Open Bank Vaults SILENTLY in GTA 6 💰🚨 | 102 | 7.2 | 1.0% |
+| 1 | short | 6 Wanted Stars Are Back in GTA 6 (And Cops Are Smarter) 🚨 | 1400 | 54.9 | 2.6% |
+| 2 | short | Do This FIRST in GTA 6 (Before It's Too Late) ⚠️ | 1153 | 46.9 | 2.0% |
+| 3 | short | GTA 6 Made $1.6 BILLION Before Launch 🤯 | 760 | 31.3 | 4.6% |
+| 4 | short | GTA 6 Is Finally Out — Know This Before You Play 🎮 | 773 | 31.3 | 3.5% |
+| 5 | short | FREE MONEY Is Hiding in GTA 6 Car Trunks 💰 | 525 | 23.1 | 0.4% |
+| 6 | short | STEAL ANY KEYLESS CAR in GTA 6 (Key Cloner Guide) 🚨 | 321 | 19.4 | 0.6% |
+| 7 | short | How to Permanently Register Any Car in GTA 6 (Step-by-Step) 🚗 | 220 | 14.3 | 0.5% |
+| 8 | short | FIX GRAPHICS DOWNGRADE in GTA 6 ⚠️ | 124 | 11.7 | 3.2% |
+| 9 | short | TOP 5 FASTEST Ways to Make Money in GTA 6 (Ranked) 💰 | 126 | 7.3 | 2.4% |
+| 10 | short | How to Open Bank Vaults SILENTLY in GTA 6 💰🚨 | 102 | 7.1 | 1.0% |
 
 ## Piores (evite repetir o ângulo/estilo)
 - GTA 6 BROKE ME: 3 Things You Must Know Before Playing 🎮 — 0.0 views/dia
@@ -35,13 +35,13 @@
 - UNVEILED GTA 6: Hidden Story Secrets & Real Gameplay Preview 🚀 — 0.0 views/dia
 
 ## Horário de publicação (BRT) × views/dia
-- 11h: 15.8 views/dia (3 vídeos)
+- 11h: 15.7 views/dia (3 vídeos)
 - 18h: 12.0 views/dia (3 vídeos)
-- 13h: 9.4 views/dia (9 vídeos)
-- 09h: 9.0 views/dia (7 vídeos)
-- 10h: 3.4 views/dia (5 vídeos)
+- 13h: 9.3 views/dia (9 vídeos)
+- 09h: 8.9 views/dia (7 vídeos)
+- 10h: 3.3 views/dia (5 vídeos)
 - 16h: 2.8 views/dia (14 vídeos)
-- 21h: 2.7 views/dia (12 vídeos)
+- 21h: 2.6 views/dia (12 vídeos)
 - 14h: 2.2 views/dia (2 vídeos)
 
 ## Como usar (robô)
