@@ -1,14 +1,14 @@
-# Relatório do canal — 2026-12-14
+# Relatório do canal — 2026-12-15
 
-- Inscritos: **11** (desde 2026-12-10: +0)
-- Visualizações totais: **6918** (desde 2026-12-10: +46)
+- Inscritos: **11** (desde 2026-12-11: +0)
+- Visualizações totais: **6923** (desde 2026-12-11: +51)
 - Vídeos públicos: 67 (57 Shorts, 10 longos)
-- Média de views/dia: Shorts **5.6** · longos **0.2**
-- Engajamento médio (curtidas+comentários / views): Shorts 22.7% · longos 62.6%
+- Média de views/dia: Shorts **5.4** · longos **0.2**
+- Engajamento médio (curtidas+comentários / views): Shorts 22.5% · longos 62.6%
 
-- Teste de formato nos Shorts: rápidos (<45 s) **2.0** views/dia · completos (≥45 s) **6.2** views/dia
+- Teste de formato nos Shorts: rápidos (<45 s) **1.9** views/dia · completos (≥45 s) **5.9** views/dia
 
-- Teste de título nos Shorts (dica do Rayel): começo em CAIXA ALTA **4.7** views/dia (20 vídeos) · padrão **6.2** views/dia
+- Teste de título nos Shorts (dica do Rayel): começo em CAIXA ALTA **4.4** views/dia (20 vídeos) · padrão **5.9** views/dia
 - Teste do aviso aos inscritos nos longos (dica do Lucas Roudi): COM aviso **0.4** views/dia (3) · SEM aviso **0.2** views/dia (1)
 
 - Resgates (título trocado nos flops, dica do Alan): GTA 6: STOP WASTING AMMO, Keep Every Gun… 0.8→0.1 views/dia; GTA 6: UNLOCK EVERY SAFE CODE (No Reset … 0.9→0.3 views/dia; GTA 6 UNLOCK Hidden Car Tricks (No Mods … 0.8→0.1 views/dia; GTA 6: Unlock Hidden Money Glitches Befo… 0.0→0.0 views/dia; GTA 6 DRIFTING Is BROKEN? (Why It Feels … 0.6→0.2 views/dia
@@ -16,16 +16,16 @@
 ## Melhores vídeos (views por dia)
 | # | Tipo | Título | Views | Views/dia | Engaj. |
 |---|---|---|---|---|---|
-| 1 | short | 6 Wanted Stars Are Back in GTA 6 (And Cops Are Smarter) 🚨 | 1400 | 54.9 | 2.6% |
-| 2 | short | Do This FIRST in GTA 6 (Before It's Too Late) ⚠️ | 1153 | 46.9 | 2.0% |
-| 3 | short | GTA 6 Made $1.6 BILLION Before Launch 🤯 | 760 | 31.3 | 4.6% |
-| 4 | short | GTA 6 Is Finally Out — Know This Before You Play 🎮 | 773 | 31.3 | 3.5% |
-| 5 | short | FREE MONEY Is Hiding in GTA 6 Car Trunks 💰 | 525 | 23.1 | 0.4% |
-| 6 | short | STEAL ANY KEYLESS CAR in GTA 6 (Key Cloner Guide) 🚨 | 321 | 19.4 | 0.6% |
-| 7 | short | How to Permanently Register Any Car in GTA 6 (Step-by-Step) 🚗 | 220 | 14.3 | 0.5% |
-| 8 | short | FIX GRAPHICS DOWNGRADE in GTA 6 ⚠️ | 124 | 11.7 | 3.2% |
-| 9 | short | TOP 5 FASTEST Ways to Make Money in GTA 6 (Ranked) 💰 | 126 | 7.3 | 2.4% |
-| 10 | short | How to Open Bank Vaults SILENTLY in GTA 6 💰🚨 | 102 | 7.1 | 1.0% |
+| 1 | short | 6 Wanted Stars Are Back in GTA 6 (And Cops Are Smarter) 🚨 | 1400 | 52.8 | 2.6% |
+| 2 | short | Do This FIRST in GTA 6 (Before It's Too Late) ⚠️ | 1153 | 45.1 | 2.0% |
+| 3 | short | GTA 6 Is Finally Out — Know This Before You Play 🎮 | 773 | 30.1 | 3.5% |
+| 4 | short | GTA 6 Made $1.6 BILLION Before Launch 🤯 | 760 | 30.0 | 4.6% |
+| 5 | short | FREE MONEY Is Hiding in GTA 6 Car Trunks 💰 | 530 | 22.4 | 0.4% |
+| 6 | short | STEAL ANY KEYLESS CAR in GTA 6 (Key Cloner Guide) 🚨 | 321 | 18.3 | 0.6% |
+| 7 | short | How to Permanently Register Any Car in GTA 6 (Step-by-Step) 🚗 | 220 | 13.4 | 0.5% |
+| 8 | short | FIX GRAPHICS DOWNGRADE in GTA 6 ⚠️ | 124 | 10.7 | 3.2% |
+| 9 | short | TOP 5 FASTEST Ways to Make Money in GTA 6 (Ranked) 💰 | 126 | 6.9 | 2.4% |
+| 10 | short | The San Andreas Gym Is BACK in GTA 6 💪 | 177 | 6.8 | 5.6% |
 
 ## Piores (evite repetir o ângulo/estilo)
 - GTA 6 BROKE ME: 3 Things You Must Know Before Playing 🎮 — 0.0 views/dia
@@ -35,14 +35,14 @@
 - UNVEILED GTA 6: Hidden Story Secrets & Real Gameplay Preview 🚀 — 0.0 views/dia
 
 ## Horário de publicação (BRT) × views/dia
-- 11h: 15.7 views/dia (3 vídeos)
-- 18h: 12.0 views/dia (3 vídeos)
-- 13h: 9.3 views/dia (9 vídeos)
-- 09h: 8.9 views/dia (7 vídeos)
-- 10h: 3.3 views/dia (5 vídeos)
-- 16h: 2.8 views/dia (14 vídeos)
-- 21h: 2.6 views/dia (12 vídeos)
-- 14h: 2.2 views/dia (2 vídeos)
+- 11h: 15.1 views/dia (3 vídeos)
+- 18h: 11.5 views/dia (3 vídeos)
+- 13h: 8.9 views/dia (9 vídeos)
+- 09h: 8.6 views/dia (7 vídeos)
+- 10h: 3.0 views/dia (5 vídeos)
+- 16h: 2.6 views/dia (14 vídeos)
+- 21h: 2.5 views/dia (12 vídeos)
+- 14h: 2.1 views/dia (2 vídeos)
 
 ## Como usar (robô)
 - Antes de escolher o tema: repita o ASSUNTO/formato dos 3 melhores (com ângulo novo) e evite o que está entre os piores.
