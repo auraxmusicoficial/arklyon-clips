@@ -510,6 +510,11 @@
    "insightTrafficSourceType": "YT_CHANNEL",
    "views": 35,
    "estimatedMinutesWatched": 36
+  },
+  {
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 2157,
+   "estimatedMinutesWatched": 602
   }
  ],
  "tipos": [
@@ -782,6 +787,12 @@
    "views": 50,
    "averageViewPercentage": 16.48,
    "averageViewDuration": 119
+  },
+  {
+   "creatorContentType": "shorts",
+   "views": 6865,
+   "averageViewPercentage": 56.99000000000001,
+   "averageViewDuration": 34
   }
  ],
  "dias": [
@@ -1095,6 +1106,12 @@
    "day": "2026-12-12",
    "views": 13,
    "averageViewPercentage": 36.97,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-13",
+   "views": 10,
+   "averageViewPercentage": 43.43,
    "subscribersGained": 0
   }
  ],
@@ -3064,6 +3081,27 @@
    "views": 1,
    "averageViewDuration": 4,
    "averageViewPercentage": 8.33,
+   "subscribersGained": 0
+  },
+  {
+   "video": "jBavJjK9HI8",
+   "views": 527,
+   "averageViewDuration": 31,
+   "averageViewPercentage": 44.89,
+   "subscribersGained": 0
+  },
+  {
+   "video": "xNhkjNYSKL0",
+   "views": 90,
+   "averageViewDuration": 47,
+   "averageViewPercentage": 64.97,
+   "subscribersGained": 0
+  },
+  {
+   "video": "UFLsxl_RgIE",
+   "views": 49,
+   "averageViewDuration": 42,
+   "averageViewPercentage": 85.76,
    "subscribersGained": 0
   }
  ]
