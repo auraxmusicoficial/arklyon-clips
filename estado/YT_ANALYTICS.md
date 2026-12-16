@@ -1,10 +1,10 @@
-# YouTube Analytics (últimos 28 dias, dados até ~2 dias atrás) — gerado 2026-12-15
+# YouTube Analytics (últimos 28 dias, dados até ~2 dias atrás) — gerado 2026-12-16
 
 Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo de 45% o YouTube para de mostrar). Longo bom: 35%+.
 
 ## De onde vêm as views
 - SHORTS: 4561 views
-- YT_SEARCH: 2157 views
+- YT_SEARCH: 2156 views
 - YT_OTHER_PAGE: 100 views
 - EXT_URL: 47 views
 - YT_CHANNEL: 35 views
@@ -13,7 +13,7 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 - PLAYLIST: 3 views
 
 ## Por tipo
-- shorts: 6865 views, retenção 57%, 34s em média
+- shorts: 6864 views, retenção 57%, 34s em média
 - videoOnDemand: 50 views, retenção 16%, 119s em média
 
 ## Países
@@ -85,9 +85,9 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 | 2026-11-17 | 4 | 6% | 18s | 0 | GTA 6 Extended Look: Everything It Reveals About the Story |
 | 2026-11-21 | 4 | 25% | 235s | 0 | How To Make Money FAST in GTA 6 (Complete Beginner's Guide) |
 | 2026-11-23 | 3 | 54% | 43s | 0 | STOP DOING THIS in GTA 6 (You're Wasting Time) 🛑 |
-| 2026-11-17 | 3 | 28% | 10s | 0 | STOP Clicking! GTA 6 Ending Secret Revealed 🤫 |
 | 2026-11-22 | 3 | 0% | 0s | 0 | UNLOCK SECRET COPS IN GTA 6 – How to Hide Your Star Rating 🚨 |
 | 2026-11-28 | 2 | 126% | 79s | 0 | GTA 6: STOP WASTING AMMO, Keep Every Gun 🚀 |
+| 2026-11-17 | 2 | 39% | 14s | 0 | STOP Clicking! GTA 6 Ending Secret Revealed 🤫 |
 | 2026-11-26 | 2 | 0% | 0s | 0 | How To Make Money Fast In GTA 6 (8 Best Methods Ranked) |
 | 2026-12-02 | 2 | 101% | 51s | 0 | GTA 6 DRIFTING Is BROKEN? (Why It Feels Different) 🚗 |
 | 2026-11-22 | 2 | 84% | 760s | 0 | GTA 6 Wanted System Explained: How To Escape Cops EVERY Time |

@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-15",
+ "gerado": "2026-12-16",
  "fontes": [
   {
    "insightTrafficSourceType": "SHORTS",
@@ -515,6 +515,11 @@
    "insightTrafficSourceType": "YT_SEARCH",
    "views": 2157,
    "estimatedMinutesWatched": 602
+  },
+  {
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 2156,
+   "estimatedMinutesWatched": 602
   }
  ],
  "tipos": [
@@ -791,6 +796,12 @@
   {
    "creatorContentType": "shorts",
    "views": 6865,
+   "averageViewPercentage": 56.99000000000001,
+   "averageViewDuration": 34
+  },
+  {
+   "creatorContentType": "shorts",
+   "views": 6864,
    "averageViewPercentage": 56.99000000000001,
    "averageViewDuration": 34
   }
@@ -3102,6 +3113,13 @@
    "views": 49,
    "averageViewDuration": 42,
    "averageViewPercentage": 85.76,
+   "subscribersGained": 0
+  },
+  {
+   "video": "GfJxx6e3jUY",
+   "views": 2,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 38.65,
    "subscribersGained": 0
   }
  ]
