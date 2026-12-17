@@ -1,6 +1,6 @@
 # Controle diário — posts de 16/12
 
-(atualizado 17/12 05:20; números de ~1 dia — o robô atualiza 2x por dia)
+(atualizado 17/12 20:50; números de ~1 dia — o robô atualiza 2x por dia)
 
 - Posts de ontem: **0** · views somadas: YouTube **0** · TikTok **0** · Instagram **0**
 - Melhor de ontem: **—** · Pior: —

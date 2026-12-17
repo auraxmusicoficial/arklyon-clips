@@ -4,7 +4,7 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 
 ## De onde vêm as views
 - SHORTS: 4561 views
-- YT_SEARCH: 2157 views
+- YT_SEARCH: 2159 views
 - YT_OTHER_PAGE: 98 views
 - EXT_URL: 47 views
 - YT_CHANNEL: 6 views
@@ -13,7 +13,7 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 - PLAYLIST: 3 views
 
 ## Por tipo
-- shorts: 6852 views, retenção 57%, 34s em média
+- shorts: 6854 views, retenção 57%, 34s em média
 - videoOnDemand: 28 views, retenção 22%, 197s em média
 
 ## Países
@@ -27,7 +27,6 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 - NL: 95
 
 ## Por dia
-- 2026-12-05: 53 views, retenção 45%, +0 inscritos
 - 2026-12-06: 25 views, retenção 43%, +0 inscritos
 - 2026-12-07: 25 views, retenção 20%, +0 inscritos
 - 2026-12-08: 22 views, retenção 47%, +0 inscritos
@@ -37,6 +36,7 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 - 2026-12-12: 13 views, retenção 37%, +0 inscritos
 - 2026-12-13: 10 views, retenção 43%, +0 inscritos
 - 2026-12-14: 9 views, retenção 38%, +0 inscritos
+- 2026-12-15: 2 views, retenção 0%, +0 inscritos
 
 ## Vídeos (mais vistos primeiro)
 | publicado | views | retenção | assistido | +insc | título |
@@ -45,7 +45,7 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 | 2026-11-19 | 1153 | 65% | 42s | 0 | Do This FIRST in GTA 6 (Before It's Too Late) ⚠️ |
 | 2026-11-19 | 773 | 54% | 34s | 1 | GTA 6 Is Finally Out — Know This Before You Play 🎮 |
 | 2026-11-19 | 760 | 38% | 25s | 1 | GTA 6 Made $1.6 BILLION Before Launch 🤯 |
-| 2026-11-21 | 530 | 45% | 31s | 0 | FREE MONEY Is Hiding in GTA 6 Car Trunks 💰 |
+| 2026-11-21 | 531 | 45% | 31s | 0 | FREE MONEY Is Hiding in GTA 6 Car Trunks 💰 |
 | 2026-11-27 | 321 | 63% | 31s | 0 | STEAL ANY KEYLESS CAR in GTA 6 (Key Cloner Guide) 🚨 |
 | 2026-11-28 | 220 | 64% | 31s | 0 | How to Permanently Register Any Car in GTA 6 (Step-by-Step)  |
 | 2026-11-19 | 168 | 58% | 23s | 0 | The San Andreas Gym Is BACK in GTA 6 💪 |
@@ -60,7 +60,7 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 | 2026-11-23 | 78 | 46% | 31s | 0 | NEVER BLOW UP a Safe in GTA 6 — Do This Instead 💰 |
 | 2026-11-23 | 77 | 33% | 24s | 0 | DEAD EYE AIMING Is in GTA 6 — Aim for the Hands 🎯 |
 | 2026-12-02 | 63 | 69% | 31s | 0 | SECRET SCUBA GEAR Location in GTA 6 🤿 |
-| 2026-11-30 | 50 | 85% | 42s | 0 | GET THE SNAP GUN Early in GTA 6 🔫 |
+| 2026-11-30 | 51 | 85% | 42s | 0 | GET THE SNAP GUN Early in GTA 6 🔫 |
 | 2026-12-04 | 37 | 22% | 16s | 0 | GTA 6's FIRST PATCH Just Dropped - Autosave Fixed 🚨 |
 | 2026-11-18 | 36 | 69% | 24s | 0 | GTA 6's Darkest Hint Yet 😶 "These Are Your Glory Days" |
 | 2026-12-01 | 29 | 37% | 16s | 0 | How to Get the Thrax Supercar in GTA 6 🏎️ |
