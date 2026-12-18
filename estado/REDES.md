@@ -1,4 +1,4 @@
-# Desempenho por rede — 17/12/2026 20:50
+# Desempenho por rede — 18/12/2026 02:05
 
 Shorts com 1+ dia (60). Views: YouTube (API) e TikTok/Instagram (Buffer).
 
@@ -24,38 +24,39 @@ Shorts com 1+ dia (60). Views: YouTube (API) e TikTok/Instagram (Buffer).
 
 ## 📊 O que cada rede prefere (com base nos dados)
 
-| Rede      | Assunto que mais bomba | Tipo de título/gancho que gera mais views | Duração (tempo médio de visualização) |
-|-----------|------------------------|-------------------------------------------|----------------------------------------|
-| **TikTok** | *Dicas rápidas de gameplay* (ex.: “Never Lose Your Guns”, “FREE MONEY Is Hiding”, “STEAL THESE CARS”) e **revelações de dinheiro/valor**. | Ganchos em **CAUTELA/CHOQUE** (⚠️, 😳, 🤯) + números grandes (“$3.79 BILLION”, “24 MILLION”). | Quando o campo `tiktok_tempo` está presente, o tempo médio varia **entre 5 e 18 seg**; os vídeos que chegam a **> 15 s** costumam ter mais views (ex.: 1413 views em 18.8 s). |
-| **Instagram** | *Conteúdo visual de “loot”* (carros, dinheiro, armas) e **comparações** (GTA 6 vs GTA 5). | Títulos com **EMOJI de surpresa** (😳, 🤯) + **quantidade** (“$1.6 BILLION”, “24 MILLION”). | `instagram_tempo` varia **entre 10 e 38 s**; os picos de views (ex.: 2051 views) ocorrem em vídeos de **~24 s**. |
-| **YouTube Shorts** | *Novidades de lançamento / metas de pontuação* (ex.: “Metacritic Score”, “First Patch”). | Títulos **informativos** + **emoji discreto** (🎮, 🚨). | Poucos dados (a maioria dos Shorts tem < 1000 views). Quando há, o tempo de visualização não é registrado, mas a falta de emojis chamativos parece limitar o alcance. |
+| Rede | Tema que gera mais visualizações | Tipo de título/gancho que funciona melhor | Duração típica do short (segundos) |
+|------|----------------------------------|-------------------------------------------|------------------------------------|
+| **YouTube Shorts** | **Gameplay “how‑to” / dicas rápidas** (ex.: *Do This FIRST in GTA 6*, *Never Lose Your Guns*) | Ganchos em **CAIXA‑ALTA + emoji** que prometem “primeiro passo”, “segredo” ou “antes de jogar” | Não há dados de duração (campo `*_tempo` não aparece). |
+| **TikTok** | **Curiosidades impactantes / números gigantes** (ex.: *Made $1.6 BILLION*, *FREE MONEY Is Hiding*, *2 Hidden GTA 6 Tools*) | Títulos com **emoji + linguagem sensacionalista** (“😳”, “🤯”, “⚠️”) e números grandes. | Média ≈ **12 s** (soma dos `tiktok_tempo` / nº de vídeos = ~12 s). |
+| **Instagram Reels** | **Conteúdo visualmente “show” + números** (ex.: *FREE MONEY Is Hiding*, *STEAL THESE CARS*, *TOP 5 WAYS*) | Títulos curtos, emojis e **listas/contagem** (“TOP 5”, “FIRST”, “99…”) | Média ≈ **24 s** (soma dos `instagram_tempo` / nº de vídeos ≈ 24 s). |
 
-> **Observação:** Há poucos Shorts publicados no YouTube (alguns com 0 views). As conclusões para YouTube são, portanto, limitadas.
+> **Observação:** alguns vídeos têm visualizações “0” ou não foram postados em determinada rede (ex.: Instagram + TikTok mas sem YouTube). Quando o número de amostras é pequeno (≤ 3 vídeos), a conclusão é menos confiável – isso acontece sobretudo com YouTube (poucos dados de tempo) e com alguns títulos muito específicos.
 
----
+## 🚀 O que fazer diferente por rede a partir de **amanhã**  
 
-## 🚀 O que fazer diferente a partir de amanhã (3‑5 ações por rede)
+### 1. YouTube Shorts
+1. **Priorizar tutoriais “primeiro passo”** – crie mais vídeos como “Do This FIRST in GTA 6…” e “Never Lose Your Guns…”.
+2. **Inserir emojis e caixa‑alta** nos primeiros 3‑4 palavras para chamar atenção imediatamente.
+3. **Adicionar “mini‑timer” na tela** (ex.: 0‑15 s) já que a duração não está sendo medida – isso ajuda o algoritmo a perceber que o short tem ritmo rápido.
 
-### TikTok
-1. **Priorizar vídeos de 12‑20 s** – a maioria dos picos de visualização está nesse intervalo.  
-2. **Usar emojis de choque (😳, 🤯) + números grandes** no título logo no início.  
-3. **Criar séries “Quick Tips”** (ex.: “Do This FIRST”, “Never …”) com formato de lista de 3‑5 passos.  
-4. **Inserir legendas rápidas** (texto em tela) para captar quem assiste sem som.  
-5. **Testar “duetos”** com criadores de conteúdo de GTA para ampliar alcance (não há dados atuais, mas pode gerar mais visualizações).
+### 2. TikTok
+1. **Explodir números** – use títulos que destaquem bilhões, milhões ou percentuais (“$3.79 BILLION in ONE DAY”).
+2. **Manter a duração em torno de 10‑15 s** (a média atual) para maximizar retenção; evite ultrapassar 20 s.
+3. **Usar efeitos rápidos de texto/emojis** que aparecem a cada 2‑3 s, reforçando o gancho sensacionalista.
 
-### Instagram (Reels)
-1. **Manter foco em “loot” e comparações**, mas **acrescentar chamadas de ação** (“Swipe up to see how…”) – ainda não medido nos dados.  
-2. **Ajustar duração para 20‑30 s** (picos de 24 s mostraram mais engajamento).  
-3. **Explorar carrossel de 2‑3 reels** com sequência (ex.: “Parte 1 – Encontrar o carro”, “Parte 2 – Como vender”).  
-4. **Usar thumbnails com números grandes** (ex.: “$3.79 B”) para melhorar a taxa de clique.  
-5. **Postar nos horários de pico observados** – 13 h‑14 h e 20 h‑22 h (há mais views nesses slots).
+### 3. Instagram Reels
+1. **Focar em “listicles” e contagem** (“TOP 5”, “FIRST”, “99…”) que já geram mais visualizações.
+2. **Aproveitar o tempo maior (≈ 24 s)** para incluir um “call‑to‑action” visual (ex.: “Salve este Reel!”) antes do final.
+3. **Usar legendas em português** (já que o público da conta parece ser bilíngue) para melhorar o engajamento local sem perder o apelo internacional.
 
-### YouTube Shorts
-1. **Inserir emojis de destaque** nos títulos (ex.: “🚀”, “🔥”) para alinhar ao que funciona no TikTok/IG.  
-2. **Focar em novidades de jogo** (patches, scores, eventos) – são os únicos temas que já geram alguma view.  
-3. **Aumentar a frequência** – publicar ao menos 1 Short por dia para gerar dados suficientes.  
-4. **Adicionar “call‑to‑action” no final** (“Subscribe for more GTA hacks”).  
-5. **Testar thumbnails estáticas com texto grande** (ex.: “99 Score!”) já que a maioria dos Shorts atuais tem visualizações baixas.
+---  
+
+**Resumo rápido:**  
+- **TikTok** = números gigantes + emojis + < 15 s.  
+- **Instagram** = listas/primeiros + emojis + ~24 s.  
+- **YouTube** = dicas rápidas + caixa‑alta + emojis (duração ainda não medida).  
+
+Ajuste o conteúdo conforme acima e monitore os próximos 7‑10 dias para validar as mudanças. Boa produção! 🎮🚀
 
 ## Tabela
 | Short | YouTube | TikTok | Instagram |

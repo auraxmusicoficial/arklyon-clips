@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-17",
+ "gerado": "2026-12-18",
  "fontes": [
   {
    "insightTrafficSourceType": "SHORTS",
@@ -540,6 +540,31 @@
    "insightTrafficSourceType": "YT_SEARCH",
    "views": 2159,
    "estimatedMinutesWatched": 602
+  },
+  {
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 2021,
+   "estimatedMinutesWatched": 554
+  },
+  {
+   "insightTrafficSourceType": "SHORTS",
+   "views": 255,
+   "estimatedMinutesWatched": 57
+  },
+  {
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
+   "views": 16,
+   "estimatedMinutesWatched": 5
+  },
+  {
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 5,
+   "estimatedMinutesWatched": 26
+  },
+  {
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 2,
+   "estimatedMinutesWatched": 0
   }
  ],
  "tipos": [
@@ -842,6 +867,12 @@
    "views": 6854,
    "averageViewPercentage": 57.08,
    "averageViewDuration": 34
+  },
+  {
+   "creatorContentType": "shorts",
+   "views": 2326,
+   "averageViewPercentage": 55.55,
+   "averageViewDuration": 33
   }
  ],
  "dias": [
@@ -3268,6 +3299,55 @@
    "views": 51,
    "averageViewDuration": 42,
    "averageViewPercentage": 84.88,
+   "subscribersGained": 0
+  },
+  {
+   "video": "kNzOszVFf70",
+   "views": 9,
+   "averageViewDuration": 35,
+   "averageViewPercentage": 54.50000000000001,
+   "subscribersGained": 0
+  },
+  {
+   "video": "y99xw4Mmuvg",
+   "views": 5,
+   "averageViewDuration": 5,
+   "averageViewPercentage": 13.200000000000001,
+   "subscribersGained": 0
+  },
+  {
+   "video": "HHb635hzTLM",
+   "views": 4,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 28.68,
+   "subscribersGained": 0
+  },
+  {
+   "video": "-_O8FyG6qYg",
+   "views": 2,
+   "averageViewDuration": 31,
+   "averageViewPercentage": 77.56,
+   "subscribersGained": 0
+  },
+  {
+   "video": "psqeW0oueVU",
+   "views": 2,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "subscribersGained": 0
+  },
+  {
+   "video": "MI3JQ2je-FQ",
+   "views": 1,
+   "averageViewDuration": 21,
+   "averageViewPercentage": 32.54,
+   "subscribersGained": 0
+  },
+  {
+   "video": "49tnnie3Jjo",
+   "views": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
    "subscribersGained": 0
   }
  ]
