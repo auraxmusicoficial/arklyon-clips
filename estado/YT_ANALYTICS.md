@@ -1,19 +1,19 @@
-# YouTube Analytics (últimos 28 dias, dados até ~2 dias atrás) — gerado 2026-12-18
+# YouTube Analytics (últimos 28 dias, dados até ~2 dias atrás) — gerado 2026-12-19
 
 Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo de 45% o YouTube para de mostrar). Longo bom: 35%+.
 
 ## De onde vêm as views
-- YT_SEARCH: 2021 views
-- SHORTS: 255 views
-- EXT_URL: 50 views
-- YT_OTHER_PAGE: 16 views
+- YT_SEARCH: 2018 views
+- SHORTS: 249 views
+- EXT_URL: 49 views
+- YT_OTHER_PAGE: 15 views
 - NO_LINK_OTHER: 5 views
 - YT_CHANNEL: 5 views
 - PLAYLIST: 3 views
 - SUBSCRIBER: 2 views
 
 ## Por tipo
-- shorts: 2328 views, retenção 56%, 33s em média
+- shorts: 2317 views, retenção 56%, 33s em média
 - videoOnDemand: 29 views, retenção 21%, 191s em média
 
 ## Países
@@ -64,15 +64,13 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 | 2026-12-01 | 10 | 44% | 29s | 0 | SPLIT UP Jason and Lucia to Lose the Cops in GTA 6 😳 |
 | 2026-12-02 | 9 | 33% | 24s | 0 | This GTA 6 Camera Can't Be Destroyed (Check First) ⚠️ |
 | 2026-11-25 | 9 | 82% | 41s | 0 | FIGHT SATAN in GTA 6 for a Secret Shotgun 😈 |
-| 2026-11-19 | 9 | 55% | 35s | 0 | Do This FIRST in GTA 6 (Before It's Too Late) ⚠️ |
 | 2026-11-30 | 6 | 12% | 5s | 0 | GTA 6 Real World Locations Ranked 📍 |
 | 2026-11-24 | 6 | 16% | 11s | 0 | GTA 6: UNLOCK EVERY SAFE CODE (No Reset Needed) 🔓 |
 | 2026-11-22 | 5 | 0% | 0s | 0 | UNLOCK SECRET COPS IN GTA 6 – How to Hide Your Star Rating 🚨 |
 | 2026-11-18 | 5 | 13% | 5s | 0 | "A Professional Adapts" — Lucia Proves Herself in GTA 6 🔥 |
-| 2026-11-19 | 4 | 29% | 19s | 0 | GTA 6 Made $1.6 BILLION Before Launch 🤯 |
 | 2026-11-21 | 4 | 25% | 235s | 0 | How To Make Money FAST in GTA 6 (Complete Beginner's Guide) |
+| 2026-11-19 | 4 | 100% | 66s | 0 | Do This FIRST in GTA 6 (Before It's Too Late) ⚠️ |
 | 2026-11-23 | 3 | 54% | 43s | 0 | STOP DOING THIS in GTA 6 (You're Wasting Time) 🛑 |
-| 2026-11-19 | 2 | 78% | 31s | 0 | The San Andreas Gym Is BACK in GTA 6 💪 |
 | 2026-11-28 | 2 | 126% | 79s | 0 | GTA 6: STOP WASTING AMMO, Keep Every Gun 🚀 |
 | 2026-11-26 | 2 | 0% | 0s | 0 | How To Make Money Fast In GTA 6 (8 Best Methods Ranked) |
 | 2026-12-02 | 2 | 101% | 51s | 0 | GTA 6 DRIFTING Is BROKEN? (Why It Feels Different) 🚗 |
@@ -80,15 +78,14 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 | 2026-11-22 | 2 | 84% | 760s | 0 | GTA 6 Wanted System Explained: How To Escape Cops EVERY Time |
 | 2026-11-29 | 2 | 32% | 15s | 0 | GTA 6 UNLOCK Hidden Car Tricks (No Mods Needed) 🚀 |
 | 2026-11-25 | 2 | 64% | 33s | 0 | GTA 6: LOCATE THE HIDDEN VICE CITY PORTAL – Step‑by‑Step Gui |
+| 2026-11-19 | 1 | 0% | 0s | 0 | The San Andreas Gym Is BACK in GTA 6 💪 |
 | 2026-11-24 | 1 | 0% | 0s | 0 | GTA 6: Why Leaving Lucia Changes Everything 😳 |
-| 2026-11-20 | 1 | 95% | 37s | 0 | GTA 6 UNLOCK Hidden Secrets Before Anyone Else 🚀 |
-| 2026-11-19 | 1 | 33% | 21s | 0 | GTA 6 Is Finally Out — Know This Before You Play 🎮 |
+| 2026-11-19 | 1 | 0% | 0s | 0 | GTA 6 Made $1.6 BILLION Before Launch 🤯 |
 | 2026-11-17 | 1 | 20% | 108s | 0 | GTA 6 Release Is 2 Days Away: Everything You Need to Know |
 | 2026-11-24 | 1 | 0% | 0s | 0 | DON’T MISS GTA 6 Save Trick Before Using Cheats ⚠️ |
-| 2026-11-18 | 0 | 0% | 0s | 0 | 6 Wanted Stars Are Back in GTA 6 (And Cops Are Smarter) 🚨 |
 | 2026-11-20 | 0 | 0% | 0s | 0 | STOP! GTA 6 Cops Track You Like This 👮 |
+| 2026-11-20 | 0 | 0% | 0s | 0 | GTA 6 UNLOCK Hidden Secrets Before Anyone Else 🚀 |
 | 2026-11-22 | 0 | 0% | 0s | 0 | GTA 6 Cops Are DIFFERENT (You Will Miss These) 🚔 |
 | 2026-11-26 | 0 | 0% | 0s | 0 | GTA 6: Why Stealing From Gangs Pays MORE Than Banks 💎 |
 | 2026-11-22 | 0 | 0% | 0s | 0 | UNVEILED GTA 6: Hidden Story Secrets & Real Gameplay Preview |
 | 2026-12-01 | 0 | 0% | 0s | 0 | GTA 6: Unlock Hidden Money Glitches Before Patch Drops 🚀 |
-| 2026-11-20 | 0 | 0% | 0s | 0 | GTA 6 HIDDEN FEATURE Most Players Missed On Day 1 🤫 |
