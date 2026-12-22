@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-21",
+ "gerado": "2026-12-22",
  "fontes": [
   {
    "insightTrafficSourceType": "SHORTS",
@@ -620,6 +620,26 @@
    "insightTrafficSourceType": "YT_CHANNEL",
    "views": 4,
    "estimatedMinutesWatched": 16
+  },
+  {
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 1431,
+   "estimatedMinutesWatched": 301
+  },
+  {
+   "insightTrafficSourceType": "SHORTS",
+   "views": 235,
+   "estimatedMinutesWatched": 51
+  },
+  {
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
+   "views": 12,
+   "estimatedMinutesWatched": 5
+  },
+  {
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 6,
+   "estimatedMinutesWatched": 5
   }
  ],
  "tipos": [
@@ -970,6 +990,18 @@
    "views": 25,
    "averageViewPercentage": 17.65,
    "averageViewDuration": 160
+  },
+  {
+   "creatorContentType": "shorts",
+   "views": 1720,
+   "averageViewPercentage": 53.64,
+   "averageViewDuration": 29
+  },
+  {
+   "creatorContentType": "videoOnDemand",
+   "views": 26,
+   "averageViewPercentage": 17.44,
+   "averageViewDuration": 159
   }
  ],
  "dias": [
@@ -1313,6 +1345,12 @@
    "day": "2026-12-18",
    "views": 5,
    "averageViewPercentage": 31.3,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-19",
+   "views": 7,
+   "averageViewPercentage": 21.62,
    "subscribersGained": 0
   }
  ],
@@ -3611,6 +3649,55 @@
    "views": 1,
    "averageViewDuration": 906,
    "averageViewPercentage": 99.94,
+   "subscribersGained": 0
+  },
+  {
+   "video": "R80O3TvX6gw",
+   "views": 127,
+   "averageViewDuration": 32,
+   "averageViewPercentage": 68.47,
+   "subscribersGained": 0
+  },
+  {
+   "video": "jBavJjK9HI8",
+   "views": 96,
+   "averageViewDuration": 26,
+   "averageViewPercentage": 37.86,
+   "subscribersGained": 0
+  },
+  {
+   "video": "v4g4AfY-jwY",
+   "views": 72,
+   "averageViewDuration": 31,
+   "averageViewPercentage": 69.06,
+   "subscribersGained": 0
+  },
+  {
+   "video": "uvfhpIXMkX4",
+   "views": 64,
+   "averageViewDuration": 33,
+   "averageViewPercentage": 47.88,
+   "subscribersGained": 0
+  },
+  {
+   "video": "Xz2vUTiSlk4",
+   "views": 35,
+   "averageViewDuration": 29,
+   "averageViewPercentage": 40.48,
+   "subscribersGained": 0
+  },
+  {
+   "video": "eckKOgpnLrg",
+   "views": 21,
+   "averageViewDuration": 130,
+   "averageViewPercentage": 14.05,
+   "subscribersGained": 0
+  },
+  {
+   "video": "xNhkjNYSKL0",
+   "views": 10,
+   "averageViewDuration": 44,
+   "averageViewPercentage": 60.56,
    "subscribersGained": 0
   }
  ]
