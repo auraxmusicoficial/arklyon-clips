@@ -1,63 +1,52 @@
-# Aprendizados automáticos do canal — 22/12/2026 04:54
+# Aprendizados automáticos do canal — 23/12/2026 05:41
 
 _Gerado pelo robô a partir do desempenho real dos vídeos. A produção DEVE aplicar isto no longo e nos Shorts do dia._
 
-## O que está funcionando  
-**Assuntos que puxam visualizações**  
-- *Novidades de gameplay que afetam o jeito de jogar* (ex.: “6 Wanted Stars Are Back”, “Do This FIRST”).  
-- *Dicas de dinheiro rápido ou segredos de loot* (trunk money, fastest ways to make money).  
-- *Mudanças de IA ou mecânicas “inteligentes”* (cops smarter, dead‑eye aiming).  
+## O que está funcionando (padrões dos melhores)
 
-**Palavras‑chave / emojis que geram cliques**  
-- Verbos de ação no início: **DO THIS FIRST**, **FIX**, **STEAL**, **UNLOCK**.  
-- Números e “TOP X”, “X Ways”, “X Secrets”.  
-- Emojis de alerta/impacto: 🚨, ⚠️, 💰, 🔥, 🤯.  
+| Métrica | Top Shorts |
+|--------|------------|
+| **Duração** | 55‑71 s (média ≈ 63 s) |
+| **Horário de publicação** | 09 h – 13 h BRT (pico em 11 h) |
+| **Formato do título** | • Começo com **verbo de ação** (“Do This FIRST”, “6 Wanted Stars Are Back”) <br>• Uso de **números** ou **“X”** (ex.: “6 Wanted Stars”, “TOP 5”) <br>• Emojis estratégicos (🚨, ⚠️, 💰, 🎮) no final ou antes da palavra‑chave |
+| **Assuntos** | • **Novidades imediatas** (primeira coisa a fazer, mudanças de patch) <br>• **Segredos de dinheiro** (trunks, carros, bancos) <br>• **Mecânicas de polícia/estrela** (cops smarter, wanted stars) <br>• **Comparações de valor** (quanto a Rockstar ganhou) |
+| **Engajamento** | Apesar de ser baixo em número absoluto, os vídeos com **engajamento > 4 %** são os que falam de “segredos de dinheiro” e “cops smarter”. |
+| **Thumbnail** | Imagens de alta‑contraste com texto grande (ex.: “$1.6 BILLION”, “WANTED STARS”) e cores quentes (vermelho, amarelo). |
 
-**Duração**  
-- Shorts entre **55 – 70 s** dão a melhor média de visualizações/dia (≈ 30 v/d).  
-- Vídeos longos acima de **8 min** ainda não performam; foco no shorts agora.  
+## O que evitar (padrões dos piores)
 
-**Horário de publicação**  
-- Picos entre **09 h e 13 h BRT** (primeiro lote de shorts).  
-- Shorts postados às **21 h** ainda têm boa retenção, mas menor alcance.  
-
----
-
-## O que evitar  
-- Títulos genéricos sem verbo de ação ou número (“GTA 6’s Darkest Hint Yet”).  
-- Durações muito curtas (< 45 s) ou muito longas (> 80 s) que caem na média de 4 v/d.  
-- Temas “reviews” ou “metacritic” que não são úteis ao jogador ativo.  
-- Baixa taxa de engajamento (≤ 1 %) correlacionada com baixa visualização diária.  
-
----
+- **Duração > 80 s** (vídeos longos com baixa visualização diária).  
+- **Horário tarde/noite** (21 h BRT) – queda de visualizações diárias.  
+- Títulos sem **verbo de ação** ou sem número/emoji (ex.: “A Professional Adapts”).  
+- Temas muito genéricos ou “listicles” sem ligação direta ao gameplay atual (ex.: “TOP 5 HIDDEN WEAPONS” – pouco apelo imediato).  
+- Thumbnails sem destaque visual ou com texto pequeno.
 
 ## Fórmulas de título para amanhã  
 
-### Shorts (INGLÊS) – 6 modelos  
-1. **“[X] QUICK Ways to Make $[Y] in GTA 6 – Rank #1 Revealed 🚀”**  
-2. **“DON’T DO THIS in GTA 6! (Avoid Losing $[Y]) ⚠️”**  
-3. **“HOW TO STEAL ANY [Vehicle Type] in GTA 6 – No Cheat Needed 🔓”**  
-4. **“NEW AI UPDATE: COPS ARE [X] – What You Must Change Now 🏃‍♂️”**  
-5. **“TOP 5 HIDDEN LOOT SPOTS in GTA 6 – Find $[Y] Instantly 💰”**  
-6. **“FIRST‑TIME PLAYERS: Do THIS Before Starting GTA 6 🎮”**  
+### Shorts (INGLÊS)
 
-### Vídeos longos (INGLÊS) – 2 modelos  
-1. **“GTA 6 Money‑Making Masterclass – 8 Proven Methods (Ranked) 💸”**  
-2. **“Complete Guide to GTA 6 Wanted System – Escape Cops Every Time 🚔”**  
+1. **“[X] MUST‑DO Tips Right After Launch 🚀”**  
+2. **“Earn $[X] Fast – 3 Money Hacks in GTA 6 💰”**  
+3. **“How to Beat the New Police AI in 60 s ⚠️”**  
+4. **“Unlock the Secret [X] Car Trick – No Mods Needed 🚗”**  
+5. **“TOP 5 Ways to Lower Your Wanted Level Today 🔥”**  
+6. **“What Rockstar Changed in Patch [X] – Quick Fixes ⚡”**  
 
-*Substitua **[X]** e **[Y]** pelos números/valores do dia (ex.: “5”, “$10 000”).*  
+### Vídeos longos (INGLÊS)
 
----
+1. **“GTA 6 Full Guide: Everything You Need to Know After Patch [X] (2026)”**  
+2. **“Ultimate Money‑Making Blueprint – All 10 Methods Ranked (Day [X])”**  
+
+> **Obs.:** Substitua **[X]** pela informação do dia (ex.: “$250 K”, “Patch 1.02”, “Day 3”).  
 
 ## Ajustes no vídeo longo  
-1. **Título** – Use a mesma estrutura de “TOP X” + verbo de ação + benefício (ex.: “TOP 8 Money‑Making Methods in GTA 6 – Earn $10 K Fast”).  
-2. **Thumbnail** – Imagem com número grande (8), cor contrastante, e emoji de dinheiro/alerta; inclua texto curto “Earn $10 K FAST”.  
-3. **Gancho (primeiros 30 s)** – Comece com um teaser de “mostraremos o método #1 que gera $10 K em 5 min” + corte rápido para gameplay de alta ação. Use legendas rápidas e emojis para reforçar.  
 
----
+1. **Título** – Adote a mesma estrutura de curto: verbo + número + benefício + emoji. Ex.: “Unlock All Money Glitches After Patch [X] – 5 Easy Steps 💰”.  
+2. **Thumbnail** – Use um frame de ação (ex.: carro aberto, dinheiro voando) + texto grande “$250 K” + emoji de caixa‑registradora.  
+3. **Gancho (0‑30 s)** – Comece com uma **promessa cronometrada**: “Nos próximos 30 segundos eu vou te mostrar como ganhar $250 k sem gastar um centavo”. Use cortes rápidos e destaque visual (setas, contagem).  
+4. **Divisão em blocos** – Cada método recebe 45‑60 s, com “Stay tuned” para o próximo bloco, incentivando retenção.  
 
 ## O que testar a seguir  
-1. **Teste A/B de horário** – Publique um conjunto de 3 shorts às **09 h** e outro conjunto às **21 h**; compare visualizações/dia e taxa de engajamento.  
-2. **Teste de thumbnail** – Para o próximo vídeo longo, crie duas capas: (a) número grande + emoji, (b) foto de personagem em ação + texto pequeno. Meça CTR nos primeiros 24 h.  
 
-Esses ajustes alinham o canal ao que já está gerando mais visualizações e engajamento, aumentando a chance de crescimento rápido nos dias críticos pós‑lançamento.
+1. **Teste de horário** – Publique 3 Shorts às 09 h, 11 h e 13 h (mesmo conteúdo) e compare visualizações/dia.  
+2. **Teste de thumbnail** – Crie duas versões para o próximo vídeo longo: (a) foco no carro/ação, (b) foco no dinheiro + emoji. Meça CTR nos primeiros 48 h.
