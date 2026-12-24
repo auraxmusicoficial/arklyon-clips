@@ -1,36 +1,36 @@
-# YouTube Analytics (últimos 28 dias, dados até ~2 dias atrás) — gerado 2026-12-23
+# YouTube Analytics (últimos 28 dias, dados até ~2 dias atrás) — gerado 2026-12-24
 
 Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo de 45% o YouTube para de mostrar). Longo bom: 35%+.
 
 ## De onde vêm as views
-- YT_SEARCH: 1340 views
-- SHORTS: 231 views
+- YT_SEARCH: 1287 views
+- SHORTS: 207 views
 - EXT_URL: 49 views
-- YT_OTHER_PAGE: 12 views
+- YT_OTHER_PAGE: 11 views
 - NO_LINK_OTHER: 6 views
 - YT_CHANNEL: 4 views
 - PLAYLIST: 3 views
 - SUBSCRIBER: 1 views
 
 ## Por tipo
-- shorts: 1625 views, retenção 55%, 29s em média
+- shorts: 1543 views, retenção 56%, 29s em média
 - videoOnDemand: 25 views, retenção 18%, 165s em média
 
 ## Países
-- US: 747
+- US: 699
 - GB: 82
 
 ## Por dia
-- 2026-12-10: 7 views, retenção 69%, +0 inscritos
 - 2026-12-11: 20 views, retenção 55%, +0 inscritos
 - 2026-12-12: 13 views, retenção 37%, +0 inscritos
 - 2026-12-13: 10 views, retenção 43%, +0 inscritos
 - 2026-12-14: 9 views, retenção 38%, +0 inscritos
 - 2026-12-15: 2 views, retenção 0%, +0 inscritos
 - 2026-12-16: 3 views, retenção 13%, +0 inscritos
-- 2026-12-18: 1 views, retenção 31%, +0 inscritos
+- 2026-12-18: 1 views, retenção 0%, +0 inscritos
 - 2026-12-19: 7 views, retenção 22%, +0 inscritos
 - 2026-12-20: 4 views, retenção 0%, +0 inscritos
+- 2026-12-21: 10 views, retenção 36%, +0 inscritos
 
 ## Vídeos (mais vistos primeiro)
 | publicado | views | retenção | assistido | +insc | título |
@@ -41,10 +41,9 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 | 2026-11-27 | 126 | 54% | 27s | 0 | TOP 5 FASTEST Ways to Make Money in GTA 6 (Ranked) 💰 |
 | 2026-11-27 | 103 | 76% | 35s | 0 | How To Lower Your Criminal Profile in GTA 6 ⚠️ |
 | 2026-11-29 | 102 | 40% | 19s | 0 | How to Open Bank Vaults SILENTLY in GTA 6 💰🚨 |
-| 2026-11-21 | 90 | 35% | 25s | 0 | FREE MONEY Is Hiding in GTA 6 Car Trunks 💰 |
-| 2026-11-25 | 68 | 32% | 25s | 0 | TOP 5 CHEATS to Unlock First in GTA 6 (Ranked) 🔥 |
-| 2026-12-02 | 68 | 69% | 31s | 0 | SECRET SCUBA GEAR Location in GTA 6 🤿 |
-| 2026-11-30 | 51 | 85% | 42s | 0 | GET THE SNAP GUN Early in GTA 6 🔫 |
+| 2026-11-21 | 90 | 36% | 25s | 0 | FREE MONEY Is Hiding in GTA 6 Car Trunks 💰 |
+| 2026-12-02 | 68 | 70% | 32s | 0 | SECRET SCUBA GEAR Location in GTA 6 🤿 |
+| 2026-11-30 | 57 | 77% | 38s | 0 | GET THE SNAP GUN Early in GTA 6 🔫 |
 | 2026-12-04 | 37 | 22% | 16s | 0 | GTA 6's FIRST PATCH Just Dropped - Autosave Fixed 🚨 |
 | 2026-12-01 | 29 | 37% | 16s | 0 | How to Get the Thrax Supercar in GTA 6 🏎️ |
 | 2026-11-28 | 28 | 42% | 21s | 0 | TOP 5 Military Vehicles You Can Steal in GTA 6 (Ranked) ✈️ |
@@ -54,16 +53,17 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 | 2026-11-30 | 22 | 43% | 17s | 0 | TOP 5 HIDDEN WEAPONS in GTA 6 Ranked 🎯🔥 |
 | 2026-11-23 | 21 | 30% | 21s | 0 | DEAD EYE AIMING Is in GTA 6 — Aim for the Hands 🎯 |
 | 2026-11-24 | 20 | 15% | 136s | 0 | GTA 6 Cheats: All 18 Working Codes & How To Unlock Them (PS5 |
-| 2026-11-26 | 18 | 52% | 25s | 0 | TOP 4 SECRET Easter Eggs Hidden in GTA 6 (Ranked) 🔥 |
 | 2026-11-26 | 16 | 44% | 22s | 0 | GTA 6 Is Watching What You Eat (Your Body Changes) 🍔 |
-| 2026-11-23 | 15 | 58% | 40s | 0 | NEVER BLOW UP a Safe in GTA 6 — Do This Instead 💰 |
 | 2026-11-20 | 13 | 42% | 32s | 0 | GTA 6: Unlock Hidden $500k Car Trunk Loot – No Cheats Needed |
 | 2026-12-01 | 10 | 44% | 29s | 0 | SPLIT UP Jason and Lucia to Lose the Cops in GTA 6 😳 |
 | 2026-12-02 | 9 | 33% | 24s | 0 | This GTA 6 Camera Can't Be Destroyed (Check First) ⚠️ |
 | 2026-11-25 | 9 | 82% | 41s | 0 | FIGHT SATAN in GTA 6 for a Secret Shotgun 😈 |
-| 2026-11-21 | 7 | 68% | 49s | 0 | CUT THE ALARM First When You Rob a Store in GTA 6 🚨 |
+| 2026-11-26 | 7 | 34% | 16s | 0 | TOP 4 SECRET Easter Eggs Hidden in GTA 6 (Ranked) 🔥 |
+| 2026-11-23 | 7 | 121% | 84s | 0 | NEVER BLOW UP a Safe in GTA 6 — Do This Instead 💰 |
 | 2026-11-30 | 6 | 12% | 5s | 0 | GTA 6 Real World Locations Ranked 📍 |
+| 2026-11-25 | 6 | 0% | 0s | 0 | TOP 5 CHEATS to Unlock First in GTA 6 (Ranked) 🔥 |
 | 2026-11-22 | 5 | 0% | 0s | 0 | UNLOCK SECRET COPS IN GTA 6 – How to Hide Your Star Rating 🚨 |
+| 2026-11-21 | 5 | 76% | 55s | 0 | CUT THE ALARM First When You Rob a Store in GTA 6 🚨 |
 | 2026-11-18 | 4 | 13% | 5s | 0 | "A Professional Adapts" — Lucia Proves Herself in GTA 6 🔥 |
 | 2026-11-23 | 3 | 54% | 43s | 0 | STOP DOING THIS in GTA 6 (You're Wasting Time) 🛑 |
 | 2026-11-19 | 2 | 0% | 0s | 0 | The San Andreas Gym Is BACK in GTA 6 💪 |
@@ -77,7 +77,6 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 | 2026-11-21 | 1 | 3% | 32s | 0 | How To Make Money FAST in GTA 6 (Complete Beginner's Guide) |
 | 2026-11-19 | 1 | 0% | 0s | 0 | Do This FIRST in GTA 6 (Before It's Too Late) ⚠️ |
 | 2026-11-17 | 1 | 20% | 108s | 0 | GTA 6 Release Is 2 Days Away: Everything You Need to Know |
-| 2026-11-18 | 1 | 0% | 0s | 0 | GTA 6's Darkest Hint Yet 😶 "These Are Your Glory Days" |
 | 2026-11-22 | 1 | 100% | 906s | 0 | GTA 6 Wanted System Explained: How To Escape Cops EVERY Time |
 | 2026-11-24 | 1 | 0% | 0s | 0 | DON’T MISS GTA 6 Save Trick Before Using Cheats ⚠️ |
 | 2026-11-24 | 1 | 34% | 24s | 0 | GTA 6: UNLOCK EVERY SAFE CODE (No Reset Needed) 🔓 |
