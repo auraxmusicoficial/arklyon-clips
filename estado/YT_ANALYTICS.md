@@ -3,8 +3,8 @@
 Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo de 45% o YouTube para de mostrar). Longo bom: 35%+.
 
 ## De onde vêm as views
-- YT_SEARCH: 927 views
-- SHORTS: 129 views
+- YT_SEARCH: 936 views
+- SHORTS: 130 views
 - EXT_URL: 41 views
 - YT_OTHER_PAGE: 10 views
 - SUBSCRIBER: 4 views
@@ -13,7 +13,7 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 - NO_LINK_OTHER: 2 views
 
 ## Por tipo
-- shorts: 1111 views, retenção 53%, 27s em média
+- shorts: 1121 views, retenção 52%, 27s em média
 - videoOnDemand: 9 views, retenção 31%, 276s em média
 
 ## Países
@@ -21,7 +21,6 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 - GB: 46
 
 ## Por dia
-- 2026-12-13: 10 views, retenção 43%, +0 inscritos
 - 2026-12-14: 9 views, retenção 38%, +0 inscritos
 - 2026-12-15: 2 views, retenção 0%, +0 inscritos
 - 2026-12-16: 3 views, retenção 13%, +0 inscritos
@@ -31,17 +30,18 @@ Retenção = % médio do vídeo que as pessoas assistem. Short bom: 60%+ (abaixo
 - 2026-12-21: 10 views, retenção 36%, +0 inscritos
 - 2026-12-22: 6 views, retenção 76%, +0 inscritos
 - 2026-12-23: 4 views, retenção 14%, +0 inscritos
+- 2026-12-24: 10 views, retenção 27%, +0 inscritos
 
 ## Vídeos (mais vistos primeiro)
 | publicado | views | retenção | assistido | +insc | título |
 |---|---|---|---|---|---|
 | 2026-11-28 | 220 | 64% | 31s | 0 | How to Permanently Register Any Car in GTA 6 (Step-by-Step)  |
-| 2026-12-03 | 130 | 69% | 32s | 0 | FIX GRAPHICS DOWNGRADE in GTA 6 ⚠️ |
+| 2026-12-03 | 131 | 68% | 32s | 0 | FIX GRAPHICS DOWNGRADE in GTA 6 ⚠️ |
 | 2026-11-27 | 122 | 38% | 18s | 0 | STEAL ANY KEYLESS CAR in GTA 6 (Key Cloner Guide) 🚨 |
 | 2026-11-29 | 102 | 40% | 19s | 0 | How to Open Bank Vaults SILENTLY in GTA 6 💰🚨 |
-| 2026-11-21 | 85 | 37% | 26s | 0 | FREE MONEY Is Hiding in GTA 6 Car Trunks 💰 |
-| 2026-12-02 | 73 | 68% | 31s | 0 | SECRET SCUBA GEAR Location in GTA 6 🤿 |
-| 2026-11-30 | 57 | 77% | 38s | 0 | GET THE SNAP GUN Early in GTA 6 🔫 |
+| 2026-11-21 | 92 | 35% | 25s | 0 | FREE MONEY Is Hiding in GTA 6 Car Trunks 💰 |
+| 2026-12-02 | 74 | 67% | 30s | 0 | SECRET SCUBA GEAR Location in GTA 6 🤿 |
+| 2026-11-30 | 58 | 76% | 38s | 0 | GET THE SNAP GUN Early in GTA 6 🔫 |
 | 2026-11-27 | 48 | 97% | 44s | 0 | How To Lower Your Criminal Profile in GTA 6 ⚠️ |
 | 2026-12-04 | 37 | 22% | 16s | 0 | GTA 6's FIRST PATCH Just Dropped - Autosave Fixed 🚨 |
 | 2026-12-01 | 29 | 37% | 16s | 0 | How to Get the Thrax Supercar in GTA 6 🏎️ |
