@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-26",
+ "gerado": "2026-12-27",
  "fontes": [
   {
    "insightTrafficSourceType": "SHORTS",
@@ -730,6 +730,26 @@
    "insightTrafficSourceType": "SHORTS",
    "views": 130,
    "estimatedMinutesWatched": 30
+  },
+  {
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 674,
+   "estimatedMinutesWatched": 146
+  },
+  {
+   "insightTrafficSourceType": "SHORTS",
+   "views": 86,
+   "estimatedMinutesWatched": 22
+  },
+  {
+   "insightTrafficSourceType": "EXT_URL",
+   "views": 37,
+   "estimatedMinutesWatched": 36
+  },
+  {
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 1,
+   "estimatedMinutesWatched": 2
   }
  ],
  "tipos": [
@@ -1139,6 +1159,12 @@
    "creatorContentType": "shorts",
    "views": 1121,
    "averageViewPercentage": 52.27,
+   "averageViewDuration": 27
+  },
+  {
+   "creatorContentType": "shorts",
+   "views": 810,
+   "averageViewPercentage": 52.18000000000001,
    "averageViewDuration": 27
   }
  ],
@@ -4193,6 +4219,62 @@
    "views": 58,
    "averageViewDuration": 38,
    "averageViewPercentage": 76.3,
+   "subscribersGained": 0
+  },
+  {
+   "video": "ELVdwcVqxOM",
+   "views": 111,
+   "averageViewDuration": 35,
+   "averageViewPercentage": 73.34,
+   "subscribersGained": 0
+  },
+  {
+   "video": "jBavJjK9HI8",
+   "views": 73,
+   "averageViewDuration": 24,
+   "averageViewPercentage": 35.19,
+   "subscribersGained": 0
+  },
+  {
+   "video": "2Po_vJBzf88",
+   "views": 20,
+   "averageViewDuration": 14,
+   "averageViewPercentage": 29.76,
+   "subscribersGained": 0
+  },
+  {
+   "video": "Xz2vUTiSlk4",
+   "views": 15,
+   "averageViewDuration": 28,
+   "averageViewPercentage": 39.86,
+   "subscribersGained": 0
+  },
+  {
+   "video": "_-xILEeeWP0",
+   "views": 9,
+   "averageViewDuration": 39,
+   "averageViewPercentage": 86.84,
+   "subscribersGained": 0
+  },
+  {
+   "video": "BBlLPopa0ic",
+   "views": 7,
+   "averageViewDuration": 30,
+   "averageViewPercentage": 57.98,
+   "subscribersGained": 0
+  },
+  {
+   "video": "CxgY_7dX86Q",
+   "views": 1,
+   "averageViewDuration": 6,
+   "averageViewPercentage": 13.059999999999999,
+   "subscribersGained": 0
+  },
+  {
+   "video": "asJ_iRztkus",
+   "views": 1,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
    "subscribersGained": 0
   }
  ]
