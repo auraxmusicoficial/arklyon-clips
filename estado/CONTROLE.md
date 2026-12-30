@@ -1,6 +1,6 @@
-# Controle diário — posts de 28/12
+# Controle diário — posts de 29/12
 
-(atualizado 29/12 14:08; números de ~1 dia — o robô atualiza 2x por dia)
+(atualizado 30/12 00:27; números de ~1 dia — o robô atualiza 2x por dia)
 
 - Posts de ontem: **0** · views somadas: YouTube **0** · TikTok **0** · Instagram **0**
 - Melhor de ontem: **—** · Pior: —
@@ -14,7 +14,6 @@
 ## Tendência (views somadas dos posts de cada dia)
 | Dia | Posts | YouTube | TikTok | Instagram |
 |---|---|---|---|---|
-| 19/12 | 0 | 0 | 0 | 0 |
 | 20/12 | 0 | 0 | 0 | 0 |
 | 21/12 | 0 | 0 | 0 | 0 |
 | 22/12 | 0 | 0 | 0 | 0 |
@@ -24,3 +23,4 @@
 | 26/12 | 0 | 0 | 0 | 0 |
 | 27/12 | 0 | 0 | 0 | 0 |
 | 28/12 | 0 | 0 | 0 | 0 |
+| 29/12 | 0 | 0 | 0 | 0 |
