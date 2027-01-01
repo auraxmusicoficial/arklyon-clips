@@ -1,56 +1,66 @@
-# Aprendizados automáticos do canal — 31/12/2026 00:38
+# Aprendizados automáticos do canal — 01/01/2027 00:11
 
 _Gerado pelo robô a partir do desempenho real dos vídeos. A produção DEVE aplicar isto no longo e nos Shorts do dia._
 
 ## O que está funcionando  
 
-| Padrão | Detalhes |
-|--------|----------|
-| **Tipo de assunto** | Dicas rápidas de “primeiro passo”, segredos de dinheiro, mecânicas novas (ex.: “6 Wanted Stars Are Back”, “Do This FIRST”, “FREE MONEY Is Hiding”). |
-| **Palavras‑chave do título** | “FIRST”, “BACK”, “FREE”, “SECRET”, “HOW TO”, “TOP 5”, “FASTEST”, “SMART”, “NOW”. Elas criam urgência e curiosidade. |
-| **Emoji** | 🚨, ⚠️, 💰, 🎮, 🔥, 🤯 – sempre no início ou final do título, reforçando o tom de alerta ou surpresa. |
-| **Duração** | Shorts entre **50 s e 70 s** geram a maior taxa de visualizações‑diárias (≈ 20 v/d). |
-| **Horário de postagem** | Entre **09 h e 13 h BRT** – picos de visualizações nos vídeos “Do This FIRST” (11 h) e “6 Wanted Stars” (13 h). |
-| **Engajamento** | Mesmo com visualizações menores, títulos que prometem “SECRET” ou “CHEAT” têm > 4 % de engajamento (ex.: 4.6 % em “FREE MONEY”). |
+| Padrão | Observação |
+|--------|------------|
+| **Tipo de assunto** | Dicas práticas que dão vantagem imediata (ex.: “6 Wanted Stars Are Back”, “Do This FIRST”, “FREE MONEY Is Hiding”). |
+| **Palavras‑chave** | “FIRST”, “FREE”, “BACK”, “SMART”, “HOW TO”, “TOP 5”, “SECRET”, “CHEATS”, “FAST”. Elas criam urgência ou promessa de ganho. |
+| **Emoji** | 🚨⚠️💰🔥🚔 – sempre no início ou ao final do título, reforçando a “alerta”/“valor”. |
+| **Duração** | Shorts entre 55 s e 71 s performam melhor (≈ 1 min). Vídeos longos ainda não decolaram, mas o mais longo com 930 s tem 4,8 % de engajamento, indicando que conteúdo profundo pode funcionar se bem promovido. |
+| **Horário de publicação** | Entre **09h‑13h BRT**. Os 4 shorts com maior “views / dia” foram postados nesse intervalo. |
+| **Formato** | “X [VERBO] Y in GTA 6” (ex.: “Do This FIRST in GTA 6”). Estrutura direta, verbo de ação + benefício. |
+| **Engajamento** | Shorts com > 3 % de engajamento costumam ter títulos mais curtos e foco em “segredo” ou “erro a evitar”. |
+
+---
 
 ## O que evitar  
 
-| Padrão | Por quê |
-|--------|----------|
-| **Vídeos longos** (> 8 min) – o único longo com 21 v/d tem 0,6 v/d e baixa retenção. |
-| **Títulos genéricos** (“GTA 6 Reviews Are In”) – pouco clique, baixa visualização diária. |
-| **Uso excessivo de “RELEASE” ou “COUNTDOWN”** – o público já está jogando; esses títulos estão entre os piores. |
-| **Postar depois das 18 h** – queda de visualizações (ex.: 18 h “Made $1.6 BILLION” tem 18,4 v/d, ainda bom, mas a maioria dos piores foi postada 21 h). |
-| **Baixa taxa de cliques por falta de emoji ou de promessa clara** – vídeos sem emoji ou com títulos muito longos (≥ 80 s) têm < 2 v/d. |
+| Padrão problemático | Por quê |
+|----------------------|--------|
+| **Títulos genéricos** | Ex.: “TOP 5 FASTEST Ways to Make Money” (baixo views / dia). Falta de urgência/novidade. |
+| **Longas descrições sem promessa clara** | Vídeos “Reviews Are In” ou “Release Is 2 Days Away” ainda não geram tráfego porque o jogo já está disponível. |
+| **Emojis fora de contexto** | Vídeos sem emoji ou com emojis desconexos (ex.: “React New GTA 6”) têm pouca visualização. |
+| **Postar depois das 18h** | Shorts publicados às 18h‑22h têm queda de visualizações diárias. |
+| **Baixa taxa de cliques (thumbnail sem texto ou contraste)** | Vídeos longos com thumbnail sem título ou imagem de ação registram < 1 view / dia. |
+
+---
 
 ## Fórmulas de título para amanhã  
 
 **Shorts (INGLÊS)**  
 
-1. `🚨 [X] NEW Wanted Level Trick in GTA 6 – Cops Are Smarter!`  
-2. `⚠️ DO THIS FIRST in GTA 6 or Lose All Money!`  
-3. `💰 FREE $[X] Hidden in Car Trunks – How to Grab It Fast`  
-4. `🔥 TOP 5 Fastest Money‑Making Methods in GTA 6 (Ranked)`  
-5. `🤯 GTA 6 Just Hit $[X] Billion Revenue – What It Means for Players`  
-6. `🔫 GET THE SNAP GUN Early – Best Weapon for Newbies!`
+1. `🚨 [X] Things You Must Do FIRST in GTA 6 (Before the Police Catch You)`  
+2. `💰 FREE Money Hidden in [X] Car Trunks – Grab It NOW!`  
+3. `⚠️ How to Avoid [X] Common Mistakes in GTA 6 (Save $10k)`  
+4. `🔥 TOP 5 Fastest Ways to Earn $[X] in GTA 6 – Ranked`  
+5. `🚔 6 Wanted Stars Are BACK – New Cop AI Tricks You Need`  
+6. `🔓 Unlock the Secret [X] Weapon in GTA 6 Today!`
 
 **Vídeos longos (INGLÊS)**  
 
-1. `🚀 GTA 6 FULL GUIDE: How to Earn $[X] in 24 Hours – All Money Hacks`  
-2. `🕵️‍♂️ GTA 6 SECRETS REVEALED: Hidden Locations & Glitches You Missed (Day [X])`
+1. `🚀 Complete Guide: How to Make $[X] in One Hour – GTA 6 Money Hacks`  
+2. `📈 GTA 6 Patch [X] Deep Dive – All Changes & How They Affect Your Play`
 
-*(Substitua **[X]** pelo número/valor do dia – ex.: “$500k”, “$1.6”, “Day 3”).*  
+*(Substitua **[X]** pelo número ou fato do dia – ex.: “$250k”, “Nightclub”, “Patch 1.02”).*
+
+---
 
 ## Ajustes no vídeo longo  
 
-1. **Título** – Adote a mesma fórmula curta e urgente dos Shorts, ex.: “🚀 GTA 6 FULL GUIDE: How to Earn $500k in 24 h”.  
-2. **Thumbnail** – Use uma imagem de alta‑contraste com um número grande (ex.: “$500k”) + emoji de explosão ou dinheiro.  
-3. **Gancho (primeiros 30 s)** – Comece com uma pergunta impactante (“Quer ganhar meio milhão em 24 h?”) seguida de um corte rápido mostrando o loot real no jogo, reforçado por texto em tela (“$500k in 5 minutes”).  
-4. **Divida o conteúdo** – Insira micro‑seções de 45‑60 s, cada uma com um “mini‑título” estilo Shorts (“FREE MONEY in Car Trunk”, “SNAP GUN Unlock”). Isso aumenta a retenção e permite inserir “cards” de Shorts no meio.  
+1. **Título** – Use a mesma estrutura de ação + número + benefício (ex.: “🚀 How to Make $250k in 10 Minutes – GTA 6 Money Hacks”).  
+2. **Thumbnail** – Coloque texto grande (“$250k Fast”) + emoji de dinheiro + captura de tela de ação (p.ex., carro em fuga).  
+3. **Gancho (primeiros 30 s)** – Comece com uma pergunta de impacto (“Quer ganhar $250k antes do próximo patch?”) seguida de um teaser visual do loot e promessa de “passo‑a‑passo” imediato.  
+4. **Divisão em blocos** – Insira “TOP 5” ou “STEP 1‑5” como sobreposições para manter ritmo de short.  
+5. **Call‑to‑action** – No final do primeiro minuto, peça “Like if you want more fast‑cash guides”.  
+
+---
 
 ## O que testar a seguir  
 
-1. **Teste de horário** – Publique 3 novos Shorts às 09 h, 11 h e 13 h (todos com a mesma fórmula de título) e compare visualizações‑diárias e taxa de cliques.  
-2. **Formato híbrido** – Crie um vídeo de 8 min com 4 blocos de 1 min “micro‑Shorts” (cada bloco tem título, emoji e CTA). Meça retenção média vs. vídeos longos tradicionais.  
+1. **Teste de horário** – Publique 4 novos shorts às **09h30** e 4 às **12h30** (BRT) por 3 dias; compare “views / dia” e taxa de cliques.  
+2. **Thumbnail com texto vs. sem texto** – Para os próximos 2 vídeos longos, crie duas versões de thumbnail (uma só imagem, outra com texto + emoji). Use a ferramenta de “Cards” do YouTube para dividir o tráfego e medir CTR e tempo de retenção.  
 
-Com esses ajustes, você traz a fórmula vencedora dos Shorts para o conteúdo longo e maximiza o crescimento orgânico da sua base de inscritos. Boa sorte!
+Esses ajustes devem alavancar a taxa de visualizações diárias e acelerar o crescimento de inscritos. Boa sorte!
